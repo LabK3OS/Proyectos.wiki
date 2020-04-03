@@ -40,6 +40,16 @@ Si observas el bloque, te darás cuenta de que puedes comparar dos valores que p
 | `> ` | Mayor que	   | Verdadero si el primer valor es mayor al segundo, falso en otro caso          |
 | `>=` | Mayor o igual que |  Verdadero si el primer valor es mayor o igual al segundo, falso en otro caso |
 
+Puede parecerte un poco abrumador este bloque, pero una vez que te aprendes las condiciones, es muy sencillo, lo que debes recordar, es que este bloque te da un resultado verdadero o falso, según la condición seleccionada. 
+
+Continuando con el ejemplo, lo único que falta es añadirle una condición al bloque “if”, en este caso debes comparar el estado del botón que esta guardado en la variable “estadoBoton” con 1 usando el símbolo ”==”, de esta manera cuando “estadoBoton” sea 1 (Boton presionado), la condición será verdadera, y cuando “estadoBoton” sea 0 (Boton no presionado), la condición será falsa.
+
+
+// Insertar bloque de comparación estadoBoton==1
+	
+Por último, debes colocar el bloque condición en el bloque if, esto lo puedes hacer fácilmente arrastrando un bloque dentro de otro. Si seguiste los pasos adecuadamente, este será el resultado:
+	
+// Insertar bloques completos
 
 # Primer proyecto: Tu Camara
 
