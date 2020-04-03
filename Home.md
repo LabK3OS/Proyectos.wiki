@@ -4,8 +4,26 @@
 
 # Como funciona EduBlocks
 
-EduBlocks cuenta con una serie de bloques, separados por 
-  
+## 1. Bloques de Variables:
+## 2 Bloques de entradas y salidas:
+## 3. Bloques condicionales: 
+
+  // Insertar imagen de bloques condicionales
+Los bloques condicionales, permiten ejecutar una tarea si se cumple una condición que tu mismo puedes ajustar a tus necesidades, puedes distinguirlos por su color verde, y puedes encontrarlos en la pestaña “Logic”. Como ya sabes usar variables, botones y leds, te invito a desarrollar el siguiente ejemplo 
+
+
+La tarea será encender un led según el estado de un botón. La idea es que el led se encienda si el botón esta presionado, o se apague en caso de que no esté presionado, así que utiliza lo que ya aprendiste y prepara el botón y el led, puedes conectar el led en el pin 19 y el botón en el pin 20 o puedes conectarlos donde quieras, lo importante es que tengas en cuenta que tus bloques serán un poco diferentes a los que se muestran aquí.
+// Insertar imagen con import gpio, crear botón, crear led, y guardar estado del botón 
+
+Como puedes ver en la imagen anterior, primero debes colocar el bloque “importar gpio” que sirve para poder utilizar las entradas y salidas de tu K3OS, luego debes colocar el bloque botón, configurado en este caso en el pin 19, y un bloque de led en el pin 20. Por último, se guarda el estado del botón en una variable llamada “estadoBoton”
+
+Con eso ya estas, coloca tu primer bloque condicional, el bloque “if”. Este bloque ejecuta la tarea que tú quieras, según la condición que coloques en el bloque. Si la condición es verdadera la tarea se ejecuta, y si es falsa la tarea no se ejecuta. En este caso, como la tarea es encender el led en caso de que la condición del bloque se cumpla, lo único que tienes que hacer es colocar el bloque para encender led dentro del bloque if. 
+
+// Insertar if + Encender led
+
+Ahora prueba colocar un bloque de condición, con este bloque puedes crear una expresión matemática muy sencilla que le dice EduBlocks si debe ejecutar o no la tarea que esta dentro del bloque if. 
+
+
 # Primer proyecto: Tu Camara
 
 
