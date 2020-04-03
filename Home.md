@@ -9,6 +9,6 @@ EduBlocks cuenta con una serie de bloques, separados por
 # Primer proyecto: Tu Camara
 
 
-![jobs](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/jobs.j]
+![jobs](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/jobs.j)
 
 tu laboratorio
