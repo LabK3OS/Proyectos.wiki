@@ -25,6 +25,18 @@ Con eso ya estas listo, coloca tu primer bloque condicional, el bloque “if”.
 
 Ahora prueba colocar un bloque de condición, con este bloque puedes crear una expresión matemática muy sencilla que le dice EduBlocks si debe ejecutar o no la tarea que esta dentro del bloque if. 
 
+// Bloque condicional
+
+Si observas el bloque, te darás cuenta de que puedes comparar dos valores que pueden ser variables, números o palabras con una serie de símbolos que tu puedes seleccionar. La siguiente tabla te muestra que valor te da el bloque de acuerdo con el símbolo que coloques:
+
+Signo	Nombre	           Condición
+==	Igual	           Verdadero si los dos valores a comparar son iguales, Falso si son diferentes
+!=	Diferente	   Verdadero si los dos valores a comparar son diferentes, Falso si son iguales
+<	Menor que	   Verdadero si el primer valor es menor al segundo, falso en otro caso
+<=	Menor o igual que  Verdadero si el primer valor es menor o igual al segundo, falso en otro caso
+>	Mayor que	   Verdadero si el primer valor es mayor al segundo, falso en otro caso
+>=	Mayor o igual que  Verdadero si el primer valor es mayor o igual al segundo, falso en otro caso
+
 
 # Primer proyecto: Tu Camara
 
