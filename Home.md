@@ -10,10 +10,10 @@ Encontraras las siguientes herramientas en tu K3OS para que tu imaginación no p
 |  | Herramienta | Descripción |
 | :---: |:---:| --- |
 | ![tab1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab1.png) | SONIC PI       | sonido 1,2,3. Esta herramienta te permitirá encontrar lo necesario para entrar al ritmo de la música.|
-| | PROCESSING     | Es una herramienta que te ayuda a crear tu propia interfaz gráfica.                                  | 
-| | MINECRAFT      | Es hora de jugar.                                                                                    |
-| | NUMPTY PHYSICS | Diviértete con  física y crayones.                                                                   |
-| | EduBlocks      | Esta herramienta que trae tu K3OS te va a permitir interactuar con distintos elementos como leds, sensores, botones, y más, con Edublocks aprenderás a programar con bloques de una forma divertida, para que realices todos los proyectos que tienes en mente, también te permitirá trabajar con processing y Sonic pi simultáneamente. |
+|            | PROCESSING     | Es una herramienta que te ayuda a crear tu propia interfaz gráfica.                                  | 
+|            | MINECRAFT      | Es hora de jugar.                                                                                    |
+|            | NUMPTY PHYSICS | Diviértete con  física y crayones.                                                                   |
+|            | EduBlocks      | Esta herramienta que trae tu K3OS te va a permitir interactuar con distintos elementos como leds, sensores, botones, y más, con Edublocks aprenderás a programar con bloques de una forma divertida, para que realices todos los proyectos que tienes en mente, también te permitirá trabajar con processing y Sonic pi simultáneamente. |
 
 # Como funciona Edublocks:
 
