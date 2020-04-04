@@ -12,14 +12,39 @@ Encontraras las siguientes herramientas en tu K3OS para que tu imaginación no p
 | SONIC PI       | sonido 1,2,3. Esta herramienta te permitirá encontrar lo necesario para entrar al ritmo de la música.|
 | PROCESSING     | Es una herramienta que te ayuda a crear tu propia interfaz gráfica.                                  | 
 | MINECRAFT      | Es hora de jugar.                                                                                    |
-| NUMPTY PHYSICS | Diviértete con  física y crayones.# Que es K3OS?
+| NUMPTY PHYSICS | Diviértete con  física y crayones.                                                                   |
 
-# Que herramientas tiene K3OS
+# EduBlocks
 
-# Como funciona EduBlocks
+Esta herramienta que trae tu K3OS te va a permitir interactuar con distintos elementos como leds, sensores, botones, y más, con Edublocks aprenderás a programar con bloques de una forma divertida, para que realices todos los proyectos que tienes en mente, también te permitirá trabajar con processing y Sonic pi simultáneamente.
+
+#Como funciona Edublocks:
+
+Al ingresar a la herramienta encontraras una consola, está trabajando para darte una buena herramienta, así que en un par de segundos encontraras esta interfaz:
+//img1
+Ahora debes seleccionar un modo, tienes 3 opciones; Python 3, microbit, circuitpython. Python 3 es la opción a elegir para trabajar con K3OS.
+
+Ahora vemos una pantalla que en su mayoria es blanca, este espacio es para que puedas adecuar los bloques para  tus proyectos.
+
+//img2
+
+ En la parte superior encuentras una barra para que puedas; Crear, abrir y guardar tus proyectos, y en las configuraciones podrás cambiar el fondo de tu entorno, por tonos claros, oscuros.
+
+//img3 
+
+Acá pones en marcha tu proyecto.
+
+//img4
+
+En la parte izquierda de la pantalla encuentras las herramientas para usar tus bloques.
+
+#Los colores:
+
+Cada pestaña de esta barra cuenta con una serie de bloques que cumplen una función específica y tienen un color en común, para que puedas reconocerlos fácilmente:
+
 
 ## 1. Bloques de Variables:
-## 2 Bloques de entradas y salidas:
+## 2. Bloques de entradas y salidas:
 ## 3. Bloques condicionales: 
 
 
