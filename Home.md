@@ -8,7 +8,7 @@
 ## 2 Bloques de entradas y salidas:
 ## 3. Bloques condicionales: 
 
-// Insertar imagen de bloques condicionales
+
 
 ![if_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_0.png)
 
@@ -17,7 +17,7 @@ Los bloques condicionales, permiten ejecutar una tarea si se cumple una condici�
 
 La tarea será encender un led según el estado de un botón. La idea es que el led se encienda si el botón esta presionado, o se apague en caso de que no esté presionado, así que utiliza lo que ya aprendiste y prepara el botón y el led, puedes conectar el led en el pin 19 y el botón en el pin 20 o puedes conectarlos donde quieras, lo importante es que tengas en cuenta que tus bloques serán un poco diferentes a los que se muestran aquí.
 
-// Insertar imagen con import gpio, crear botón, crear led, y guardar estado del botón
+
  
 ![if_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_2.png)
 
@@ -25,13 +25,13 @@ Como puedes ver en la imagen anterior, primero debes colocar el bloque “import
 
 Con eso ya estas listo, coloca tu primer bloque condicional, el bloque “if”. Este bloque ejecuta la tarea que tú quieras, según la condición que coloques en el bloque. Si la condición es verdadera la tarea se ejecuta, y si es falsa la tarea no se ejecuta. En este caso, como la tarea es encender el led en caso de que la condición del bloque se cumpla, lo único que tienes que hacer es colocar el bloque para encender led dentro del bloque if. 
 
-// Insertar if + Encender led
+
 
 ![if_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_4.png)
 
 Ahora prueba colocar un bloque de condición, con este bloque puedes crear una expresión matemática muy sencilla que le dice EduBlocks si debe ejecutar o no la tarea que esta dentro del bloque if. 
 
-// Bloque condicional
+
 
 ![if_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_6.png)
 
@@ -53,13 +53,12 @@ Puede parecerte un poco abrumador este bloque, pero una vez que te aprendes las 
 Continuando con el ejemplo, lo único que falta es añadirle una condición al bloque “if”, en este caso debes comparar el estado del botón que esta guardado en la variable “estadoBoton” con 1 usando el símbolo ”==”, de esta manera cuando “estadoBoton” sea 1 (Boton presionado), la condición será verdadera, y cuando “estadoBoton” sea 0 (Boton no presionado), la condición será falsa.
 
 
-// Insertar bloque de comparación estadoBoton==1
+
 
 ![if_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_8.png)
 	
 Por último, debes colocar el bloque condición en el bloque if, esto lo puedes hacer fácilmente arrastrando un bloque dentro de otro. Si seguiste los pasos adecuadamente, este será el resultado:
 	
-// Insertar bloques completos
 
 ![if_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_10.png)
 
