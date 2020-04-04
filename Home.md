@@ -7,7 +7,7 @@ Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos n
 # Que herramientas tiene K3OS
 Encontraras las siguientes herramientas en tu K3OS para que tu imaginación no pare.
 
-| Herramienta | Descripción |
+![tab1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab1.png)| Herramienta | Descripción |
 | :---: | --- |
 | SONIC PI       | sonido 1,2,3. Esta herramienta te permitirá encontrar lo necesario para entrar al ritmo de la música.|
 | PROCESSING     | Es una herramienta que te ayuda a crear tu propia interfaz gráfica.                                  | 
