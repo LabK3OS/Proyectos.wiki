@@ -20,20 +20,20 @@ Encontraras las siguientes herramientas en tu K3OS para que tu imaginación no p
 Esta herramienta que trae tu K3OS te va a permitir interactuar con distintos elementos como leds, sensores, botones, y más, con Edublocks aprenderás a programar con bloques de una forma divertida, para que realices todos los proyectos que tienes en mente, también te permitirá trabajar con processing y Sonic pi simultáneamente.
 
 Al ingresar a la herramienta encontraras una consola, está trabajando para darte una buena herramienta, así que en un par de segundos encontraras esta interfaz:
-//img1
+//img1 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_1.png)
 Ahora debes seleccionar un modo, tienes 3 opciones; Python 3, microbit, circuitpython. Python 3 es la opción a elegir para trabajar con K3OS.
 
 Ahora vemos una pantalla que en su mayoria es blanca, este espacio es para que puedas adecuar los bloques para  tus proyectos.
 
-//img2
+//img2 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_2.png)
 
  En la parte superior encuentras una barra para que puedas; Crear, abrir y guardar tus proyectos, y en las configuraciones podrás cambiar el fondo de tu entorno, por tonos claros, oscuros.
 
-//img3 
+//img3 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_3.png)
 
 Acá pones en marcha tu proyecto.
 
-//img4
+//img4 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_4.png)
 
 En la parte izquierda de la pantalla encuentras las herramientas para usar tus bloques.
 
