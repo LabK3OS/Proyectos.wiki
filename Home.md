@@ -40,8 +40,25 @@ En la parte izquierda de la pantalla encuentras las herramientas para usar tus b
 #Los colores:
 
 Cada pestaña de esta barra cuenta con una serie de bloques que cumplen una función específica y tienen un color en común, para que puedas reconocerlos fácilmente:
-
-
+|  | Herramienta |
+| :---: |:---:|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_1.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_2.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_3.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_4.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_5.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_6.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_7.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_8.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_9.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_10.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_11.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_12.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_13.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_14.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_17.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_18.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_20.png)||
 ## 1. Bloques de Variables:
 ## 2. Bloques de entradas y salidas:
 ## 3. Bloques condicionales: 
