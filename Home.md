@@ -42,24 +42,28 @@ En la parte izquierda de la pantalla encuentras las herramientas para usar tus b
 Cada pestaña de esta barra cuenta con una serie de bloques que cumplen una función específica y tienen un color en común, para que puedas reconocerlos fácilmente:
 |  | Herramienta |
 | :---: |:---:|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_1.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_2.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_3.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_4.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_5.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_6.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_7.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_8.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_9.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_10.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_11.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_12.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_13.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_14.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_1.png)|En esta pestaña puedes encontrar las librerías que vas a importar, cada vez que necesites utilizar una funcionalidad especifica de Edublocks. |
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_2.png)|Aquí puedes crear variables, expresiones que pueden tomar distintos valores, ya sean números o palabras.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_3.png)|En esta pestaña puedes encontrar bloques que te permitirán imprimir palabras, asignar tiempos, ejecutar funciones, entre otros.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_4.png)|La parte lógica de tu código, que te permite ejecutar una tarea según se cumpla una condición u otra.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_5.png)|Aquí puedes crear secuencias de números, fotos, letras, etc.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_6.png)|En esta pestaña se encuentran los bucles, que te permiten ejecutar una tarea de forma repetitiva.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_7.png)|Las definiciones te permiten crear funciones y objetos.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_8.png)|Con los bloques de esta pestaña puedes realizar operaciones matemáticas. ¿Te asustan las matemáticas? No te preocupes, ¡Edublocks se encarga de ellas!|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_9.png)|Puedes crear gráficos fácilmente con la librería de creación de gráficos.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_10.png)|Te permite obtener números aleatorios con las características que desees.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_11.png)|Esta herramienta está incluida en Edublocks, y te permite generar interfaz gráfica del proyecto en el que estés trabajando. Deja que tu imaginación fluya y visualízala con processing.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_12.png)|Con esta librería puedes interactuar con el videojuego minecraft.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_13.png)|Con esta librería puedes controlar las entradas y salidas de tu k3OS.Control de entradas de gpiozero.Control de salidas de gpiozero.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_14.png)|Te gustan los sonidos, esta librería es perfecta para ti.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_17.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_18.png)||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_20.png)||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_18.png)|Con esta librería puedes ejecutar varias tareas al mismo tiempo.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_20.png)|Con esta librería puedes interactuar con la cámara de tu k3OS.|
+
 ## 1. Bloques de Variables:
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_1.png)
+
 ## 2. Bloques de entradas y salidas:
 ## 3. Bloques condicionales: 
 
