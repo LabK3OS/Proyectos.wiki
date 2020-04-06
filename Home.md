@@ -60,7 +60,8 @@ Cada pestaña de esta barra cuenta con una serie de bloques que cumplen una func
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_18.png)| Esta librería es útil para realizar gráficos de una manera sencilla, usando coordenadas.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_20.png)| Con esta librería puedes interactuar con la cámara de tu K3OS.|
 
-## 1. Bloques de Variables:
+## 1. Bloques de entradas y salidas:
+## 2. Bloques de Variables:
 
 Una variable es donde puedes guardar datos ya sean números o letras, con Edublocks esto será muy fácil.
 
@@ -91,7 +92,7 @@ Las variables también las puedes usar como se ve en la tabla:
 
 
 
-## 2. Bloques de entradas y salidas:
+
 ## 3. Bloques condicionales: 
 
 
@@ -159,6 +160,14 @@ Los demás bloques de esta pestaña no son totalmente esenciales, puedes para cr
 |![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG)                                          | “elif” | Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes encadenar varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
 |![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG)                                        | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla|
 |![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG)                                        | Bloque de operación lógica	 | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sea verdadero. Cuando usas and, el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
+
+## Bloques tipo Bucle: 
+
+Imagina que deseas ejecutar una tarea de manera repetitiva en tu proyecto, que tal 10 veces, que tal 100 veces, que tal que deseas que nunca se detenga. Muy bien, aquí es donde aparecen los bloques tipo bucle, con estos bloques, te ahorras colocar los mismos bloques, por cada vez que quieras ejecutar una tarea. 
+
+
+![for_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.png)
+
 
 # Primer proyecto: Tu Camara
 
