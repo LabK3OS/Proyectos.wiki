@@ -56,9 +56,9 @@ Cada pestaña de esta barra cuenta con una serie de bloques que cumplen una func
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_12.png)|Con esta librería puedes interactuar con el videojuego minecraft.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_13.png)|Con esta librería puedes controlar las entradas y salidas de tu k3OS.Control de entradas de gpiozero.Control de salidas de gpiozero.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_14.png)|Te gustan los sonidos, esta librería es perfecta para ti.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_17.png)| Con esta librería, es posible ejecutar diferentes tareas de forma simultánea, esta librería es perfecta si quieres desarrollar un proyecto con interfaz gráfica, y reproducir sonido al mismo tiempo |
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_17.png)| Con esta librería, es posible ejecutar diferentes tareas de forma simultánea, esta librería es perfecta si quieres desarrollar un proyecto con interfaz gráfica, y reproducir sonido al mismo tiempo. |
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_18.png)|Con esta librería puedes ejecutar varias tareas al mismo tiempo.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_20.png)|Con esta librería puedes interactuar con la cámara de tu k3OS.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_20.png)|Con esta librería puedes interactuar con la cámara de tu K3OS.|
 
 ## 1. Bloques de Variables:
 
@@ -149,10 +149,10 @@ Si eres muy observador, te habrás preguntado,  ¿Qué debo hacer en caso de que
 Los demás bloques de esta pestaña no son totalmente esenciales, te las puedes arreglar para crear tus proyectos sin utilizarlos, sin embargo, son muy útiles y permiten que tu proyecto sea más fácil de desarrollar, y más fácil de entender. A continuación, encontraras una pequeña descripción de estos bloques
 
 | Signo | Nombre del Bloque | Funcionamiento |
-| :----------------: | :---: |--------- |
-| ![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG)                                          | “elif” | Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes encadenar varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
-| ![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG)                                        | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla|
-| ![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG)                                        | Bloque de operación lógica	 | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sea verdadero. Cuando usas and, el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
+| :----------------: | :---: |---------|
+|![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG)                                          | “elif” | Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes encadenar varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
+|![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG)                                        | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla|
+|![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG)                                        | Bloque de operación lógica	 | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sea verdadero. Cuando usas and, el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
 
 # Primer proyecto: Tu Camara
 
