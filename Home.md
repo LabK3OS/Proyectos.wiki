@@ -156,6 +156,10 @@ Los demás bloques de esta pestaña no son totalmente esenciales, te las puedes 
 
 # Primer proyecto: Tu Camara
 
+Esto sera divertido, como ya lo notaste tu k3OS cuenta con una cámara, que te permite tomar fotos, hacer reconocimiento de rostro, vamos a crear un proyecto con tu cámara, en Edublocks, con lo aprendido;
+
+En esta imagen puedes notar que hay bloques de las pestañas; Gpiozero, variables, logic, loops.
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cam_1.png)
 
 
