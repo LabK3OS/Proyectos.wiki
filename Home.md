@@ -114,14 +114,14 @@ Las variables también las puedes usar como se ve en la tabla:
 
 | Bloque | Nombre del Bloque | Funcionamiento |
 | :---: | :---: |------------- |
-| ![gp_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_2.png) | |
-| ![gp_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_4.png) | |
-| ![gp_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_6.png) | |
-| ![gp_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_8.png) | |
-| ![gp_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_10.png) | |
-| ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_12.png) | |
-| ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_14.png) | |
-| ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_16.png) | |
+| ![gp_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_2.png) | |
+| ![gp_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_4.png) | |
+| ![gp_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_6.png) | |
+| ![gp_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_8.png) | |
+| ![gp_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_10.png) | |
+| ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | |
+| ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | |
+| ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | |
 
 
 ## 4. Bloques de entradas y salidas:
