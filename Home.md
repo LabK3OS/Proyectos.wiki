@@ -102,7 +102,7 @@ Veamos otro ejemplo, esta vez asignando a la variable un valor numérico. 1,2,3 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_5.png)
 
 
-La operación que realizo fue la que se selecciono y es una multiplicación, en esta img vemos la respuesta, acompañada de un texto, ese texto es la misma variable que habíamos usado en el primer ejemplo, pero en esta ocasión cambiamos su valor de "Edublocks"  por "la respuesta es".
+La operación que realizo fue la que se selecciono y es una multiplicación, en esta img vemos la respuesta, acompañada de un texto, este texto proviene de la variable "Nombre" del primer ejemplo, pero en esta ocasión cambiamos su valor de "Edublocks"  por "la respuesta es".
  
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_6.png)
 
