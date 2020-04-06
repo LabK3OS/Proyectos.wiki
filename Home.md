@@ -165,8 +165,14 @@ Los demás bloques de esta pestaña no son totalmente esenciales, puedes para cr
 
 Imagina que deseas ejecutar una tarea de manera repetitiva en tu proyecto, que tal 10 veces, que tal 100 veces, que tal que deseas que nunca se detenga. Muy bien, aquí es donde aparecen los bloques tipo bucle, con estos bloques, te ahorras colocar los mismos bloques, por cada vez que quieras ejecutar una tarea. 
 
-
 ![for_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_0.PNG)
+
+# Bloque “While”
+
+El bloque While se utiliza de la misma manera que un bloque condicional, es decir usando un bloque de condición. Es perfecto cuando quieres ejecutar una tarea una y otra vez, y no sabes exactamente cuándo debe parar. Este bloque ejecuta la tarea que contiene si su condición es verdadera, en caso de que la condición sea falsa, la tarea no se ejecuta y el bucle termina, por lo cual Edublocks ejecuta el bloque que sigue después del bloque while.
+
+A continuación, hay un ejemplo aplicado en el ejercicio que realizaste con los bloques condicionales. En este caso, el bloque tiene una condición “True”, que significa verdadero, es decir que la tarea en su interior se ejecutara una y otra vez, hasta que decidas detener el programa presionando “Esc” en el teclado. 
+
 ![for_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_2.png)
 ![for_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_4.png)
 ![for_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_6.png)
