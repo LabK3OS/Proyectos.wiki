@@ -100,6 +100,11 @@ Cuando le des RUN veras esto en tu consola:
 
 Veamos otro ejemplo, esta vez asignando a la variable un valor numérico.
 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_5.png)
+
+ 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_6.png)
+
 Las variables también las puedes usar como se ve en la tabla:
 
 |||
