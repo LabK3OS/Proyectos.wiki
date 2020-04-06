@@ -74,6 +74,10 @@ Las variables se utilizan para:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_1.png)
 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_2.png)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_3.png)
+
 ## 2. Bloques de entradas y salidas:
 ## 3. Bloques condicionales: 
 
@@ -132,6 +136,9 @@ Por último, debes colocar el bloque condición en el bloque if, esto lo puedes 
 ![if_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_10.png)
 
 # Primer proyecto: Tu Camara
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cam_1.png)
+
 
 
 
