@@ -54,15 +54,15 @@ Cada pestaña de esta barra cuenta con una serie de bloques que cumplen una func
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_10.png)|Te permite obtener números aleatorios con las características que desees.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_11.png)|Esta herramienta está incluida en Edublocks, y te permite generar interfaz gráfica del proyecto en el que estés trabajando. Deja que tu imaginación fluya y visualízala con processing.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_12.png)|Con esta librería puedes interactuar con el videojuego minecraft.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_13.png)|Con esta librería puedes controlar las entradas y salidas de tu k3OS, encontrando sub pestañas para controlar entradas de gpiozero y control de salidas de gpiozero. |
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_13.png)|Con esta librería puedes controlar las entradas y salidas de tu K3OS, encontrando sub pestañas para controlar entradas de gpiozero y control de salidas de gpiozero. |
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_14.png)|Te gustan los sonidos, esta librería es perfecta para ti.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_17.png)| Con esta librería, es posible ejecutar diferentes tareas de forma simultánea, esta librería es perfecta si quieres desarrollar un proyecto con interfaz gráfica, y reproducir sonido al mismo tiempo. |
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_18.png)|Con esta librería puedes ejecutar varias tareas al mismo tiempo.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_20.png)|Con esta librería puedes interactuar con la cámara de tu K3OS.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_18.png)| Esta librería es útil para realizar gráficos de una manera sencilla, usando coordenadas.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_20.png)| Con esta librería puedes interactuar con la cámara de tu K3OS.|
 
 ## 1. Bloques de Variables:
 
-Una variable es donde puedes guardar datos ya sean números o letras, Con Edublocks esto será muy fácil.
+Una variable es donde puedes guardar datos ya sean números o letras, con Edublocks esto será muy fácil.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_1.png)
 
