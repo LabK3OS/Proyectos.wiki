@@ -20,18 +20,21 @@ Edublocks es una herramienta que te permitirá aprender a programar con bloques 
 También te permitirá trabajar con Processing y Sonic pi al tiempo, esto te llevará hacer proyectos con sonido e imagen a la vez. ¿Listos para descrestar a tus amigos? 
 
 Al ingresar al programa encontrarás una consola, así que en un par de segundos encontraras esta interfaz:
-//img1 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_1.png)
+
+![img1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_1.png)
+
 Ahora debes seleccionar un modo, como te das cuenta hay  3 opciones: Python 3, Microbit y Circuitpython. En esta ocasión vamos a trabajar con Python 3, pero a medida en que vayas avanzando puedes experimentar con las otras.
 Cuando el programa se abre verás una pantalla, que en su mayoría es blanca, este espacio es para que puedas adecuar los bloques para tus proyectos, piensa en ella como tú hoja de programador.
-//img2 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_2.png)
+
+![img2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_2.png)
 
 En la parte superior encontrarás una barra para crear, abrir y guardar tus proyectos; este último es muy importante porque si no lo haces podrás perder el trabajo de todo una mañana. En las configuraciones podrás cambiar el fondo de tu entorno, por tonos claros, oscuros, tú eliges el estilo.
 
-//img3 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_3.png)
+![img3 ](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_3.png)
 
 Este botón pone en marcha tu proyecto, es como darle play a una canción.
 
-//img4 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_4.png)
+![img4 ](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_4.png)
 
 En la parte izquierda de la pantalla encontrarás varias opciones que te permitirán empezar a crear tus proyectos. Te mostraremos una pequeña descripción, pero no te preocupes, no queremos que los memorices ni te los aprendas en un segundo. Recuerda, la práctica hace al maestro, en la medida que vayas avanzando entenderás cada vez más lo que estamos hablando. 
 
@@ -58,8 +61,10 @@ Cada pestaña cuenta con una serie de bloques que cumplen una función específi
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_18.png)| Esta librería es útil para realizar gráficos de una manera sencilla, usando coordenadas.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_20.png)| Con esta librería puedes interactuar con la cámara de tu K3OS.|
 
-## 1. Bloques de entradas y salidas:
-## 2. Bloques de Variables:
+## 1. Bloques de importación:
+## 2. Bloques de propósito general:
+## 3. Bloques de entradas y salidas:
+## 4. Bloques de variables:
 
 Una variable es donde puedes guardar datos ya sean números o letras, con Edublocks esto será muy fácil.
 
@@ -70,7 +75,7 @@ Asignamos un nuevo nombre a la variable, lo llamamos "Nombre" pero tu le puedes 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_4.png)
 
 
-Ahora le daremos un valor a "Nombre", en este caso es un texto "Edublocks" lo debemos escribir acompañado de comillas esto es para que se entienda como una secuencia de numeros o letras .Y con print (imprimir) pedimos que nos muestre ese texto arrastrando el bloque ovalado al espacio en blanco que trae el bloque "print".
+Ahora le daremos un valor a "Nombre", en este caso es un texto "Edublocks" lo debemos escribir acompañado de comillas esto es para que se entienda como una secuencia de números o letras .Y con print (imprimir) pedimos que nos muestre ese texto arrastrando el bloque ovalado al espacio en blanco que trae el bloque "print".
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_2.png)
 
@@ -91,7 +96,7 @@ Las variables también las puedes usar como se ve en la tabla:
 
 
 
-## 3. Bloques condicionales: 
+## 5. Bloques condicionales: 
 
 
 
@@ -135,7 +140,7 @@ Si observas el bloque, te darás cuenta de que puedes comparar dos valores que p
 
 Puede parecerte un poco abrumador este bloque, pero una vez que te aprendes las condiciones, es muy sencillo, lo que debes recordar, es que este bloque te da un resultado verdadero o falso, según la condición seleccionada. 
 
-Continuando con el ejemplo, lo único que falta es añadirle una condición al bloque “if”, en este caso debes comparar el estado del botón que esta guardado en la variable “estadoBoton” con 1 usando el símbolo ”==”, de esta manera cuando “estadoBoton” sea 1 (Boton presionado), la condición será verdadera, y cuando “estadoBoton” sea 0 (Boton no presionado), la condición será falsa.
+Continuando con el ejemplo, lo único que falta es añadirle una condición al bloque “if”, en este caso debes comparar el estado del botón que esta guardado en la variable “estadoBoton” con 1 usando el símbolo ”==”, de esta manera cuando “estadoBoton” sea 1 (Botón presionado), la condición será verdadera, y cuando “estadoBoton” sea 0 (Botón no presionado), la condición será falsa.
 
 
 
@@ -159,7 +164,7 @@ Los demás bloques de esta pestaña no son totalmente esenciales, puedes para cr
 |![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG)                                        | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla|
 |![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG)                                        | Bloque de operación lógica	 | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sea verdadero. Cuando usas and, el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
 
-## Bloques tipo Bucle: 
+## 6. Bloques tipo Bucle: 
 
 Imagina que deseas ejecutar una tarea de manera repetitiva en tu proyecto, que tal 10 veces, que tal 100 veces, que tal que deseas que nunca se detenga. Muy bien, aquí es donde aparecen los bloques tipo bucle, con estos bloques, te ahorras colocar los mismos bloques, por cada vez que quieras ejecutar una tarea. 
 
@@ -193,7 +198,7 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 
 Esto sera divertido, como ya lo notaste tu k3OS cuenta con una cámara, que te permite tomar fotos, hacer reconocimiento de rostro, vamos a crear un proyecto con tu cámara, en Edublocks, con lo aprendido;
 
-En esta imagen puedes notar que hay bloques de las pestañas; Gpiozero, variables, logic, loops.
+En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variables, logic, loops.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cam_1.png)
 
