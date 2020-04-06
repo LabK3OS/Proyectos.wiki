@@ -62,6 +62,11 @@ Cada pestaña cuenta con una serie de bloques que cumplen una función específi
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_20.png)| Con esta librería puedes interactuar con la cámara de tu K3OS.|
 
 ## 1. Bloques de importación:
+
+Los bloques de importación los puedes encontrar en la primera pestaña de color rosa, sirven para llamar una librería dentro de código. Pero ¿Qué es una librería?, Una librería es un fragmento de código que otra persona escribió para utilizar una funcionalidad específica, imagínate que tuvieras que crear todo el código desde cero, por ejemplo para tomar una foto con la cámara de K3OS, sería una tarea muy complicada para un principiante, para eso están las librerías, te hacen la vida más fácil, gracias a ellas, estas tareas que pueden ser complejas, se convierten en un solo bloque que ejecuta esa tarea que quieres hacer.
+
+![imp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_0.png)
+
 ## 2. Bloques de propósito general:
 ## 3. Bloques de entradas y salidas:
 ## 4. Bloques de variables:
