@@ -180,6 +180,9 @@ A continuación, hay un ejemplo aplicado en el ejercicio que realizaste con los 
 Este bloque es adecuado cuando quieres ejecutar una tarea, un numero de veces determinado. En este bloque se utiliza una variable numérica, y se le asigna un rango determinado. Cada vez que se ejecuta la tarea, la variable se incrementa en 1. A continuación hay un programa que puedes probar tu mismo y te permitirá entender mejor como funciona este bloque.
 
 ![for_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_4.png)
+
+Como puedes ver, asignamos una variable llamada “i”, al bloque for, con un rango de 0 a 5. Luego colocamos un bloque “print”, dentro del bloque for, para que se imprima en consola el valor de la variable en cada repetición. Si ejecutaste tu mismo el programa, podrás observar lo siguiente en la imagen. 
+
 ![for_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_6.png)
 
 
