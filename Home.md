@@ -62,6 +62,16 @@ Cada pestaña de esta barra cuenta con una serie de bloques que cumplen una func
 
 ## 1. Bloques de Variables:
 
+Una variable es donde puedes guardar datos que se utilizan en un tu programa. 
+Las variables se utilizan para:
+
+|||
+| :---: |:---:|
+|Guardar |datos y estados.|
+|Asignar| valores de una variable a otra.|
+|Representar| valores dentro de una expresión matemática.|
+|Mostrar| valores por pantalla.|
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_1.png)
 
 ## 2. Bloques de entradas y salidas:
