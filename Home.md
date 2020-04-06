@@ -10,7 +10,7 @@ Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos n
 |  | Herramienta | Descripción |
 | :---: |:---:| --- |
 | ![tab1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab1.png) | SONIC PI       | Esta herramienta te permitirá encontrar lo necesario para entrar al ritmo de la música  "Sonido, sí, sí, sí, sonido, 1, 2,3, sonido".                   |
-| ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te ayuda a hacer creaciones artisticas y visuales a tus proyectos.  | 
+| ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te ayuda a hacer creaciones artísticas y visuales a tus proyectos.  | 
 | ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | Juega Minecraft y crea tu propio imperio.                                                    |
 | ![tab4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab4.png)         | NUMPTY PHYSICS | Diviértete con  física y crayones.                                  |
 | ![tab6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab_6.png)         | EduBlocks      | La herramienta principal de K3OS                                     |
