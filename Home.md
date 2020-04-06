@@ -66,6 +66,17 @@ Cada pestaña cuenta con una serie de bloques que cumplen una función específi
 Los bloques de importación los puedes encontrar en la primera pestaña de color rosa, sirven para llamar una librería dentro de código. Pero ¿Qué es una librería?, Una librería es un fragmento de código que otra persona escribió para utilizar una funcionalidad específica, imagínate que tuvieras que crear todo el código desde cero, por ejemplo para tomar una foto con la cámara de K3OS, sería una tarea muy complicada para un principiante, para eso están las librerías, te hacen la vida más fácil, gracias a ellas, estas tareas que pueden ser complejas, se convierten en un solo bloque que ejecuta esa tarea que quieres hacer.
 
 ![imp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_0.png)
+Cada bloque de importación (librería), te permite traer una funcionalidad específica a Edublocks, esto lo aprenderás poco a poco, por ahora quédate con que, en caso de que necesites una funcionalidad en particular, lo aprenderás más adelante 
+
+¡Empieza a usar a EduBlocks, coloca tus primeros bloques!
+
+Te invito a que coloques dos bloques, “importar time” e “importar gpiozero”, el primero sirve para traer la funcionalidad de espera de tiempo, y el segundo para usar las entradas y salidas físicas de K3OS, con lo que podrás conectar sensores, motores, leds, etc.
+
+Para colocar los bloques, solo debes arrastrar el bloque que quieras al fondo blanco, y para unir dos bloques solo debes acercarlos uno debajo del otro, deberías ver tu K3OS lo siguiente: 
+
+
+
+![imp_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_2.png)
 
 ## 2. Bloques de propósito general:
 ## 3. Bloques de entradas y salidas:
