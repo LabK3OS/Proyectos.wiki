@@ -147,11 +147,12 @@ Por último, debes colocar el bloque condición en el bloque if, esto lo puedes 
 	
 
 ![if_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_10.png)
+
 Si eres muy observador, te habrás preguntado,  ¿Qué debo hacer en caso de que quiera hacer dos tareas, una en caso de que la condición se cumpla, y una en caso de que no?, Además en este código en ningún momento se apaga el led. Bien, aquí es donde entra el bloque “else”, este bloque te permite ejecutar una tarea, en caso de que la condición del bloque “if”, que se encuentra encima del bloque “else”, no se cumpla,  así que lo único que debes hacer es colocar el bloque “else” debajo del bloque if, y dentro de él, colocar la tarea que quieres ejecutar en caso de que la condición no se cumpla, en este caso, apagar el led.
 
 ![if_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_12.png)
 
-Los demás bloques de esta pestaña no son totalmente esenciales, te las puedes arreglar para crear tus proyectos sin utilizarlos, sin embargo, son muy útiles y permiten que tu proyecto sea más fácil de desarrollar, y más fácil de entender. A continuación, encontraras una pequeña descripción de estos bloques
+Los demás bloques de esta pestaña no son totalmente esenciales, puedes para crear tus proyectos sin utilizarlos, sin embargo, son muy útiles y permiten que tu proyecto sea más fácil de desarrollar, y más fácil de entender. A continuación, encontraras una pequeña descripción de estos bloques
 
 | Signo | Nombre del Bloque | Funcionamiento |
 | :----------------: | :---: |---------|
