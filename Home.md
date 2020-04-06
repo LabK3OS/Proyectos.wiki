@@ -97,10 +97,12 @@ Cuando le des RUN veras esto en tu consola:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_3.png)
 
-Veamos otro ejemplo, esta vez asignando a la variable un valor numérico.
+Veamos otro ejemplo, esta vez asignando a la variable un valor numérico. 1,2,3 sera el valor que le asignemos a esta variable, y dentro de su bloque arrastraremos un bloque de math para hacer cualquier operacion matematica. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_5.png)
 
+
+La operacion que realizo fue la que se selecciono y es una multiplicacion, en esta img vemos la respuesta por consola.
  
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_6.png)
 
