@@ -166,7 +166,7 @@ Los demás bloques de esta pestaña no son totalmente esenciales, puedes para cr
 Imagina que deseas ejecutar una tarea de manera repetitiva en tu proyecto, que tal 10 veces, que tal 100 veces, que tal que deseas que nunca se detenga. Muy bien, aquí es donde aparecen los bloques tipo bucle, con estos bloques, te ahorras colocar los mismos bloques, por cada vez que quieras ejecutar una tarea. 
 
 
-![for_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.png)
+![for_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_0.png)
 
 
 # Primer proyecto: Tu Camara
