@@ -79,7 +79,7 @@ Para colocar los bloques, solo debes arrastrar el bloque que quieras al fondo bl
 
 ![imp_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_2.png)
 
-## 4. Bloques de variables:
+## 2. Bloques de variables:
 
 Una variable es donde puedes guardar datos ya sean números o letras, con Edublocks esto será muy fácil.
 
@@ -108,8 +108,23 @@ Las variables también las puedes usar como se ve en la tabla:
 |Asignar| valores de una variable a otra.|
 |Representar| valores dentro de una expresión matemática.|
 
-## 2. Bloques de propósito general:
-## 3. Bloques de entradas y salidas:
+## 3. Bloques de propósito general:
+
+![gp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_0.png)
+
+| Bloque | Nombre del Bloque | Funcionamiento |
+| :---: | :---: |------------- |
+| ![gp_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_2.png) | |
+| ![gp_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_4.png) | |
+| ![gp_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_6.png) | |
+| ![gp_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_8.png) | |
+| ![gp_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_10.png) | |
+| ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_12.png) | |
+| ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_14.png) | |
+| ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_16.png) | |
+
+
+## 4. Bloques de entradas y salidas:
 
 
 
