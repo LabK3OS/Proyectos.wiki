@@ -1,55 +1,53 @@
 # Que es K3OS?
 
-K3OS es una puerta al nuevo conocimiento. Descubre un mundo lleno de tecnología y posibilidades. Interactua con k3OS en lo virtual y lo real, tu K3OS se conecta al mundo a través de leds, motores, sensores, botones y más componentes con las entradas y salidas que trae, para controlar tu proyecto, aunque si no los tienes también puedes usar tu K3OS para crear videojuegos, tomar fotografías y hacer reconocimiento de tu rostro, programar una secuencia de sonidos, crear tu propia interfaz gráfica, y además lo puedes hacer al tiempo.
+K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel. Es un laboratorio de aprendizaje en donde puedes: programar leds, motores, sensores, botones, entre otros componentes y esto lo puedes hacer con las entradas y salidas que trae. 
+No es necesario que tengas estos componentes también hay otros programas que puedes utilizar para crear videojuegos, programar secuencia de sonidos, crear interfaces gráficas  tomar fotografías y qué tal hacer reconocimiento, hacer reconocimiento de rostros. ¡Seguro con todo esto se te ocurrirán cosas increíbles!
 
 Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos no la necesitaras.
 
-# Que herramientas tiene K3OS
-Encontraras las siguientes herramientas en tu K3OS para que tu imaginación no pare.
+# ¿Qué herramientas tiene tu K3OS?
 
 |  | Herramienta | Descripción |
 | :---: |:---:| --- |
-| ![tab1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab1.png) | SONIC PI       | sonido 1,2,3. Esta herramienta te permitirá encontrar lo necesario para entrar al ritmo de la música.                   |
-| ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te ayuda a crear tu propia interfaz gráfica.  | 
-| ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | Es hora de jugar.                                                    |
+| ![tab1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab1.png) | SONIC PI       | Esta herramienta te permitirá encontrar lo necesario para entrar al ritmo de la música  "Sonido, sí, sí, sí, sonido, 1, 2,3, sonido".                   |
+| ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te ayuda a que tus proyectos sean mas llamativos.  | 
+| ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | Juega Minecraft y crea tu propio imperio.                                                    |
 | ![tab4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab4.png)         | NUMPTY PHYSICS | Diviértete con  física y crayones.                                  |
 | ![tab6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab_6.png)         | EduBlocks      | La herramienta principal de K3OS                                     |
 
-# Como funciona Edublocks:
+# ¿Cómo funciona Edublocks?
+Edublocks es una herramienta que te permitirá aprender a programar con bloques de una forma divertida.
+También te permitirá trabajar con Processing y Sonic pi al tiempo, esto te llevará hacer proyectos con sonido e imagen a la vez. ¿Listos para descrestar a tus amigos? 
 
-Esta herramienta que trae tu K3OS te va a permitir interactuar con distintos elementos como leds, sensores, botones, y más, con Edublocks aprenderás a programar con bloques de una forma divertida, para que realices todos los proyectos que tienes en mente, también te permitirá trabajar con processing y Sonic pi simultáneamente.
-
-Al ingresar a la herramienta encontraras una consola, está trabajando para darte una buena herramienta, así que en un par de segundos encontraras esta interfaz:
+Al ingresar al programa encontrarás una consola, así que en un par de segundos encontraras esta interfaz:
 //img1 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_1.png)
-Ahora debes seleccionar un modo, tienes 3 opciones; Python 3, microbit, circuitpython. Python 3 es la opción a elegir para trabajar con K3OS.
-
-Ahora vemos una pantalla que en su mayoria es blanca, este espacio es para que puedas adecuar los bloques para  tus proyectos.
-
+Ahora debes seleccionar un modo, como te das cuenta hay  3 opciones: Python 3, Microbit y Circuitpython. En esta ocasión vamos a trabajar con Python 3, pero a medida en que vayas avanzando puedes experimentar con las otras.
+Cuando el programa se abre verás una pantalla, que en su mayoría es blanca, este espacio es para que puedas adecuar los bloques para tus proyectos, piensa en ella como tú hoja de programador.
 //img2 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_2.png)
 
- En la parte superior encuentras una barra para que puedas; Crear, abrir y guardar tus proyectos, y en las configuraciones podrás cambiar el fondo de tu entorno, por tonos claros, oscuros.
+En la parte superior encontrarás una barra para crear, abrir y guardar tus proyectos; este último es muy importante porque si no lo haces podrás perder el trabajo de todo una mañana. En las configuraciones podrás cambiar el fondo de tu entorno, por tonos claros, oscuros, tú eliges el estilo.
 
 //img3 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_3.png)
 
-Acá pones en marcha tu proyecto.
+Este botón pone en marcha tu proyecto, es como darle play a una canción.
 
 //img4 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_4.png)
 
-En la parte izquierda de la pantalla encuentras las herramientas para usar tus bloques.
+En la parte izquierda de la pantalla encontrarás varias opciones que te permitirán empezar a crear tus proyectos. Te mostraremos una pequeña descripción, pero no te preocupes, no queremos que los memorices ni te los aprendas en un segundo. Recuerda, la práctica hace al maestro, en la medida que vayas avanzando entenderás cada vez más lo que estamos hablando. 
 
 #Los colores:
 
-Cada pestaña de esta barra cuenta con una serie de bloques que cumplen una función específica y tienen un color en común, para que puedas reconocerlos fácilmente:
+Cada pestaña cuenta con una serie de bloques que cumplen una función específica y si te das cuenta tienen un color diferente, es para que puedas reconocerlo fácilmente. 
 |  | Herramienta |
 | :---: |:---:|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_1.png)|En esta pestaña puedes encontrar las librerías que vas a importar, cada vez que necesites utilizar una funcionalidad especifica de Edublocks. |
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_2.png)|Aquí puedes crear variables, expresiones que pueden tomar distintos valores, ya sean números o palabras.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_1.png)| Aquí encontrarás las librerías que vas a importar, ¿librerías, importar? no te preocupes ya lo entenderás. |
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_2.png)| En esta categoría podrás crear variables, estas son expresiones que pueden tomar distintos valores, ya sean números o palabras.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_3.png)|En esta pestaña puedes encontrar bloques que te permitirán imprimir palabras, asignar tiempos, ejecutar funciones, entre otros.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_4.png)|La parte lógica de tu código, que te permite ejecutar una tarea según se cumpla una condición u otra.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_5.png)|Aquí puedes crear secuencias de números, fotos, letras, etc.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_6.png)|En esta pestaña se encuentran los bucles, que te permiten ejecutar una tarea de forma repetitiva.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_5.png)| En esta pestaña hay bloques que te permitirán imprimir palabras, asignar tiempos, ejecutar funciones, entre otros.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_6.png)| ¿Sabes qué es un bucle? bueno, en programación es una serie de actividades que se repiten de forma repetitiva. En esta sección encuentras esos bloques que hacen acciones una y otra vez.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_7.png)|Las definiciones te permiten crear funciones y objetos.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_8.png)|Con los bloques de esta pestaña puedes realizar operaciones matemáticas. ¿Te asustan las matemáticas? No te preocupes, ¡Edublocks se encarga de ellas!|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_8.png)| ¿Te asustan las matemáticas? No te preocupes, Edublocks se encarga de ellas. Con los bloques de esta pestaña puedes realizar estas operaciones en un dos por tres.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_9.png)|Puedes crear gráficos fácilmente con la librería de creación de gráficos.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_10.png)|Te permite obtener números aleatorios con las características que desees.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_11.png)|Esta herramienta está incluida en Edublocks, y te permite generar interfaz gráfica del proyecto en el que estés trabajando. Deja que tu imaginación fluya y visualízala con processing.|
