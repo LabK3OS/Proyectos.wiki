@@ -71,7 +71,7 @@ Asignamos un nuevo nombre a la variable, lo llamamos "Nombre" pero tu le puedes 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_4.png)
 
 
-Ahora le daremos un valor a "Nombre", en este caso es un texto "Edublocks" lo debemos escribir acompañado de comillas .Y con print (imprimir) pedimos que nos muestre ese texto arrastrando el bloque ovalado al espacio en blanco que trae el bloque "print".
+Ahora le daremos un valor a "Nombre", en este caso es un texto "Edublocks" lo debemos escribir acompañado de comillas esto es para que se entienda como una secuencia de numeros o letras .Y con print (imprimir) pedimos que nos muestre ese texto arrastrando el bloque ovalado al espacio en blanco que trae el bloque "print".
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_2.png)
 
