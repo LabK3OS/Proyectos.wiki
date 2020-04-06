@@ -154,7 +154,7 @@ Por último, debes colocar el bloque condición en el bloque if, esto lo puedes 
 
 ![if_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_10.png)
 
-Si eres muy observador, te habrás preguntado,  ¿Qué debo hacer en caso de que quiera hacer dos tareas, una en caso de que la condición se cumpla, y una en caso de que no?, Además en este código en ningún momento se apaga el led. Bien, aquí es donde entra el bloque “else”, este bloque te permite ejecutar una tarea, en caso de que la condición del bloque “if”, que se encuentra encima del bloque “else”, no se cumpla,  así que lo único que debes hacer es colocar el bloque “else” debajo del bloque if, y dentro de él, colocar la tarea que quieres ejecutar en caso de que la condición no se cumpla, en este caso, apagar el led.
+Si eres muy observador, te habrás preguntado, ¿Qué debo hacer en caso de que quiera hacer dos tareas? es decir que una tarea se cumpla y que otra no lo haga. Si te das cuenta y te fijas muy bien en el código aún no hemos escrito el código para que el led esté apagado. Bien, aquí es donde entra el bloque “else”, este bloque te permite ejecutar una tarea, en caso de que la condición del bloque “if”, que se encuentra encima del bloque “else”, no se cumpla, así que lo único que debes hacer es colocar el bloque “else” debajo del bloque if, y dentro de él, colocar la tarea que quieres ejecutar en caso de que la condición no se cumpla, en este caso, apagar el led.
 
 ![if_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_12.png)
 
@@ -196,9 +196,9 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 
 
 
-# Primer proyecto: Tu Camara
+# Proyecto 1: Luces, CÁMARAS y acción.
 
-Esto sera divertido, como ya lo notaste tu k3OS cuenta con una cámara, que te permite tomar fotos, hacer reconocimiento de rostro, vamos a crear un proyecto con tu cámara, en Edublocks, con lo aprendido;
+Esto será divertido, como ya lo notaste tu k3OS cuenta con una cámara, con esta tomaremos fotos y haremos reconocimiento de rostro, si leíste muy bien reconocimiento de rostro. ¿Sabías que ya hay celulares que se puedes desbloquear con esta tecnología? E
 
 En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variables, logic, loops.
 
