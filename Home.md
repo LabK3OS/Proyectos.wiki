@@ -167,7 +167,7 @@ Imagina que deseas ejecutar una tarea de manera repetitiva en tu proyecto, que t
 
 ![for_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_0.PNG)
 
-# Bloque “While”
+### Bloque “While”
 
 El bloque While se utiliza de la misma manera que un bloque condicional, es decir usando un bloque de condición. Es perfecto cuando quieres ejecutar una tarea una y otra vez, y no sabes exactamente cuándo debe parar. Este bloque ejecuta la tarea que contiene si su condición es verdadera, en caso de que la condición sea falsa, la tarea no se ejecuta y el bucle termina, por lo cual Edublocks ejecuta el bloque que sigue después del bloque while.
 
