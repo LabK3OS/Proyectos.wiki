@@ -150,10 +150,10 @@ Los demás bloques de esta pestaña no son totalmente esenciales, te las puedes 
 
 | Signo | Nombre del Bloque | Funcionamiento |
 | :---: | :---: |------------- |
-| ![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.png) | “elif” | Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes encadenar varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
-| ![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.png) | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla|
+| ![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG) | “elif” | Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes encadenar varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
+| ![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG) | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla|
 
-| ![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.png) | Bloque de operación lógica	 | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sea verdadero. Cuando usas and, el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
+| ![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG) | Bloque de operación lógica	 | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sea verdadero. Cuando usas and, el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
 
 # Primer proyecto: Tu Camara
 
