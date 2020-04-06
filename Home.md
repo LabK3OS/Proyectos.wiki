@@ -62,8 +62,19 @@ Cada pestaña de esta barra cuenta con una serie de bloques que cumplen una func
 
 ## 1. Bloques de Variables:
 
-Una variable es donde puedes guardar datos que se utilizan en un tu programa. 
-Las variables se utilizan para:
+Una variable es donde puedes guardar datos ya sean números o letras, Con Edublocks esto será muy fácil.
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_1.png)
+
+Vamos a crear una variable llamada “nombre” y diremos que nombre es igual en este caso a Edublocks. Y con print (imprimir) pedimos que nos muestre ese texto.
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_2.png)
+
+Cuando le des RUN veras esto en tu consola:
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_3.png)
+
+Las variables también las puedes usar como se ve en la tabla:
 
 |||
 | :---: |:---:|
@@ -72,9 +83,8 @@ Las variables se utilizan para:
 |Representar| valores dentro de una expresión matemática.|
 |Mostrar| valores por pantalla.|
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_1.png)
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_2.png)
+
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_3.png)
 
