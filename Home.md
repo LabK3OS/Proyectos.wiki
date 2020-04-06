@@ -174,6 +174,11 @@ El bloque While se utiliza de la misma manera que un bloque condicional, es deci
 A continuación, hay un ejemplo aplicado en el ejercicio que realizaste con los bloques condicionales. En este caso, el bloque tiene una condición “True”, que significa verdadero, es decir que la tarea en su interior se ejecutara una y otra vez, hasta que decidas detener el programa presionando “Esc” en el teclado. 
 
 ![for_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_2.png)
+
+### Bloque for
+
+Este bloque es adecuado cuando quieres ejecutar una tarea, un numero de veces determinado. En este bloque se utiliza una variable numérica, y se le asigna un rango determinado. Cada vez que se ejecuta la tarea, la variable se incrementa en 1. A continuación hay un programa que puedes probar tu mismo y te permitirá entender mejor como funciona este bloque.
+
 ![for_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_4.png)
 ![for_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_6.png)
 
