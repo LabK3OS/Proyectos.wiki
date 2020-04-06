@@ -183,6 +183,9 @@ Como puedes ver, asignamos una variable llamada “i”, al bloque for, con un r
 
 ![for_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_6.png)
 
+La tarea se ejecuta 5 veces, y como podrás observar la variable varia desde 0 hasta 4, por lo que los números definidos en el rango son el valor inicial de la variable, y un valor mayor en 1 al valor final de la variable.
+
+La pestaña tiene además otros bloques, un bloque de variable para que puedas colocar una variable al bloque for de forma rápida, desde la misma pestaña, y otros dos bloques que se utilizan para realizar tareas más avanzadas. Una vez que tengas algo de experiencia, puedes experimentar con ellos.
 
 
 
