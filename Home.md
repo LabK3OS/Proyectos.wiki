@@ -86,8 +86,6 @@ Las variables también las puedes usar como se ve en la tabla:
 
 
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_3.png)
-
 ## 2. Bloques de entradas y salidas:
 ## 3. Bloques condicionales: 
 
