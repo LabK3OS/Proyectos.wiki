@@ -54,9 +54,7 @@ Cada pestaña de esta barra cuenta con una serie de bloques que cumplen una func
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_10.png)|Te permite obtener números aleatorios con las características que desees.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_11.png)|Esta herramienta está incluida en Edublocks, y te permite generar interfaz gráfica del proyecto en el que estés trabajando. Deja que tu imaginación fluya y visualízala con processing.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_12.png)|Con esta librería puedes interactuar con el videojuego minecraft.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_13.png)|Con esta librería puedes controlar las entradas y salidas de tu k3OS.|
-||Control de entradas de gpiozero.|
-||Control de salidas de gpiozero.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_13.png)|Con esta librería puedes controlar las entradas y salidas de tu k3OS, encontrando sub pestañas para controlar entradas de gpiozero y control de salidas de gpiozero. |
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_14.png)|Te gustan los sonidos, esta librería es perfecta para ti.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_17.png)| Con esta librería, es posible ejecutar diferentes tareas de forma simultánea, esta librería es perfecta si quieres desarrollar un proyecto con interfaz gráfica, y reproducir sonido al mismo tiempo. |
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_18.png)|Con esta librería puedes ejecutar varias tareas al mismo tiempo.|
@@ -68,12 +66,12 @@ Una variable es donde puedes guardar datos ya sean números o letras, Con Edublo
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_1.png)
 
-Asignamos un nuevo nombre a la variable, lo llamamos "Nombre" pero tu le puedes dejar la palabra o valor que desees.Ahora solo queda arrastrar este bloque al espacio de trabajo.
+Asignamos un nuevo nombre a la variable, lo llamamos "Nombre" pero tu le puedes dejar la palabra o valor que desees. En la img vemos como se crea un bloque y a vez un bloque de forma ovalada, este ultimo nos sirve para llamarlo en otro bloque que puede pertenecer a otra pestaña, veamos como funciona, arrastremos los bloques al espacio de trabajo.
  
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_4.png)
 
 
-Ahora le daremos un valor a "Nombre", en este caso es un texto "Edublocks" . Y con print (imprimir) pedimos que nos muestre ese texto.
+Ahora le daremos un valor a "Nombre", en este caso es un texto "Edublocks" .Y con print (imprimir) pedimos que nos muestre ese texto arrastrando el bloque ovalado al espacio en blanco que trae el bloque "print".
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_2.png)
 
