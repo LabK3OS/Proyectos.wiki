@@ -68,7 +68,12 @@ Una variable es donde puedes guardar datos ya sean números o letras, Con Edublo
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_1.png)
 
-Vamos a crear una variable llamada “nombre” y diremos que nombre es igual en este caso a Edublocks. Y con print (imprimir) pedimos que nos muestre ese texto.
+Asignamos un nuevo nombre a la variable, lo llamamos "Nombre" pero tu le puedes dejar la palabra o valor que desees.Ahora solo queda arrastrar este bloque al espacio de trabajo.
+ 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_4.png)
+
+
+Ahora le daremos un valor a "Nombre", en este caso es un texto "Edublocks" . Y con print (imprimir) pedimos que nos muestre ese texto.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_2.png)
 
