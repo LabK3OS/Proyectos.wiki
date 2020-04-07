@@ -1,7 +1,7 @@
 # Que es K3OS?
 
 K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel. Es un laboratorio de aprendizaje en donde puedes: programar leds, motores, sensores, botones, entre otros componentes y esto lo puedes hacer con las entradas y salidas que trae. 
-No es necesario que tengas estos componentes también hay otros programas que puedes utilizar para crear videojuegos, programar secuencia de sonidos, crear interfaces gráficas  tomar fotografías y qué tal hacer reconocimiento, hacer reconocimiento de rostros. ¡Seguro con todo esto se te ocurrirán cosas increíbles!
+No es necesario que tengas estos componentes también hay otros programas que puedes utilizar para crear videojuegos, programar secuencia de sonidos, crear animaciones llamativas y darle color a tus proyectos, tomar fotografías y qué tal hacer reconocimiento, hacer reconocimiento de rostros. ¡Seguro con todo esto se te ocurrirán cosas increíbles!
 
 Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos no la necesitaras.
 
@@ -10,8 +10,8 @@ Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos n
 |  | Herramienta | Descripción |
 | :---: |:---:| --- |
 | ![tab1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab1.png) | SONIC PI       | Esta herramienta te permitirá encontrar lo necesario para entrar al ritmo de la música  "Sonido, sí, sí, sí, sonido, 1, 2,3, sonido".                   |
-| ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te ayuda a hacer creaciones artísticas y visuales a tus proyectos.  | 
-| ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | Juega Minecraft y crea tu propio imperio.                                                    |
+| ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te permite sacar tu lado artistico y darle color a tus ideas.  | 
+| ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | Juega Minecraft y crea tu propio imperio con bloques pixelados.                                                    |
 | ![tab4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab4.png)         | NUMPTY PHYSICS | Diviértete con  física y crayones.                                  |
 | ![tab6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab_6.png)         | EduBlocks      |Dale ordenes a tus componentes electrónicos como encender o apagar un motor o led, por medio de los bloques de programación  que trae para ti.                                  |
 
