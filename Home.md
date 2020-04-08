@@ -72,7 +72,7 @@ Cada pestaña cuenta con una serie de bloques que cumplen una función específi
 
 ## 1. Bloques de importación:
 
-Los bloques de importación los puedes encontrar en la primera pestaña de color rosa, sirven para llamar una librería dentro de un código. ¿una librería? así es, en programación es un fragmento de código que otra persona escribió para utilizar una funcionalidad especíﬁca. Imagínate que te vas a reunir con tus amigos para preparar una receta, lo primero que hay que hacer es cortar la cebolla en julianas y tu no sabes hacerlo, pero un amigo tuyo sí, él se encarga de cortar la cebolla para que la receta pueda continuar. (Este ejemplo se puede cambiar es solo una sugerencia). En este caso tu amigo es la librería que corta las cebollas, en programación es lo mismo, traemos a nuestro código librerías que ya tienen tareas desarrolladas, la verdad si somos sinceros estas hacen tú vida menos complicada. 
+Los bloques de importación los puedes encontrar en la primera pestaña de color rosa, sirven para llamar una librería dentro de un código. ¿una librería? así es, en programación es un fragmento de código que otra persona escribió para utilizar una funcionalidad especíﬁca. Imagínate que te vas a reunir con tus amigos para jugar parques pero tu sabes acomodar las fichas al inicio del juego, pero un amigo tuyo si, el se encarga de acomodar las fichas, para que el juego comience. En este caso tu amigo es la librería que acomoda las fichas, en programación es lo mismo, traemos a nuestro código librerías que ya tienen tareas desarrolladas, la verdad si somos sinceros estas hacen tú vida menos complicada. 
 
 ![imp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_0.png)
 
@@ -80,7 +80,7 @@ A las librerías vamos a llamarlas bloques de importación, en Edublocks puedes 
 
 ¿Listo para la acción? Es hora de que coloques tus primeros bloques, este es solo el inicio de un mundo lleno de posibilidades
 
-Busca la categoría "imports" allí encontrarás el bloque 1, luego en la misma categoría encontraras el bloque 2.  El primero sirve para traer la funcionalidad de espera de tiempo,  (Expliquemos esto que puede hacer). Con el segundo podemos usar las entradas y salidas físicas de K3OS. 
+Busca la categoría "imports" allí encontrarás el bloque 1, luego en la misma categoría encontraras el bloque 2.  El primero sirve para traer la funcionalidad de espera de tiempo, has notado que los semáforos toman un tiempo de espera en cada bombilla, esos tiempos los podemos asignar con esta funcionalidad. Con el segundo podemos usar las entradas y salidas físicas de K3OS. 
 
 Para colocar los bloques solo debes arrastrarlo a la hoja del programador. Si quieres unir  dos bloques solo debes acercarlos uno debajo del otro, como un rompecabezas, las fichas encajan perfectamente. Así debe lucir tú código:
 
