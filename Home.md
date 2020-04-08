@@ -1,6 +1,7 @@
 # Que es K3OS?
 
-K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel, con K3OS puedes desarrollar tus proyectos conectando tu mundo físico con el virtual. interactua con tu realidad. Es un laboratorio de aprendizaje en donde puedes: programar leds, motores, sensores, botones, entre otros componentes y esto lo puedes hacer con las entradas y salidas que trae. 
+K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel, con K3OS puedes desarrollar tus proyectos conectando tu mundo físico con el virtual. interactua con tu realidad. Es un laboratorio de aprendizaje En donde lograras programar leds, motores, sensores, botones, entre otros componentes. ¡Si!  esto se puede, notaste que tu k3OS cuenta con unos cuantos conectores en su lado derecho e izquierdo, pues estos son la puerta para que tus leds enciendan, tus motores anden, tus sensores detecten.
+
 No es necesario que tengas estos componentes también hay otros programas que puedes utilizar para crear videojuegos, programar secuencia de sonidos, crear animaciones llamativas y darle color a tus proyectos, tomar fotografías y qué tal hacer reconocimiento, hacer reconocimiento de rostros. ¡Seguro con todo esto se te ocurrirán cosas increíbles!
 
 Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos no la necesitaras.
@@ -13,13 +14,13 @@ Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos n
 | ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te permite sacar tu lado artístico y darle color a tus ideas.  | 
 | ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | te gustan los vieojuegos? Juega Minecraft y crea tu propio imperio.         
                                            |
-| ![tab4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab4.png)         | NUMPTY PHYSICS |  Toma el crayon, crea diviértete y sumérgete en el mundo de la física .                                  |
-| ![tab6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab_6.png)         | EduBlocks      |Entra al mundo virtual con la programación de Edublokcs creando programas con tan solo arrastrar bloques de tonos divertidos.              |
+| ![tab4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab4.png)         | NUMPTY PHYSICS |  Toma el crayon, crea diviértete y sumérgete en el mundo de la física  |
+| ![tab6] (https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab_6.png)    | EduBlocks      |Entra al mundo virtual con la programación de Edublokcs creando programas con tan solo arrastrar bloques de tonos divertidos.              |
 
 # ¿Cómo funciona Edublocks?
 
 
-Edublocks es una herramienta que te acercara al mundo de la programación de una forma divertida con bloques de tonos llamativos 
+Edublocks es una herramienta que te acercara al mundo de la programación de una forma divertida.
 
 Y no solo eso también puedes usar programas como processing y Sonic pi para darle vida a tus proyectos con imágenes y sonidos.  y que crees! Puedes traerlos fuera de la pantalla con tus GPIOS que son las entradas y salidas que tiene tu K3OS, todo esto lo puedes hacer desde Edublocks. ¿Listos para descrestar a tus amigos?  
 
@@ -72,7 +73,7 @@ Cada pestaña cuenta con una serie de bloques que cumplen una función específi
 
 ## 1. Bloques de importación:
 
-Los bloques de importación los puedes encontrar en la primera pestaña de color rosa, sirven para llamar una librería dentro de un código. ¿una librería? así es, en programación es un fragmento de código que otra persona escribió para utilizar una funcionalidad especíﬁca. Imagínate que te vas a reunir con tus amigos para jugar parques pero tu sabes acomodar las fichas al inicio del juego, pero un amigo tuyo si, el se encarga de acomodar las fichas, para que el juego comience. En este caso tu amigo es la librería que acomoda las fichas, en programación es lo mismo, traemos a nuestro código librerías que ya tienen tareas desarrolladas, la verdad si somos sinceros estas hacen tú vida menos complicada. 
+Los bloques de importación los puedes encontrar en la primera pestaña de color rosa, sirven para llamar una librería dentro de un código. ¿una librería? así es, en programación es un fragmento de código que otra persona escribió para utilizar una funcionalidad especíﬁca. Imagínate que te vas a reunir con tus amigos para jugar parques pero tu no sabes acomodar las fichas al inicio del juego, pero un amigo tuyo si, el se encarga de acomodar las fichas, para que el juego comience. En este caso tu amigo es la librería que acomoda las fichas, en programación es lo mismo, traemos a nuestro código librerías que ya tienen tareas desarrolladas, la verdad si somos sinceros estas hacen tú vida menos complicada. 
 
 ![imp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_0.png)
 
@@ -80,7 +81,7 @@ A las librerías vamos a llamarlas bloques de importación, en Edublocks puedes 
 
 ¿Listo para la acción? Es hora de que coloques tus primeros bloques, este es solo el inicio de un mundo lleno de posibilidades
 
-Busca la categoría "imports" allí encontrarás el bloque 1, luego en la misma categoría encontraras el bloque 2.  El primero sirve para traer la funcionalidad de espera de tiempo, has notado que los semáforos toman un tiempo de espera en cada bombilla, esos tiempos los podemos asignar con esta funcionalidad. Con el segundo podemos usar las entradas y salidas físicas de K3OS. 
+Busca la categoría "imports" allí encontrarás el bloque 1, luego en la misma categoría encontraras el bloque 2.  El primero sirve para traer la funcionalidad de espera de tiempo,has notado que cuando vamos a cruzar la calle, esperamos a que los carros se detengan cuando el semáforo está en rojo, para que los peatones crucemos. Y si te digo que esos tiempos de espera están programados, para esto utilizan este bloque. Con el segundo podemos usar las entradas y salidas físicas de K3OS. 
 
 Para colocar los bloques solo debes arrastrarlo a la hoja del programador. Si quieres unir  dos bloques solo debes acercarlos uno debajo del otro, como un rompecabezas, las fichas encajan perfectamente. Así debe lucir tú código:
 
@@ -142,10 +143,10 @@ explicar que los bloques los vamos a encontrar en ingles
 
 
 
-Los condicionales permiten ejecutar una tarea;  dependiendo de si esta se cumple hace esto, y si no hace lo otro. Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta son de color verde. Para entenderlos mucho mejor hagamos un ejercicio:
+Los condicionales nos dan opciones, quieres salir a jugar, sin embargo, tu profe te dejo tarea, pides permiso para salir, es probable que en casa te digan que primero hagas la tarea y enseguida puedes ir a jugar. Así funcionan las condicionales si se hace la tarea, puede hacer una nueva, pero si no se cumple realizara una tarea distinta. Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta son de color verde. Para entenderlos mucho mejor hagamos un ejercicio:
 
 Tú misión será encender un led con un botón. La condición es la siguiente:
-Si el botón está presionado el led se encenderá, sino este estará apagado. Primero busca los componentes, luego conecta el led en el pin 19 y el botón en el pin 20 que se encuentran en las salidas y entradas de tu k3os, las encargadas de llevar información para que tus componentes funcionen.
+Si el botón está presionado el led se encenderá, sino este estará apagado. Primero busca los componentes, luego conecta el led en el pin 19 y el botón en el pin 20 que se encuentran en las salidas y entradas de tu k3os, estas son las encargadas de llevar electricidad a tus componentes gracias a la programación que estás haciendo, y tus componentes funcionaran para que tú los veas.
 
 
  
@@ -202,7 +203,7 @@ Los demás bloques de esta pestaña no son totalmente esenciales, puedes para cr
 
 | Signo | Nombre del Bloque | Funcionamiento |
 | :----------------: | :---: |---------|
-|![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG)                                          | “elif” | Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes encadenar varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
+|![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG)                                          | “elif” | Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes crear una secuencia de varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
 |![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG)                                        | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla|
 |![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG)                                        | Bloque de operación lógica	 | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sea verdadero. Cuando usas and, el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
 
@@ -210,7 +211,7 @@ Los demás bloques de esta pestaña no son totalmente esenciales, puedes para cr
 
 Si deseas ejecutar una tarea de manera repetitiva en tu proyecto, es decir, que se haga 10 veces, 100, 1000 o  que tal vez nunca se detenga . Pues aquí es donde aparecen los bloques tipo bucle, estos te ahorran mucho trabajo, no vas a tener que colocar 500 veces uno para que haga 500 veces lo mismo.
 
--------si hay electricidad o no-----
+
 
 ![for_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_0.PNG)
 
@@ -224,11 +225,11 @@ Te acuerdas del ejercicio en que prendimos un led con bloques condicionales, bue
 
 ### Bloque for
 
-Este bloque es adecuado cuando quieres ejecutar una tarea, un numero de veces determinado. En este bloque se utiliza una variable numérica, y se le asigna un rango determinado. Cada vez que se ejecuta la tarea, la variable se incrementa en 1. A continuación hay un programa que puedes probar tu mismo y te permitirá entender mejor como funciona este bloque.
+Este bloque es adecuado cuando quieres que tu programa haga una tarea las veces que tú quieras. En este bloque se utiliza una variable de números, como la que viste en el ejemplo y le asignaras un rango determinado. Cada vez que se ejecuta la tarea, la variable se incrementa en 1. A continuación hay un programa que puedes probar tú mismo y te permite entender mejor como funciona este bloque.
 
 ![for_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_4.png)
 
-Como puedes ver, asignamos una variable llamada “i”, al bloque for, con un rango de 0 a 5. Luego colocamos un bloque “print”, dentro del bloque for, para que se imprima en consola el valor de la variable en cada repetición. Si ejecutaste tu mismo el programa, podrás observar lo siguiente en la imagen. 
+¡Viste!  asignamos una variable llamada "i", al bloque “for”, con un rango de 0 a 5. Luego colocamos un bloque "imprimir", dentro del bloque “for”, para que se imprima en consola el valor de la variable en cada repetición. Si ejecutaste tu mismo el programa, podrás observar lo siguiente en la imagen. 
 
 ![for_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_6.png)
 
@@ -240,7 +241,7 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 
 # Proyecto 1: Luces, CÁMARAS y acción.
 
-Esto será divertido, como ya lo notaste tu k3OS cuenta con una cámara, con esta tomaremos fotos y haremos reconocimiento de rostro, si leíste muy bien reconocimiento de rostro. ¿Sabías que ya hay celulares que se puedes desbloquear con esta tecnología? E
+Esto será divertido, como ya lo notaste tu k3OS cuenta con una cámara, con esta tomaremos fotos y haremos reconocimiento de rostro, si leíste muy bien reconocimiento de rostro. ¿Sabías que ya hay celulares que se puedes desbloquear con esta tecnología?
 
 En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variables, logic, loops.
 
