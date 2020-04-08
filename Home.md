@@ -1,6 +1,6 @@
 # Que es K3OS?
 
-K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel. Es un laboratorio de aprendizaje en donde puedes: programar leds, motores, sensores, botones, entre otros componentes y esto lo puedes hacer con las entradas y salidas que trae. 
+K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel, con K3OS puedes desarrollar tus proyectos conectando tu mundo físico con el virtual. interactua con tu realidad. Es un laboratorio de aprendizaje en donde puedes: programar leds, motores, sensores, botones, entre otros componentes y esto lo puedes hacer con las entradas y salidas que trae. 
 No es necesario que tengas estos componentes también hay otros programas que puedes utilizar para crear videojuegos, programar secuencia de sonidos, crear animaciones llamativas y darle color a tus proyectos, tomar fotografías y qué tal hacer reconocimiento, hacer reconocimiento de rostros. ¡Seguro con todo esto se te ocurrirán cosas increíbles!
 
 Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos no la necesitaras.
@@ -9,22 +9,30 @@ Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos n
 
 |  | Herramienta | Descripción |
 | :---: |:---:| --- |
-| ![tab1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab1.png) | SONIC PI       | Esta herramienta te permitirá encontrar lo necesario para entrar al ritmo de la música  "Sonido, sí, sí, sí, sonido, 1, 2,3, sonido".                   |
-| ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te permite sacar tu lado artistico y darle color a tus ideas.  | 
-| ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | Juega Minecraft y crea tu propio imperio con bloques pixelados.                                                    |
-| ![tab4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab4.png)         | NUMPTY PHYSICS | Diviértete con  física y crayones.                                  |
-| ![tab6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab_6.png)         | EduBlocks      |Dale ordenes a tus componentes electrónicos como encender o apagar un motor o led, por medio de los bloques de programación  que trae para ti.                                  |
+| ![tab1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab1.png) | SONIC PI       | Esta herramienta te permite programar, cargar, o crear sonidos. Entra al ritmo de la música  "Sonido, sí, sí, sí, sonido, 1, 2,3, sonido".                   |
+| ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te permite sacar tu lado artístico y darle color a tus ideas.  | 
+| ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | te gustan los vieojuegos? Juega Minecraft y crea tu propio imperio.         
+                                           |
+| ![tab4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab4.png)         | NUMPTY PHYSICS |  Toma el crayon, crea diviértete y sumérgete en el mundo de la física .                                  |
+| ![tab6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab_6.png)         | EduBlocks      |Entra al mundo virtual con la programación de Edublokcs creando programas con tan solo arrastrar bloques de tonos divertidos.              |
 
 # ¿Cómo funciona Edublocks?
-Edublocks es una herramienta que te permitirá aprender a programar con bloques de una forma divertida.
-También te permitirá trabajar con Processing y Sonic pi al tiempo, esto te llevará hacer proyectos con sonido e imagen a la vez. ¿Listos para descrestar a tus amigos? 
 
-Al ingresar al programa encontrarás una consola, así que en un par de segundos encontraras esta interfaz:
+
+Edublocks es una herramienta que te acercara al mundo de la programación de una forma divertida con bloques de tonos llamativos 
+
+Y no solo eso también puedes usar programas como processing y Sonic pi para darle vida a tus proyectos con imágenes y sonidos.  y que crees! Puedes traerlos fuera de la pantalla con tus GPIOS que son las entradas y salidas que tiene tu K3OS, todo esto lo puedes hacer desde Edublocks. ¿Listos para descrestar a tus amigos?  
+
+Al ingresar al programa aparecerá una consola(img negra), 
+
+foto
+
+En un par de segundos entraras a tu programa:
 
 ![img1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_1.png)
 
 Ahora debes seleccionar un modo, como te das cuenta hay  3 opciones: Python 3, Microbit y Circuitpython. En esta ocasión vamos a trabajar con Python 3, pero a medida en que vayas avanzando puedes experimentar con las otras.
-Cuando el programa se abre verás una pantalla, que en su mayoría es blanca, este espacio es para que puedas adecuar los bloques para tus proyectos, piensa en ella como tú hoja de programador.
+Cuando el programa se abra, verás una pantalla, que en su mayoría es blanca, este espacio es para que puedas adecuar los bloques para tus proyectos, piensa en ella como tú hoja de programador, y como un dato en el mundo de la programación a esto se le llama entorno.
 
 ![img2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_2.png)
 
@@ -41,10 +49,11 @@ En la parte izquierda de la pantalla encontrarás varias opciones que te permiti
 #Los colores:
 
 Cada pestaña cuenta con una serie de bloques que cumplen una función específica y si te das cuenta tienen un color diferente, es para que puedas reconocerlo fácilmente. 
+
 |  | Herramienta |
 | :---: |:---:|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_1.png)| Aquí encontrarás las librerías que vas a importar, ¿librerías, importar? no te preocupes ya lo entenderás. |
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_2.png)| En esta categoría podrás crear variables, estas son expresiones que pueden tomar distintos valores, ya sean números o palabras.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_2.png)| variables? Estas son como cajas a las cuales les puedes asignar un nombre y también eliges lo que puedes guardar en ellas  que puede ser números o letras . ya lo veremos en uno de nuestros ejemplos|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_3.png)|En esta pestaña puedes encontrar bloques que te permitirán imprimir palabras, asignar tiempos, ejecutar funciones, entre otros.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_4.png)|La parte lógica de tu código, que te permite ejecutar una tarea según se cumpla una condición u otra.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_5.png)| En esta pestaña hay bloques que te permitirán imprimir palabras, asignar tiempos, ejecutar funciones, entre otros.|
@@ -53,7 +62,7 @@ Cada pestaña cuenta con una serie de bloques que cumplen una función específi
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_8.png)| ¿Te asustan las matemáticas? No te preocupes, Edublocks se encarga de ellas. Con los bloques de esta pestaña puedes realizar estas operaciones en un dos por tres.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_9.png)|Puedes crear gráficos fácilmente con la librería de creación de gráficos.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_10.png)|Te permite obtener números aleatorios con las características que desees.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_11.png)|Esta herramienta está incluida en Edublocks, y te permite generar interfaz gráfica del proyecto en el que estés trabajando. Deja que tu imaginación fluya y visualízala con processing.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_11.png)|Esta herramienta está incluida en Edublocks, y te permite generar interfaz gráfica del proyecto en el que estés trabajando. Deja que tu imaginación fluya y visualiza con processing.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_12.png)|Con esta librería puedes interactuar con el videojuego minecraft.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_13.png)|Con esta librería puedes controlar las entradas y salidas de tu K3OS, encontrando sub pestañas para controlar entradas de gpiozero y control de salidas de gpiozero. |
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_14.png)|Te gustan los sonidos, esta librería es perfecta para ti.|
@@ -63,16 +72,17 @@ Cada pestaña cuenta con una serie de bloques que cumplen una función específi
 
 ## 1. Bloques de importación:
 
-Los bloques de importación los puedes encontrar en la primera pestaña de color rosa, sirven para llamar una librería dentro de código. Pero ¿Qué es una librería?, Una librería es un fragmento de código que otra persona escribió para utilizar una funcionalidad específica, imagínate que tuvieras que crear todo el código desde cero, por ejemplo para tomar una foto con la cámara de K3OS, sería una tarea muy complicada para un principiante, para eso están las librerías, te hacen la vida más fácil, gracias a ellas, estas tareas que pueden ser complejas, se convierten en un solo bloque que ejecuta esa tarea que quieres hacer.
+Los bloques de importación los puedes encontrar en la primera pestaña de color rosa, sirven para llamar una librería dentro de un código. ¿una librería? así es, en programación es un fragmento de código que otra persona escribió para utilizar una funcionalidad especíﬁca. Imagínate que te vas a reunir con tus amigos para preparar una receta, lo primero que hay que hacer es cortar la cebolla en julianas y tu no sabes hacerlo, pero un amigo tuyo sí, él se encarga de cortar la cebolla para que la receta pueda continuar. (Este ejemplo se puede cambiar es solo una sugerencia). En este caso tu amigo es la librería que corta las cebollas, en programación es lo mismo, traemos a nuestro código librerías que ya tienen tareas desarrolladas, la verdad si somos sinceros estas hacen tú vida menos complicada. 
 
 ![imp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_0.png)
-Cada bloque de importación (librería), te permite traer una funcionalidad específica a Edublocks, esto lo aprenderás poco a poco, por ahora quédate con que, en caso de que necesites una funcionalidad en particular, lo aprenderás más adelante 
 
-¡Empieza a usar a EduBlocks, coloca tus primeros bloques!
+A las librerías vamos a llamarlas bloques de importación, en Edublocks puedes encontrar varias.
 
-Te invito a que coloques dos bloques, “importar time” e “importar gpiozero”, el primero sirve para traer la funcionalidad de espera de tiempo, y el segundo para usar las entradas y salidas físicas de K3OS, con lo que podrás conectar sensores, motores, leds, etc.
+¿Listo para la acción? Es hora de que coloques tus primeros bloques, este es solo el inicio de un mundo lleno de posibilidades
 
-Para colocar los bloques, solo debes arrastrar el bloque que quieras al fondo blanco, y para unir dos bloques solo debes acercarlos uno debajo del otro, deberías ver tu K3OS lo siguiente: 
+Busca la categoría "imports" allí encontrarás el bloque 1, luego en la misma categoría encontraras el bloque 2.  El primero sirve para traer la funcionalidad de espera de tiempo,  (Expliquemos esto que puede hacer). Con el segundo podemos usar las entradas y salidas físicas de K3OS. 
+
+Para colocar los bloques solo debes arrastrarlo a la hoja del programador. Si quieres unir  dos bloques solo debes acercarlos uno debajo del otro, como un rompecabezas, las fichas encajan perfectamente. Así debe lucir tú código:
 
 
 
@@ -89,7 +99,7 @@ Asignamos un nuevo nombre a la variable, lo llamamos "Nombre" pero tu le puedes 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_4.png)
 
 
-Ahora le daremos un valor a "Nombre", en este caso es un texto "Edublocks" lo debemos escribir acompañado de comillas esto es para que se entienda como una secuencia de números o letras .Y con print (imprimir) pedimos que nos muestre ese texto arrastrando el bloque ovalado al espacio en blanco que trae el bloque "print".
+Ahora le daremos un valor a "Nombre", en este caso es un texto "Edublocks" lo debemos escribir acompañado de comillas esto es para que se entienda como una secuencia de números o letras. Y con print (imprimir) pedimos que nos muestre ese texto arrastrando el bloque ovalado al espacio en blanco que trae el bloque "print".
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_2.png)
 
@@ -113,23 +123,9 @@ Las variables también las puedes usar como se ve en la tabla:
 |Guardar |datos y estados.|
 |Asignar| valores de una variable a otra.|
 |Representar| valores dentro de una expresión matemática.|
+--------------------------recargar------------------------------
 
-## 3. Bloques de propósito general:
-
-![gp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_0.png)
-
-| Bloque | Nombre del Bloque | Funcionamiento |
-| :---: | :---: |------------- |
-| ![gp_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_2.png) | |
-| ![gp_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_4.png) | |
-| ![gp_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_6.png) | |
-| ![gp_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_8.png) | |
-| ![gp_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_10.png) | |
-| ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | |
-| ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | |
-| ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | |
-
-
+explicar que los bloques los vamos a encontrar en ingles
 ## 4. Bloques de entradas y salidas:
 
 
@@ -144,7 +140,9 @@ Las variables también las puedes usar como se ve en la tabla:
 
 ![if_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_0.png)
 
-Los condicionales permiten ejecutar una tarea dependiendo de si esta se cumple o no. Esto depende de lo que tú quieras hacer. Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta son de color verde. Para entenderlos mucho mejor hagamos un ejercicio:
+si no hace esto, hace lo otro.
+
+Los condicionales permiten ejecutar una tarea dependiendo de si esta se cumple o no. Esto ---depende--- de lo que tú quieras hacer. Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta son de color verde. Para entenderlos mucho mejor hagamos un ejercicio:
 
 Tú misión será encender un led con un botón. La condición es la siguiente:
 Si el botón está presionado el led se encenderá, sino este estará apagado. Primero busca los componentes, luego conecta el led en el pin 19 y el botón en el pin 20 que se encuentran en las salidas y entradas de tu k3os, las encargadas de llevar información para que tus componentes funcionen.
@@ -210,15 +208,17 @@ Los demás bloques de esta pestaña no son totalmente esenciales, puedes para cr
 
 ## 6. Bloques tipo Bucle: 
 
-Imagina que deseas ejecutar una tarea de manera repetitiva en tu proyecto, que tal 10 veces, que tal 100 veces, que tal que deseas que nunca se detenga. Muy bien, aquí es donde aparecen los bloques tipo bucle, con estos bloques, te ahorras colocar los mismos bloques, por cada vez que quieras ejecutar una tarea. 
+Si deseas ejecutar una tarea de manera repetitiva en tu proyecto, es decir, que se haga 10 veces, 100, 1000 o  que tal vez nunca se detenga . Pues aquí es donde aparecen los bloques tipo bucle, estos te ahorran mucho trabajo, no vas a tener que colocar 500 veces uno para que haga 500 veces lo mismo.
+
+-------si hay electricidad o no-----
 
 ![for_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_0.PNG)
 
 ### Bloque “While”
 
-El bloque While se utiliza de la misma manera que un bloque condicional, es decir usando un bloque de condición. Es perfecto cuando quieres ejecutar una tarea una y otra vez, y no sabes exactamente cuándo debe parar. Este bloque ejecuta la tarea que contiene si su condición es verdadera, en caso de que la condición sea falsa, la tarea no se ejecuta y el bucle termina, por lo cual Edublocks ejecuta el bloque que sigue después del bloque while.
+El bloque While se utiliza de la misma manera que un bloque condicional. Es perfecto cuando quieres ejecutar una tarea una y otra vez, y no sabes exactamente cuándo debe parar. Este bloque ejecuta la tarea que contiene si su condición es verdadera, en caso de que la condición sea falsa, la tarea no se ejecuta y el bucle termina.
 
-A continuación, hay un ejemplo aplicado en el ejercicio que realizaste con los bloques condicionales. En este caso, el bloque tiene una condición “True”, que significa verdadero, es decir que la tarea en su interior se ejecutara una y otra vez, hasta que decidas detener el programa presionando “Esc” en el teclado. 
+Te acuerdas del ejercicio en que prendimos un led con bloques condicionales, bueno qué tal si le hacemos una modificación.  
 
 ![for_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_2.png)
 
@@ -247,7 +247,21 @@ En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variable
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cam_1.png)
 
 
+##Glosario
 
+## 3. Bloques de propósito general:
 
+![gp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_0.png)
+
+| Bloque | Nombre del Bloque | Funcionamiento |
+| :---: | :---: |------------- |
+| ![gp_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_2.png) | |
+| ![gp_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_4.png) | |
+| ![gp_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_6.png) | |
+| ![gp_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_8.png) | |
+| ![gp_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_10.png) | |
+| ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | |
+| ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | |
+| ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | |
 
 tu laboratorio
