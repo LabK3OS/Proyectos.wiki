@@ -48,7 +48,7 @@ En la parte izquierda de la pantalla encontrarás varias opciones que te permiti
 
 #Los colores:
 
-Cada pestaña cuenta con una serie de bloques que cumplen una función específica y si te das cuenta tienen un color diferente, es para que puedas reconocerlo fácilmente. 
+Cada pestaña cuenta con una serie de bloques que cumplen una función específica y si te das cuenta tienen un color diferente, es para que puedas reconocerlo fácilmente, tal vez ya lo notaste hay bloques en ingles pero nada que no puedas entender, también hemos creado unas ayudas en español para que esto no te detenga.
 
 |  | Herramienta |
 | :---: |:---:|
@@ -140,9 +140,9 @@ explicar que los bloques los vamos a encontrar en ingles
 
 ![if_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_0.png)
 
-si no hace esto, hace lo otro.
 
-Los condicionales permiten ejecutar una tarea dependiendo de si esta se cumple o no. Esto ---depende--- de lo que tú quieras hacer. Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta son de color verde. Para entenderlos mucho mejor hagamos un ejercicio:
+
+Los condicionales permiten ejecutar una tarea;  dependiendo de si esta se cumple hace esto, y si no hace lo otro. Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta son de color verde. Para entenderlos mucho mejor hagamos un ejercicio:
 
 Tú misión será encender un led con un botón. La condición es la siguiente:
 Si el botón está presionado el led se encenderá, sino este estará apagado. Primero busca los componentes, luego conecta el led en el pin 19 y el botón en el pin 20 que se encuentran en las salidas y entradas de tu k3os, las encargadas de llevar información para que tus componentes funcionen.
@@ -152,7 +152,7 @@ Si el botón está presionado el led se encenderá, sino este estará apagado. P
 ![if_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_2.png)
 
 Como puedes ver en la imagen anterior, primero debes colocar el bloque “importar gpiozero” que sirve para utilizar las entradas y salidas de tu K3OS, luego debes colocar el bloque botón, configurado en este caso en el pin 19, en el círculo puedes escribir los números que corresponden. 
- y un bloque de led en el pin 20. Por último, se guarda el estado del botón en una variable llamada “estadoBoton”
+Y un bloque de led en el pin 20. Por último, se guarda el estado del botón en una variable llamada “estadoBoton”
 
 
 Con eso ya estas listo, coloca tu primer bloque condicional, el bloque “if”. Este bloque ejecuta la tarea que tú quieras, según la condición que coloques en el bloque. Si la condición es verdadera la tarea se ejecuta, y si es falsa la tarea no se ejecuta. En este caso, como la tarea es encender el led en caso de que la condición del bloque se cumpla, lo único que tienes que hacer es colocar el bloque para encender led dentro del bloque if. 
