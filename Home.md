@@ -14,7 +14,7 @@ Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos n
 | ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te permite sacar tu lado artístico y darle color a tus ideas.  | 
 | ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | te gustan los vieojuegos? Juega Minecraft y crea tu propio imperio.              |
 | ![tab4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab4.png)         | NUMPTY PHYSICS |  Toma el crayon, crea diviértete y sumérgete en el mundo de la física  |
-| ![tab6] (https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab_6.png)    | EduBlocks      |Entra al mundo virtual con la programación de Edublokcs creando programas con tan solo arrastrar bloques de tonos divertidos.              |
+| ![tab6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab_6.png)    | EduBlocks      |Entra al mundo virtual con la programación de Edublokcs creando programas con tan solo arrastrar bloques de tonos divertidos.              |
 
 # ¿Cómo funciona Edublocks?
 
