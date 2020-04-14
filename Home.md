@@ -238,13 +238,7 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 
 
 
-# Proyecto 1: Luces, CÁMARAS y acción.
 
-Esto será divertido, como ya lo notaste tu k3OS cuenta con una cámara, con esta tomaremos fotos y haremos reconocimiento de rostro, si leíste muy bien reconocimiento de rostro. ¿Sabías que ya hay celulares que se puedes desbloquear con esta tecnología?
-
-En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variables, logic, loops.
-
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cam_1.png)
 
 
 ##Glosario
@@ -261,7 +255,13 @@ En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variable
 | ![gp_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_8.png) | Con este bloque, es posible imprimir en la consola ya sea texto, números variables, etc. Recuerda que para imprimir texto debes usar comillas, ejm: “Texto”. |
 | ![gp_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_10.png) | Bloque input | Con este bloque puedes almacenar un valor ingresado en consola, dentro de una variable. Cuando el programa llegue a la línea que contiene un bloque de este tipo, podrás ingresar un valor numérico o una palabra o frase en la consola, y luego presionar Enter. De esta manera el valor ingresado, se guardará en la variable determinada por el programa.|
 | ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | Bloque global |Cada vez que quieras usar una variable que ya habías creado antes, dentro de una función, debes colocar este bloque, y en su interior debes colocar la variable. Esto también aplica cuando se crea un led, botón, etc. |
-| ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | Bloque int | Con este bloque, puedes convertir un numero real, a un número entero, es decir, quitarle los decimales. |
+| ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | Bloque int | Con este bloque, puedes convertir un numero real, a un número entero, es decir, quitarle los decimales. También puedes usarlo para convertir texto en un número entero, por ejemplo “123” se puede convertir al numero 123. |
 | ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | Bloque str |Con este bloque, es posible convertir una variable que contiene un numero en texto, arrastrando la variable a su interior, por ejemplo, una variable cuyo valor es 12,5 puede ser convertida al texto “12,5” |
 
-tu laboratorio
+# Proyecto 1: Luces, CÁMARAS y acción.
+
+Esto será divertido, como ya lo notaste tu k3OS cuenta con una cámara, con esta tomaremos fotos y haremos reconocimiento de rostro, si leíste muy bien reconocimiento de rostro. ¿Sabías que ya hay celulares que se puedes desbloquear con esta tecnología?
+
+En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variables, logic, loops.
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cam_1.png)
