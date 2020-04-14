@@ -248,7 +248,7 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 ![gp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_0.png)
 
 | Bloque | Nombre del Bloque | Funcionamiento |
-| :---: | :---: |------------- |
+| :---: | :---: |---|
 | ![gp_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_2.png) | Bloque de espera | Con este bloque puedes detener el programa durante el tiempo en segundos que desees, si usas decimales puedes ajustar un tiempo menor a un segundo, puede ser útil por ejemplo para lograr para que un led parpadee, o para ejecutar una tarea cada cierto tiempo.|
 | ![gp_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_4.png) | Bloque tu propio código | Edublocks usa un lenguaje de programación llamado Python. Todos los bloques que ves en Edublocks, generan código en este lenguaje. Si sabes algo de este lenguaje, puedes utilizar este bloque en caso de que no encuentres un bloque adecuado para la tarea que quieres hacer.|
 | ![gp_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_6.png) | Bloque de llamado de funciones | Con este bloque es posible ejecutar una función previamente definida.|
