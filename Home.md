@@ -255,13 +255,13 @@ En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variable
 
 | Bloque | Nombre del Bloque | Funcionamiento |
 | :---: | :---: |------------- |
-| ![gp_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_2.png) | |
-| ![gp_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_4.png) | |
-| ![gp_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_6.png) | |
-| ![gp_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_8.png) | |
-| ![gp_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_10.png) | |
-| ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | |
-| ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | |
-| ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | |
+| ![gp_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_2.png) | Bloque de espera | Con este bloque puedes detener el programa durante el tiempo en segundos que desees, si usas decimales puedes ajustar un tiempo menor a un segundo, puede ser útil por ejemplo para lograr para que un led parpadee, o para ejecutar una tarea cada cierto tiempo.|
+| ![gp_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_4.png) | Bloque tu propio código | Edublocks usa un lenguaje de programación llamado Python. Todos los bloques que ves en Edublocks, generan código en este lenguaje. Si sabes algo de este lenguaje, puedes utilizar este bloque en caso de que no encuentres un bloque adecuado para la tarea que quieres hacer.|
+| ![gp_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_6.png) |Bloque de llamado de funciones |Con este bloque es posible ejecutar una función previamente definida|
+| ![gp_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_8.png) | Bloque print|Con este bloque puedes almacenar un valor ingresado en consola, dentro de una variable. Cuando el programa llegue a la línea que contiene un bloque de este tipo, podrás ingresar un valor numérico o una palabra o frase en la consola, y luego presionar Enter. De esta manera el valor ingresado, se guardará en la variable determinada por el programa. |
+| ![gp_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_10.png) | ||
+| ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | ||
+| ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | ||
+| ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | ||
 
 tu laboratorio
