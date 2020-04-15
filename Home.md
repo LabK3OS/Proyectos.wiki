@@ -157,33 +157,15 @@ Play a nuestro código; y el valor de “Numero de libros” es igual a:
 foto vari_15
 
 
-Ahora le daremos un valor a "Nombre", en este caso es un texto "Edublocks" lo debemos escribir acompañado de comillas esto es para que se entienda como una secuencia de números o letras. Y con print (imprimir) pedimos que nos muestre ese texto arrastrando el bloque ovalado al espacio en blanco que trae el bloque "print".
-
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_2.png)
-
-Cuando le des RUN veras esto en tu consola:
-
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_3.png)
-
-Veamos otro ejemplo, esta vez asignando a la variable un valor numérico. 1,2,3 sera el valor que le asignemos a esta variable, y dentro de su bloque arrastraremos un bloque de Math para hacer cualquier operación matemática. 
-
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_5.png)
-
-
-La operación que realizo fue la que se selecciono y es una multiplicación, en esta img vemos la respuesta, acompañada de un texto, este texto proviene de la variable "Nombre" del primer ejemplo, pero en esta ocasión cambiamos su valor de "Edublocks"  por "la respuesta es".
- 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_6.png)
-
-Las variables también las puedes usar como se ve en la tabla:
 
 |||
 | :---: |:---:|
 |Guardar |datos y estados.|
 |Asignar| valores de una variable a otra.|
 |Representar| valores dentro de una expresión matemática.|
---------------------------recargar------------------------------
 
-explicar que los bloques los vamos a encontrar en ingles
+
+
 ## 4. Bloques de entradas y salidas:
 
 
