@@ -181,8 +181,7 @@ foto vari_15
 ![if_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_0.png)
 
 
-
-Los condicionales nos dan opciones para tomar decisiones : Es un día soleado y  quieres salir a jugar, sin embargo, tu profe te dejo tarea, mucha de esa que te dejará encerrado todo el día, ¿Qué haces? te quedas haciendo la tarea o te vas, sin embargo cada decisión tiene una consecuencia. Si sales no alcanzas a hacer la tarea, tus padres se enojarán y sin duda tu profesor te reprobará. Si te quedas, harás tú tarea, tus padres estarán orgullosos y si la hiciste bien tu profesor te dará una buena nota. (Algo así, revísalo mejor por fa) 
+Las condicionales nos dan opciones, imagínate por un momento que estas jugando parqués con tus amigos, cuando el juego inicia, todas las fichas están en la cárcel y para sacar las fichas de la cárcel tienes que lanzar los dados y obtener pares para poder liberar las fichas y de esta forma empezar a moverte por el tablero, en este caso se crea la primera condición que es “si” tu sacas pares las fichas que están en la cárcel pueden salir, a esta condición la vamos a llamar “if”, y vamos a determinar la condición como verdadera (true) cuando sacas pares con los dados y falsa (faulse) cuando no hay pares. ¿Pero qué pasa si no sacas pares al primer intento?, en este caso será el turno del siguiente jugador a la derecha tuya, a esta condición le vamos a llamar “else” que en términos coloquiales traduce “si no”, y esta ocurre cuando la primera condición no se cumple (“si no” hay pares en el primer lanzamiento) se ejecuta otra tarea diferente en este caso que el jugador de la derecha comience su turno. hay varias condicionales y las puedes encontrar en la barra de herramientas con el nombre de “logic” como ya te darás cuenta son de color de verde, pero para entenderlas mucho mejor hagamos un ejemplo.
 
 Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta son de color verde. Para entenderlos mucho mejor hagamos un ejercicio:
 
@@ -205,24 +204,12 @@ Con eso ya estas listo, coloca tu primer bloque condicional, el bloque “if”.
 
 ![if_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_4.png)
 
-Ahora prueba colocar un bloque de condición, con este bloque puedes crear una expresión matemática muy sencilla que le dice EduBlocks si debe ejecutar o no la tarea que esta dentro del bloque if. 
+Ahora que ya tenemos nuestros bloques ordenados vamos a hacer un pequeño cambio en el condicional “if” el de color verde, en el espacio donde está escrito “true”. Para esto primero debemos entender que el bloque “if” no solo funciona si la condición es verdadera (true) o falsa (faulse), también podemos determinar nuestra condicional con valores como: igual igual, mayor igual, menor igual, etc. Para esto vamos a tomar el bloque ovalado, en la barra de herramientas en la zona de “logic” y lo arrastramos a nuestro entorno.
 
 
 
 ![if_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_6.png)
 
-Si observas el bloque, te darás cuenta de que puedes comparar dos valores que pueden ser variables, números o palabras con una serie de símbolos que tu puedes seleccionar. La siguiente tabla te muestra que valor te da el bloque de acuerdo con el símbolo que coloques:
-
-
-
-| Signo | Nombre | Condición |
-| :---: | :---: |------------- |
-| `==` | Igual	           | Verdadero si los dos valores a comparar son iguales, Falso si son diferentes  |
-| `!=` | Diferente	   | Verdadero si los dos valores a comparar son diferentes, Falso si son iguales  |
-| `< ` | Menor que	   | Verdadero si el primer valor es menor al segundo, falso en otro caso          |
-| `<=` | Menor o igual que | Verdadero si el primer valor es menor o igual al segundo, falso en otro caso  |
-| `> ` | Mayor que	   | Verdadero si el primer valor es mayor al segundo, falso en otro caso          |
-| `>=` | Mayor o igual que |  Verdadero si el primer valor es mayor o igual al segundo, falso en otro caso |
 
 Puede parecerte un poco abrumador este bloque, pero una vez que te aprendes las condiciones, es muy sencillo, lo que debes recordar, es que este bloque te da un resultado verdadero o falso, según la condición seleccionada. 
 
@@ -312,6 +299,19 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 | ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | Bloque global |Cada vez que quieras usar una variable que ya habías creado antes, dentro de una función, debes colocar este bloque, y en su interior debes colocar la variable. Esto también aplica cuando se crea un led, botón, etc. |
 | ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | Bloque int | Con este bloque, puedes convertir un numero real, a un número entero, es decir, quitarle los decimales. También puedes usarlo para convertir texto en un número entero, por ejemplo “123” se puede convertir al numero 123. |
 | ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | Bloque str |Con este bloque, es posible convertir una variable que contiene un numero en texto, arrastrando la variable a su interior, por ejemplo, una variable cuyo valor es 12,5 puede ser convertida al texto “12,5” |
+
+Si observas el bloque, te darás cuenta de que puedes comparar dos valores que pueden ser variables, números o palabras con una serie de símbolos que tu puedes seleccionar. La siguiente tabla te muestra que valor te da el bloque de acuerdo con el símbolo que coloques:
+
+
+
+| Signo | Nombre | Condición |
+| :---: | :---: |------------- |
+| `==` | Igual	           | Verdadero si los dos valores a comparar son iguales, Falso si son diferentes  |
+| `!=` | Diferente	   | Verdadero si los dos valores a comparar son diferentes, Falso si son iguales  |
+| `< ` | Menor que	   | Verdadero si el primer valor es menor al segundo, falso en otro caso          |
+| `<=` | Menor o igual que | Verdadero si el primer valor es menor o igual al segundo, falso en otro caso  |
+| `> ` | Mayor que	   | Verdadero si el primer valor es mayor al segundo, falso en otro caso          |
+| `>=` | Mayor o igual que |  Verdadero si el primer valor es mayor o igual al segundo, falso en otro caso |
 
 # Proyecto 1: Luces, CÁMARAS y acción.
 
