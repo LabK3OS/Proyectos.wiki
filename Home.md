@@ -262,14 +262,19 @@ Si deseas ejecutar una tarea de manera repetitiva en tu proyecto, es decir, que 
 
 El bloque While se utiliza de la misma manera que un bloque condicional. Es perfecto cuando quieres ejecutar una tarea una y otra vez, y no sabes exactamente cuándo debe parar. Este bloque ejecuta la tarea que contiene si su condición es verdadera, en caso de que la condición sea falsa, la tarea no se ejecuta y el bucle termina.
 
-¿Te acuerdas del ejercicio en que prendimos un led con bloques condicionales?  Bueno qué tal si le hacemos una modificación y usamos los bucles para repetir esta acción las veces que quieras  
+¿Te acuerdas del ejercicio en que prendimos un led con bloques condicionales?  Bueno qué tal si le hacemos una modificación y usamos los bucles para repetir esta acción las veces que quieras.  
 
 ![for_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_2.png)
+¡felicidades has terminado tu primer codigo! 
+
+Queda darle play y ver su funcionamiento. 
+
+Esto fue divertido, no necesitaste de todos los bloques, sin embargo te dejaremos un glosario para que el desarrollo de los proyectos que tu k3OS tiene preparado par ti, se te facilite. 
 
 ### Bloque for
 
-Este bloque es adecuado cuando quieres que tu programa haga una tarea las veces que tú quieras. En este bloque se utiliza una variable de números, como la que viste en el ejemplo y le asignaras un rango determinado. Cada vez que se ejecuta la tarea, la variable se incrementa en 1. A continuación hay un programa que puedes probar tú mismo y te permite entender mejor como funciona este bloque.
-
+En este bloque se utiliza vamos a traer la variable "numero de libros" , como la que viste en el ejemplo y le asignaras un rango determinado de 0 a 5 . Cada vez que se ejecuta la tarea, la variable se incrementa en 1 libro. A continuación hay un programa que puedes probar tú mismo y te permite entender mejor como funciona este bloque.
+ FOTO for_1
 ![for_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_4.png)
 
 ¡Viste!  asignamos una variable llamada "i", al bloque “for”, con un rango de 0 a 5. Luego colocamos un bloque "imprimir", dentro del bloque “for”, para que se imprima en consola el valor de la variable en cada repetición. Si ejecutaste tu mismo el programa, podrás observar lo siguiente en la imagen. 
