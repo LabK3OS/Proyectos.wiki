@@ -1,8 +1,9 @@
 # Que es K3OS?
 
-K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel, con K3OS puedes desarrollar tus proyectos conectando tu mundo físico con el virtual. interactua con tu realidad. Es un laboratorio de aprendizaje En donde lograras programar leds, motores, sensores, botones, entre otros componentes. ¡Si!  esto se puede, notaste que tu k3OS cuenta con unos cuantos conectores en su lado derecho e izquierdo, pues estos son la puerta para que tus leds enciendan, tus motores anden, tus sensores detecten.
+K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel, con K3OS puedes desarrollar tus proyectos conectando tu mundo físico con el virtual. Interactúa con tu realidad de una forma totalmente diferente y deja que las ideas fluyan.  Fíjate bien, tu K3OS cuenta con unos conectores tanto en el lado derecho, como en el lado izquierdo, con esto podrás programar leds, motores, sensores, botones, entre otros componentes. 
 
-No es necesario que tengas estos componentes también hay otros programas que puedes utilizar para crear videojuegos, programar secuencia de sonidos, crear animaciones llamativas y darle color a tus proyectos, tomar fotografías y qué tal hacer reconocimiento, hacer reconocimiento de rostros. ¡Seguro con todo esto se te ocurrirán cosas increíbles!
+No es necesario que tengas estos componentes también hay otros programas que puedes utilizar para crear videojuegos, programar secuencia de sonidos, crear animaciones llamativas, darle color a tus proyectos, tomar fotografías y hacer reconocimiento facial, ¡seguro con todo esto se te ocurrirán cosas increíbles!
+
 
 Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos no la necesitaras.
 
@@ -10,20 +11,18 @@ Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos n
 
 |  | Herramienta | Descripción |
 | :---: |:---:| --- |
-| ![tab1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab1.png) | SONIC PI       | Esta herramienta te permite programar, cargar, o crear sonidos. Entra al ritmo de la música  "Sonido, sí, sí, sí, sonido, 1, 2,3, sonido".                   |
+| ![tab1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab1.png) | SONIC PI       |Entra al mundo de la música y déjate llevar por el ritmo. |
 | ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te permite sacar tu lado artístico y darle color a tus ideas.  | 
-| ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | te gustan los vieojuegos? Juega Minecraft y crea tu propio imperio.              |
+| ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | ¿te gustan los vieojuegos? Entra al mundo de Minecraft y crea tu propio imperio.              |
 | ![tab4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab4.png)         | NUMPTY PHYSICS |  Toma el crayon, crea diviértete y sumérgete en el mundo de la física  |
 | ![tab6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab_6.png)    | EduBlocks      |Entra al mundo virtual con la programación de Edublokcs creando programas con tan solo arrastrar bloques de tonos divertidos.              |
 
 # ¿Cómo funciona Edublocks?
 
 
-Edublocks es una herramienta que te acercara al mundo de la programación de una forma divertida.
+Edublocks es una herramienta que te acercara al mundo de la programación de una forma divertida.  Puedes usar programas como Processing y Sonic pi para darle vida a tus proyectos con imágenes y sonidos y puedes traerlos fuera de la pantalla con tus GPIOS que son las entradas y salidas que tiene tu K3OS. 
 
-Y no solo eso también puedes usar programas como processing y Sonic pi para darle vida a tus proyectos con imágenes y sonidos.  y que crees! Puedes traerlos fuera de la pantalla con tus GPIOS que son las entradas y salidas que tiene tu K3OS, todo esto lo puedes hacer desde Edublocks. ¿Listos para descrestar a tus amigos?  
-
-Al ingresar al programa aparecerá una consola(img negra), 
+Menos texto y más acción, así que empecemos, al ingresar al programa aparecerá una ventana de color negro, a esto le llamamos consola, espera unos segundos para que el programa se abra. 
 
 foto
 
@@ -32,7 +31,7 @@ En un par de segundos entraras a tu programa:
 ![img1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_1.png)
 
 Ahora debes seleccionar un modo, como te das cuenta hay  3 opciones: Python 3, Microbit y Circuitpython. En esta ocasión vamos a trabajar con Python 3, pero a medida en que vayas avanzando puedes experimentar con las otras.
-Cuando el programa se abra, verás una pantalla, que en su mayoría es blanca, este espacio es para que puedas adecuar los bloques para tus proyectos, piensa en ella como tú hoja de programador, y como un dato en el mundo de la programación a esto se le llama entorno.
+Cuando el programa se abra, verás una pantalla, que en su mayoría es blanca, este espacio es para que puedas adecuar los bloques para tus proyectos, piensa en ella como tú hoja de programado, en el mundo de la programación a esto se le llama entorno.
 
 ![img2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_2.png)
 
@@ -40,8 +39,7 @@ En la parte superior encontrarás una barra para crear, abrir y guardar tus proy
 
 ![img3 ](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_3.png)
 
-Este botón pone en marcha tu proyecto, es como darle play a una canción.
-
+Este botón pone en marcha tu proyecto es como darle play a una canción para que suene. 
 ![img4 ](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_4.png)
 
 En la parte izquierda de la pantalla encontrarás varias opciones que te permitirán empezar a crear tus proyectos. Te mostraremos una pequeña descripción, pero no te preocupes, no queremos que los memorices ni te los aprendas en un segundo. Recuerda, la práctica hace al maestro, en la medida que vayas avanzando entenderás cada vez más lo que estamos hablando. 
@@ -52,17 +50,17 @@ Cada pestaña cuenta con una serie de bloques que cumplen una función específi
 
 |  | Herramienta |
 | :---: |:---:|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_1.png)| Aquí encontrarás las librerías que vas a importar, ¿librerías, importar? no te preocupes ya lo entenderás. |
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_2.png)| variables? Estas son como cajas a las cuales les puedes asignar un nombre y también eliges lo que puedes guardar en ellas  que puede ser números o letras . ya lo veremos en uno de nuestros ejemplos|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_1.png)| Aquí encontrarás las librerías que vas a importar, ¿librerías, importar? Más adelante te explicaremos qué significa |
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_2.png)|Las variables son como cajas a las cuales les puedes asignar un nombre y también eliges lo que puedes guardar en ellas, puede ser números o letras . Ya lo veremos en uno de nuestros ejemplos.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_3.png)|En esta pestaña puedes encontrar bloques que te permitirán imprimir palabras, asignar tiempos, ejecutar funciones, entre otros.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_4.png)|La parte lógica de tu código, que te permite ejecutar una tarea según se cumpla una condición u otra.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_4.png)|Acá se encuentran los bloques lógica de tu código, estos te permite ejecutar una tarea según se cumpla una condición u otra.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_5.png)| En esta pestaña hay bloques que te permitirán imprimir palabras, asignar tiempos, ejecutar funciones, entre otros.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_6.png)| ¿Sabes qué es un bucle? bueno, en programación es una serie de actividades que se repiten de forma repetitiva. En esta sección encuentras esos bloques que hacen acciones una y otra vez.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_7.png)|Las definiciones te permiten crear funciones y objetos.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_8.png)| ¿Te asustan las matemáticas? No te preocupes, Edublocks se encarga de ellas. Con los bloques de esta pestaña puedes realizar estas operaciones en un dos por tres.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_9.png)|Puedes crear gráficos fácilmente con la librería de creación de gráficos.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_10.png)|Te permite obtener números aleatorios con las características que desees.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_11.png)|Esta herramienta está incluida en Edublocks, y te permite generar interfaz gráfica del proyecto en el que estés trabajando. Deja que tu imaginación fluya y visualiza con processing.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_11.png)|Esta herramienta está incluida en Edublocks y te permite generar una interfaz gráfica del proyecto en el que estés trabajando. Deja que tu imaginación fluya y visualiza con processing.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_12.png)|Con esta librería puedes interactuar con el videojuego minecraft.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_13.png)|Con esta librería puedes controlar las entradas y salidas de tu K3OS, encontrando sub pestañas para controlar entradas de gpiozero y control de salidas de gpiozero. |
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_14.png)|Te gustan los sonidos, esta librería es perfecta para ti.|
@@ -76,13 +74,11 @@ Los bloques de importación los puedes encontrar en la primera pestaña de color
 
 ![imp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_0.png)
 
-A las librerías vamos a llamarlas bloques de importación, en Edublocks puedes encontrar varias.
+En Edublocks a las librerías vamos a llamarlas bloques de importación. Es hora de que coloques tus primeros bloques, este es solo el inicio de un mundo lleno de posibilidades
 
-¿Listo para la acción? Es hora de que coloques tus primeros bloques, este es solo el inicio de un mundo lleno de posibilidades
+Primero busca la categoría "imports" allí encontrarás el bloque "import time". Este sirve para traer la funcionalidad de espera de tiempo, ¿has notado que cuando vamos a cruzar la calle, esperamos a que los carros se detengan cuando el semáforo está en rojo, para que los peatones crucen? esos tiempos de espera están programados y este tipo de bloques nos permiten hacer esto. Así que arrástralo a tu hoja de programador, es decir tu entorno.
 
-Busca la categoría "imports" allí encontrarás el bloque 1, luego en la misma categoría encontraras el bloque 2.  El primero sirve para traer la funcionalidad de espera de tiempo,has notado que cuando vamos a cruzar la calle, esperamos a que los carros se detengan cuando el semáforo está en rojo, para que los peatones crucemos. Y si te digo que esos tiempos de espera están programados, para esto utilizan este bloque. Con el segundo podemos usar las entradas y salidas físicas de K3OS. 
-
-Para colocar los bloques solo debes arrastrarlo a la hoja del programador. Si quieres unir  dos bloques solo debes acercarlos uno debajo del otro, como un rompecabezas, las fichas encajan perfectamente. Así debe lucir tú código:
+Segundo, en la misma categoría arrastra el bloque  "import gpiozero" con este podemos usar las entradas y salidas físicas de K3OS, arrástralo también y colocarlo debajo del primero, como una pieza de rompecabezas, las fichas encajan perfectamente. Mira, así debe lucir tú código:
 
 
 
@@ -142,14 +138,18 @@ explicar que los bloques los vamos a encontrar en ingles
 
 
 
-Los condicionales nos dan opciones, quieres salir a jugar, sin embargo, tu profe te dejo tarea, pides permiso para salir, es probable que en casa te digan que primero hagas la tarea y enseguida puedes ir a jugar. Así funcionan las condicionales si se hace la tarea, puede hacer una nueva, pero si no se cumple realizara una tarea distinta. Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta son de color verde. Para entenderlos mucho mejor hagamos un ejercicio:
+Los condicionales nos dan opciones para tomar decisiones : Es un día soleado y  quieres salir a jugar, sin embargo, tu profe te dejo tarea, mucha de esa que te dejará encerrado todo el día, ¿Qué haces? te quedas haciendo la tarea o te vas, sin embargo cada decisión tiene una consecuencia. Si sales no alcanzas a hacer la tarea, tus padres se enojarán y sin duda tu profesor te reprobará. Si te quedas, harás tú tarea, tus padres estarán orgullosos y si la hiciste bien tu profesor te dará una buena nota. (Algo así, revísalo mejor por fa) 
 
-Tú misión será encender un led con un botón. La condición es la siguiente:
-Si el botón está presionado el led se encenderá, sino este estará apagado. Primero busca los componentes, luego conecta el led en el pin 19 y el botón en el pin 20 que se encuentran en las salidas y entradas de tu k3os, estas son las encargadas de llevar electricidad a tus componentes gracias a la programación que estás haciendo, y tus componentes funcionaran para que tú los veas.
+Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta son de color verde. Para entenderlos mucho mejor hagamos un ejercicio:
 
 
- 
+Tú misión será encender un led con un botón. La condición es la siguiente: Si el botón está presionado el led se encenderá, sino estará apagado. Primero busca los componentes, luego conecta el led en el pin 19 y el botón en el pin 20 que se encuentran en las salidas y entradas de tu k3os, estas son las encargadas de llevar electricidad a tus componentes gracias a la programación que estás haciendo, y tus componentes funcionaran para que tú los veas.
+
+(Hagamos el esquemático de este circuito por fa) 
+
 ![if_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_2.png)
+
+
 
 Como puedes ver en la imagen anterior, primero debes colocar el bloque “importar gpiozero” que sirve para utilizar las entradas y salidas de tu K3OS, luego debes colocar el bloque botón, configurado en este caso en el pin 19, en el círculo puedes escribir los números que corresponden. 
 Y un bloque de led en el pin 20. Por último, se guarda el estado del botón en una variable llamada “estadoBoton”
