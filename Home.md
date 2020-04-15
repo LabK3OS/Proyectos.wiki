@@ -273,15 +273,21 @@ Esto fue divertido, no necesitaste de todos los bloques, sin embargo te dejaremo
 
 ### Bloque for
 
-En este bloque se utiliza vamos a traer la variable "numero de libros" , como la que viste en el ejemplo y le asignaras un rango determinado de 0 a 5 . Cada vez que se ejecuta la tarea, la variable se incrementa en 1 libro. A continuación hay un programa que puedes probar tú mismo y te permite entender mejor como funciona este bloque.
+Arrastremos el bloque for para entender un poco su funcionamiento.
+
+foto for_0
+
+Este bloque esta en forma de herradura y tiene dos circulos blancos al primer circulo vamos a traer la variable "numero de libros" , como la que viste en el ejemplo y le asignaras un rango determinado de 0 a 5 en el siguiente circulo. Cada vez que se ejecuta la tarea, la variable se incrementa en 1 libro. 
+
  FOTO for_1
-![for_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_4.png)
 
-¡Viste!  asignamos una variable llamada "i", al bloque “for”, con un rango de 0 a 5. Luego colocamos un bloque "imprimir", dentro del bloque “for”, para que se imprima en consola el valor de la variable en cada repetición. Si ejecutaste tu mismo el programa, podrás observar lo siguiente en la imagen. 
+Dentro de este bloque ira nuestro bloque naranja "print" para ver el incremento de 0 a 5, imprimimos la variable "numero de libros". este sera el resultado:
 
-![for_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_6.png)
+foto for_2
 
-La tarea se ejecuta 5 veces, y como podrás observar la variable varia desde 0 hasta 4, por lo que los números definidos en el rango son el valor inicial de la variable, y un valor mayor en 1 al valor final de la variable.
+ahora play:
+
+https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_6.png)
 
 La pestaña tiene además otros bloques, un bloque de variable para que puedas colocar una variable al bloque for de forma rápida, desde la misma pestaña, y otros dos bloques que se utilizan para realizar tareas más avanzadas. Una vez que tengas algo de experiencia, puedes experimentar con ellos.
 
