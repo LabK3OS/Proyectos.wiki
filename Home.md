@@ -86,13 +86,75 @@ Segundo, en la misma categoría arrastra el bloque  "import gpiozero" con este p
 
 ## 2. Bloques de variables:
 
-Una variable es donde puedes guardar datos ya sean números o letras, con Edublocks esto será muy fácil.
+Las variables son una especie de casillero en el que podremos almacenar datos, pero ¿para qué nos sirven? Mirémoslo con un ejemplo.  
+
+Cuando vas al colegio llevas tu maleta con los libros de las materias que te corresponden ese día, español, física, química; al siguiente los cambias y llevas los que necesitas, el de inglés y el de música, en programación hacemos lo mismo por medio de las variables. 
+
+En el ejemplo anterior la variable sería “maleta”, bueno si es que tú decides llamarlo así, también puede ser “maletín” “morral” no importa, tú eliges el nombre. 
+Para evitar que algún libro se salga o se te olvide, tu defines el contenido que le vas a dar, puede ser una secuencia de números o letras que se van a almacenar allí. A veces necesitamos tener almacenado un valor, y a lo largo de nuestro proyecto ir consultándolo o modificándolo, y para esto puedes crear variables.
+
+¿Cómo se crean las variables en Edublocks?
+Es muy sencillo, haz clic en el bloque “Variables” y en la casilla que dice “Create variable” aparecerá una ventana, escribe el nombre que quieras, nosotros colocaremos la palabra maletín. 
+
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_1.png)
 
-Asignamos un nuevo nombre a la variable, lo llamamos "Nombre" pero tu le puedes dejar la palabra o numero que desees, ya que una variable puede tomar como valor un numero o texto. En la img vemos como se crea un bloque y a su vez un bloque de forma ovalada, este ultimo nos sirve para llamarlo en otro bloque que puede pertenecer a otra pestaña, veamos como funciona, arrastremos los bloques al espacio de trabajo.
- 
+Después de crear la variable, esta se visualizará automáticamente ¿lo notaste? Apareció dos bloques con la palabra “Maletín” 
+FOTO vari_1
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_4.png)
+Uno en forma de bloque rectangular y otro en forma de ovalo, el primero te aparece con un igual a la derecha de la palabra maletín, este signo hace referencia a que será igual al contenido que llevara, y el circulo blanco que sigue es para que anotes su contenido. Para escribir este contenido debes arrastrar el bloque a la página de programador o entorno. Ese día tu maletín llevará los libros, siendo así maletín será igual a libros, veamos como se ve:
+FOTO vari_2
+Si oprimes el = encontraras que las variables pueden incrementar su contenido con +=, o decrementar con -=, por ahora aprendamos a crearlas con = .
+FOTO vari_3
+
+Ahora veamos el bloque en forma de ovalo, este aparece con la opción de encajar en los círculos de otros bloque como es el caso del bloque  “print” de color naranja estamos pidiendo que nos muestre el valor de la variable, para ello arrastramos el bloque ovalado y lo asignamos en el el espacio que dice variable. 
+
+FOTO vari_4
+
+Al darle play, lo que nos debe aparecer será el contenido de la variable:
+
+FOTO vari_5
+
+Muy bien, ya sabes crear variables, tu variable se llama maletín, pero esto es un ejemplo tu la puedes llamar como desees, ahora veamos si lo que quieres guardar son números, esto será muy similar, dejemos como contenido será el numero de libros que llevaras ese día, “español, química y física ” son 3 entonces quedaría maletín igual a 3.
+
+foto vari_6
+
+Ahora creemos otra variable, tu maletin se mojo por una fuerte lluvia, asi que al dia siguiente llevas otro morral este se llamara “maleta”.
+
+foto vari_7
+
+Al crear esta variable nos aparecera de esta forma automaticamente, para seleccionar la que queremos arrastramos el bloque rectangular damos clic sobre el nombre que este en ese momento en la variable y la seleccionamos:
+
+foto vari_8
+
+Ahora seleccionamos a maleta y le damos contenido de por que dos fueron los libros que llevaste. y este dia llevas  “ingles y musica”. La variable seria maleta igual a 2. Que son 2 libros.
+
+foto vari_9
+
+Las variables maletin, y maleta, quedan automaticamente guardadas , si queremos saber cuantos libros llevaste esta semana, lo podemos deducir, cierto? Ahora veamos si con educblocks podemos dar esta respuesta, por ahora arrastremos el bloque maleta debajo de maletin. Enseguida creemos una variable nueva con el nombre numero de libros
+
+fot vari_10
+
+Nosotros sabemos que para dar la respuesta de la cantidad de libros necesitaremos una suma, bueno Edublocks cuanta con una pestaña “math”. Allí encontraremos este bloque de forma ovalada y color azul oscuro. 
+
+foto vari 11
+
+Ahí encontramos el signo “+” si desplegamos las opciones de la flecha veras, signos de algunas operaciones como, resta, dividir, porcentaje y multiplicación, aca usaremos, la suma. Este bloque lo arrastramos al circulo vació que es donde le asignamos un contenido a la variable “numero de libros”:
+
+foto vari_12
+
+En los espacios que dicen true, irán las variables maletín y maleta, recuerdas las de los bloques ovalados, esto es para hacer la suma de ellas, y saber el numero de libros que llevaste, pero ya vimos que podemos hacer mas operaciones de esta forma.
+
+foto vari_13
+
+Para saber la respuesta recuerda llamar tu bloque “print”, y lo que queremos saber es el resultado de la variable “Numero de libros” quedara algo así:
+
+foto vari_14
+
+Con este bloque naranja estamos pidiendo que nos muestre el valor de la variable  ya lo sabes?
+Play a nuestro código; y el valor de “Numero de libros” es igual a: 
+
+foto vari_15
 
 
 Ahora le daremos un valor a "Nombre", en este caso es un texto "Edublocks" lo debemos escribir acompañado de comillas esto es para que se entienda como una secuencia de números o letras. Y con print (imprimir) pedimos que nos muestre ese texto arrastrando el bloque ovalado al espacio en blanco que trae el bloque "print".
@@ -218,7 +280,7 @@ Si deseas ejecutar una tarea de manera repetitiva en tu proyecto, es decir, que 
 
 El bloque While se utiliza de la misma manera que un bloque condicional. Es perfecto cuando quieres ejecutar una tarea una y otra vez, y no sabes exactamente cuándo debe parar. Este bloque ejecuta la tarea que contiene si su condición es verdadera, en caso de que la condición sea falsa, la tarea no se ejecuta y el bucle termina.
 
-Te acuerdas del ejercicio en que prendimos un led con bloques condicionales, bueno qué tal si le hacemos una modificación.  
+¿Te acuerdas del ejercicio en que prendimos un led con bloques condicionales?  Bueno qué tal si le hacemos una modificación y usamos los bucles para repetir esta acción las veces que quieras  
 
 ![for_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_2.png)
 
