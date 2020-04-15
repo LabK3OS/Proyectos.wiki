@@ -23,7 +23,7 @@ Edublocks es una herramienta que te acercara al mundo de la programación de una
 
 Menos texto y más acción, así que empecemos, al ingresar al programa aparecerá una ventana de color negro, a esto le llamamos consola, espera unos segundos para que el programa se abra. 
 
-foto
+(FOTO_CON_1)
 
 En un par de segundos entraras a tu programa:
 
@@ -99,61 +99,66 @@ Es muy sencillo, haz clic en el bloque “Variables” y en la casilla que dice 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_1.png)
 
 Después de crear la variable, esta se visualizará automáticamente ¿lo notaste? Apareció dos bloques con la palabra “Maletín” 
-FOTO vari_1
+
+(FOTO vari_1)
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_4.png)
 Uno en forma de bloque rectangular y otro en forma de ovalo, el primero te aparece con un igual a la derecha de la palabra maletín, este signo hace referencia a que será igual al contenido que llevara, y el circulo blanco que sigue es para que anotes su contenido. Para escribir este contenido debes arrastrar el bloque a la página de programador o entorno. Ese día tu maletín llevará los libros, siendo así maletín será igual a libros, veamos como se ve:
-FOTO vari_2
+
+(FOTO vari_2)
+
 Si oprimes el = encontraras que las variables pueden incrementar su contenido con +=, o decrementar con -=, por ahora aprendamos a crearlas con = .
-FOTO vari_3
+
+(FOTO vari_3)
 
 Ahora veamos el bloque en forma de ovalo, este aparece con la opción de encajar en los círculos de otros bloque como es el caso del bloque  “print” de color naranja estamos pidiendo que nos muestre el valor de la variable, para ello arrastramos el bloque ovalado y lo asignamos en el el espacio que dice variable. 
 
-FOTO vari_4
+(FOTO vari_4)
 
 Al darle play, lo que nos debe aparecer será el contenido de la variable:
 
-FOTO vari_5
+(FOTO vari_5)
 
 Muy bien, ya sabes crear variables, tu variable se llama maletín, pero esto es un ejemplo tu la puedes llamar como desees, ahora veamos si lo que quieres guardar son números, esto será muy similar, dejemos como contenido será el numero de libros que llevaras ese día, “español, química y física ” son 3 entonces quedaría maletín igual a 3.
 
-foto vari_6
+(FOTO vari_6)
 
-Ahora creemos otra variable, tu maletin se mojo por una fuerte lluvia, asi que al dia siguiente llevas otro morral este se llamara “maleta”.
+Ahora creemos otra variable, tu maletín se mojo por una fuerte lluvia, así que al día siguiente llevas otro morral este se llamara “maleta”.
 
-foto vari_7
+(FOTO vari_7)
 
-Al crear esta variable nos aparecera de esta forma automaticamente, para seleccionar la que queremos arrastramos el bloque rectangular damos clic sobre el nombre que este en ese momento en la variable y la seleccionamos:
+Al crear esta variable nos aparecerá de esta forma automáticamente, para seleccionar la que queremos arrastramos el bloque rectangular damos clic sobre el nombre que este en ese momento en la variable y la seleccionamos:
 
-foto vari_8
+(FOTO vari_8)
 
-Ahora seleccionamos a maleta y le damos contenido de por que dos fueron los libros que llevaste. y este dia llevas  “ingles y musica”. La variable seria maleta igual a 2. Que son 2 libros.
+Ahora seleccionamos a maleta y le damos contenido de por que dos fueron los libros que llevaste. y este día llevas  “ingles y música”. La variable seria maleta igual a 2. Que son 2 libros.
 
-foto vari_9
+(FOTO vari_9)
 
-Las variables maletin, y maleta, quedan automaticamente guardadas , si queremos saber cuantos libros llevaste esta semana, lo podemos deducir, cierto? Ahora veamos si con educblocks podemos dar esta respuesta, por ahora arrastremos el bloque maleta debajo de maletin. Enseguida creemos una variable nueva con el nombre numero de libros
+Las variables maletín, y maleta, quedan automáticamente guardadas , si queremos saber cuantos libros llevaste esta semana, lo podemos deducir, cierto? Ahora veamos si con Edublocks podemos dar esta respuesta, por ahora arrastremos el bloque maleta debajo de maletín. Enseguida creemos una variable nueva con el nombre numero de libros
 
-fot vari_10
+(FOTO vari_10)
 
 Nosotros sabemos que para dar la respuesta de la cantidad de libros necesitaremos una suma, bueno Edublocks cuanta con una pestaña “math”. Allí encontraremos este bloque de forma ovalada y color azul oscuro. 
 
-foto vari 11
+(FOTO vari 11)
 
-Ahí encontramos el signo “+” si desplegamos las opciones de la flecha veras, signos de algunas operaciones como, resta, dividir, porcentaje y multiplicación, aca usaremos, la suma. Este bloque lo arrastramos al circulo vació que es donde le asignamos un contenido a la variable “numero de libros”:
+Ahí encontramos el signo “+” si desplegamos las opciones de la flecha veras, signos de algunas operaciones como, resta, dividir, porcentaje y multiplicación, acá usaremos, la suma. Este bloque lo arrastramos al circulo vació que es donde le asignamos un contenido a la variable “numero de libros”:
 
-foto vari_12
+(FOTO vari_12)
 
 En los espacios que dicen true, irán las variables maletín y maleta, recuerdas las de los bloques ovalados, esto es para hacer la suma de ellas, y saber el numero de libros que llevaste, pero ya vimos que podemos hacer mas operaciones de esta forma.
 
-foto vari_13
+(FOTO vari_13)
 
 Para saber la respuesta recuerda llamar tu bloque “print”, y lo que queremos saber es el resultado de la variable “Numero de libros” quedara algo así:
 
-foto vari_14
+(FOTO vari_14)
 
 Con este bloque naranja estamos pidiendo que nos muestre el valor de la variable  ya lo sabes?
 Play a nuestro código; y el valor de “Numero de libros” es igual a: 
 
-foto vari_15
+(FOTO vari_15)
 
 
 
@@ -187,7 +192,7 @@ Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta
 
 Tú misión será encender un led con un botón. La condición es la siguiente: Si el botón está presionado el led se encenderá, sino estará apagado. Primero busca los componentes, luego conecta el led en el pin 19 y el botón en el pin 20 que se encuentran en las salidas y entradas de tu k3os, estas son las encargadas de llevar electricidad a tus componentes gracias a la programación que estás haciendo, y tus componentes funcionaran para que tú los veas.
 
-(Hagamos el esquemático de este circuito por fa) 
+(Esquematico pdt) 
 
 ![if_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_2.png)
 
@@ -195,13 +200,9 @@ Tú misión será encender un led con un botón. La condición es la siguiente: 
 
 Empecemos, arrastremos el bloque “importar gpiozero” que sirve para activar las entradas y salidas de tu K3OS, ahora reconoce este bloque que se llama "boton" y pertenece a la pestaña "" . Y un bloque de led en el pin 20. Por último, se guarda el estado del botón en una variable llamada “estadoBoton” (Esta parte se facilita con la explicación de la pestaña entradas y salidas que no se encuentra ya que se esta trabajando en la modificación de edublocks)
 
-
 Ahora coloca tu primer bloque condicional, el bloque “if”. Este bloque ejecuta la tarea que tú quieras, según la condición que coloques en el bloque. Si la condición es verdadera la tarea se ejecuta, y si es falsa la tarea no se ejecuta. 
 
-Acción: Quiero que el led se prenda, Condición: Si oprimo el botón el led se enciende, si no lo oprimo el led estará apagado.  
-
-
-
+ 
 ![if_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_4.png)
 
 Ahora que ya tenemos nuestros bloques ordenados vamos a hacer un pequeño cambio en el condicional “if” el de color verde, en el espacio donde está escrito “true”. Para esto primero debemos entender que el bloque “if” no solo funciona si la condición es verdadera (true) o falsa (false), también podemos determinar nuestra condicional con valores como: igual igual, mayor igual, menor igual, etc. Para esto vamos a tomar el bloque ovalado, en la barra de herramientas en la zona de “logic” y lo arrastramos a nuestro entorno.
@@ -211,7 +212,7 @@ Ahora que ya tenemos nuestros bloques ordenados vamos a hacer un pequeño cambio
 ![if_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_6.png)
  
 
-Continuando con el ejemplo, lo único que falta es añadirle una condición al bloque “if”, en este caso debes comparar el estado del botón que esta guardado en la variable “estadoBoton” con 1 usando el símbolo ”==”, de esta manera cuando “estadoBoton” sea 1 (Botón presionado), la condición será verdadera, y cuando “estadoBoton” sea 0 (Botón no presionado), la condición será falsa.
+Continuando con el ejemplo, lo único que falta es añadirle una condición al bloque “if”, en este caso debes comparar el estado del botón que esta guardado en la variable “estadoBoton” con 1 usando el símbolo ”==”, de esta manera cuando “estadoBoton” sea 1 (si oprimo el Botón), la condición será verdadera el led se enciende , y cuando “estadoBoton” sea 0 (no oprimo el boton), la condición será falsa y el led estará apagado.
 
 ![if_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_8.png)
 	
@@ -251,7 +252,7 @@ El bloque While se utiliza de la misma manera que un bloque condicional. Es perf
 
 ![for_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_2.png)
 
-¡felicidades has terminado tu primer codigo! 
+¡felicidades has terminado tu primer código! 
 
 Queda darle play y ver su funcionamiento. 
 
@@ -261,21 +262,21 @@ Esto fue divertido, no necesitaste de todos los bloques, veamos de que se trata 
 
 Arrastremos el bloque for para entender un poco su funcionamiento.
 
-foto for_0
+FOTO for_0
 
-Este bloque esta en forma de herradura y tiene dos circulos blancos al primer circulo vamos a traer la variable "numero de libros" , como la que viste en el ejemplo y le asignaras un rango determinado de 0 a 5 en el siguiente circulo. Cada vez que se ejecuta la tarea, la variable se incrementa en 1 libro. 
+Este bloque esta en forma de herradura y tiene dos círculos blancos al primer circulo vamos a traer la variable "numero de libros" , como la que viste en el ejemplo y le asignaras un rango determinado de 0 a 5 en el siguiente circulo. Cada vez que se ejecuta la tarea, la variable se incrementa en 1 libro. 
 
- FOTO for_1
+FOTO for_1
 
 Dentro de este bloque ira nuestro bloque naranja "print" para ver el incremento de 0 a 5, imprimimos la variable "numero de libros". este sera el resultado:
 
-foto for_2
+FOTO for_2
 
-ahora play:
+Listo, vamos play:
 
-https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_6.png)
+[gp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_6.png)
 
-La pestaña tiene además otros bloques, un bloque de variable para que puedas colocar una variable al bloque for de forma rápida, desde la misma pestaña, y otros dos bloques que se utilizan para realizar tareas más avanzadas. Una vez que tengas algo de experiencia, puedes experimentar con ellos.
+La pestaña tiene además otros bloques, un bloque de variable para que puedas colocar una variable al bloque "for" de forma rápida, desde la misma pestaña, y otros dos bloques que se utilizan para realizar tareas más avanzadas. Una vez que tengas algo de experiencia, puedes experimentar con ellos.
 
 
 
@@ -298,6 +299,13 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 | ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | Bloque global |Cada vez que quieras usar una variable que ya habías creado antes, dentro de una función, debes colocar este bloque, y en su interior debes colocar la variable. Esto también aplica cuando se crea un led, botón, etc. |
 | ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | Bloque int | Con este bloque, puedes convertir un numero real, a un número entero, es decir, quitarle los decimales. También puedes usarlo para convertir texto en un número entero, por ejemplo “123” se puede convertir al numero 123. |
 | ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | Bloque str |Con este bloque, es posible convertir una variable que contiene un numero en texto, arrastrando la variable a su interior, por ejemplo, una variable cuyo valor es 12,5 puede ser convertida al texto “12,5” |
+
+## Comparaciones para condicionales:
+
+![if_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_6.png)
+
+
+Seguro notaste que en el bloque de condicionales de forma ovalada había mas signos, bueno acá tenemos una explicación para que los puedas usar en todo lo que tienes en mente con K3OS.
 
 Si observas el bloque, te darás cuenta de que puedes comparar dos valores que pueden ser variables, números o palabras con una serie de símbolos que tu puedes seleccionar. La siguiente tabla te muestra que valor te da el bloque de acuerdo con el símbolo que coloques:
 
