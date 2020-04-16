@@ -121,7 +121,7 @@ Al darle play, lo que nos debe aparecer será el contenido de la variable:
 
 Muy bien, ya sabes crear variables, tu variable se llama maletín, pero esto es un ejemplo tu la puedes llamar como desees, ahora veamos si lo que quieres guardar son números, esto será muy similar, dejemos como contenido será el numero de libros que llevaras ese día, “español, química y física ” son 3 entonces quedaría maletín igual a 3.
 
-foto maletin3
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/mal_1.png)
 
 Ahora creemos otra variable, tu maletín se mojo por una fuerte lluvia, así que al día siguiente llevas otro morral este se llamara “maleta”.
 
@@ -149,7 +149,7 @@ Ahí encontramos el signo “+” si desplegamos las opciones de la flecha veras
 
 En los espacios que dicen true, irán las variables maletín y maleta, recuerdas las de los bloques ovalados, esto es para hacer la suma de ellas, y saber el numero de libros que llevaste, pero ya vimos que podemos hacer mas operaciones de esta forma.
 
-foto maletin,male, numero
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/mal_2.png)
 
 Para saber la respuesta recuerda llamar tu bloque “print”, y lo que queremos saber es el resultado de la variable “Numero de libros” quedara algo así:
 
@@ -158,7 +158,7 @@ Para saber la respuesta recuerda llamar tu bloque “print”, y lo que queremos
 Con este bloque naranja estamos pidiendo que nos muestre el valor de la variable  ya lo sabes?
 Play a nuestro código; y el valor de “Numero de libros” es igual a: 
 
-(FOTO vari_13)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_13.png)
 
 
 
@@ -270,7 +270,7 @@ Este bloque esta en forma de herradura y tiene dos círculos blancos al primer c
 
 Dentro de este bloque ira nuestro bloque naranja "print" para ver el incremento de 0 a 5, imprimimos la variable "numero de libros". este sera el resultado:
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_12.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_8.png)
 
 Listo, vamos play:
 
