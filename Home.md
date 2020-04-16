@@ -1,4 +1,4 @@
-# Que es K3OS?
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/con_1.png)# Que es K3OS?
 
 K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel, con K3OS puedes desarrollar tus proyectos conectando tu mundo físico con el virtual. Interactúa con tu realidad de una forma totalmente diferente y deja que las ideas fluyan.  Fíjate bien, tu K3OS cuenta con unos conectores tanto en el lado derecho, como en el lado izquierdo, con esto podrás programar leds, motores, sensores, botones, entre otros componentes, pues estos conectores les denominamos entradas y salidas, las entradas son la información que le darás a tu k3OS y las salidas sera la respuesta. Cuando te levantas de la cama tu le das una orden a tu cerebro para que mueva tu cuerpo, esta orden sera la entrada que le das a tu K3Os y la salida sera la respuesta de tu cuerpo.
 
@@ -23,7 +23,7 @@ Edublocks es una herramienta que te acercara al mundo de la programación de una
 
 Menos texto y más acción, así que empecemos, al ingresar al programa aparecerá una ventana de color negro, a esto le llamamos consola, espera unos segundos para que el programa se abra. 
 
-(FOTO_CON_1)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/con_1.png)
 
 En un par de segundos entraras a tu programa:
 
@@ -262,19 +262,19 @@ Esto fue divertido, no necesitaste de todos los bloques, veamos de que se trata 
 
 Arrastremos el bloque for para entender un poco su funcionamiento.
 
-FOTO for_0
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_10.png)
 
 Este bloque esta en forma de herradura y tiene dos círculos blancos al primer circulo vamos a traer la variable "numero de libros" , como la que viste en el ejemplo y le asignaras un rango determinado de 0 a 5 en el siguiente circulo. Cada vez que se ejecuta la tarea, la variable se incrementa en 1 libro. 
 
-FOTO for_1
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_11.png)
 
 Dentro de este bloque ira nuestro bloque naranja "print" para ver el incremento de 0 a 5, imprimimos la variable "numero de libros". este sera el resultado:
 
-FOTO for_2
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_12.png)
 
 Listo, vamos play:
 
-[gp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_6.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_6.png)
 
 La pestaña tiene además otros bloques, un bloque de variable para que puedas colocar una variable al bloque "for" de forma rápida, desde la misma pestaña, y otros dos bloques que se utilizan para realizar tareas más avanzadas. Una vez que tengas algo de experiencia, puedes experimentar con ellos.
 
