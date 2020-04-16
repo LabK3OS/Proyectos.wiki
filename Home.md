@@ -221,10 +221,11 @@ Esta pestaña de condicionales cuenta con mas bloques que por ahora no usaremos,
 
 | Signo | Nombre del Bloque | Funcionamiento |
 | :----------------: | :---: |---------|
-|![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG)| “elif”|
- Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes crear una secuencia de varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
-|![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG)                                        | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla|
-|![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG)                                        | Bloque de operación lógica	 | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sea verdadero. Cuando usas and, el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
+| ![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG) | “elif” | Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes crear una secuencia de varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
+
+|![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG) | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla |
+
+|![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG) | Bloque de operación lógica | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sea verdadero. Cuando usas and, el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
 
 ## 6. Bloques tipo Bucle: 
 
@@ -290,7 +291,7 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 | ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | Bloque int | Con este bloque, puedes convertir un numero real, a un número entero, es decir, quitarle los decimales. También puedes usarlo para convertir texto en un número entero, por ejemplo “123” se puede convertir al numero 123. |
 | ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | Bloque str |Con este bloque, es posible convertir una variable que contiene un numero en texto, arrastrando la variable a su interior, por ejemplo, una variable cuyo valor es 12,5 puede ser convertida al texto “12,5” |
 
-#QUE MAS PUEDO HACER CON LAS VARIABLES?
+## Que otras posibilidades tienen las variables?
 
 |||
 | :---: |:---:|
