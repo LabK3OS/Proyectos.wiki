@@ -192,10 +192,7 @@ Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta
 
 Tú misión será encender un led con un botón. La condición es la siguiente: Si el botón está presionado el led se encenderá, sino estará apagado. Primero busca los componentes, luego conecta el led en el pin 19 y el botón en el pin 20 que se encuentran en las salidas y entradas de tu k3os, estas son las encargadas de llevar electricidad a tus componentes gracias a la programación que estás haciendo, y tus componentes funcionaran para que tú los veas.
 
-(Esquematico pdt) 
-
-![if_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_2.png)
-
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/Esquematico.jpeg)
 
 
 Empecemos, arrastremos el bloque “importar gpiozero” que sirve para activar las entradas y salidas de tu K3OS, ahora reconoce este bloque que se llama "boton" y pertenece a la pestaña "" . Y un bloque de led en el pin 20. Por último, se guarda el estado del botón en una variable llamada “estadoBoton” (Esta parte se facilita con la explicación de la pestaña entradas y salidas que no se encuentra ya que se esta trabajando en la modificación de edublocks)
