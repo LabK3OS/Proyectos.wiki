@@ -121,7 +121,7 @@ Al darle play, lo que nos debe aparecer será el contenido de la variable:
 
 Muy bien, ya sabes crear variables, tu variable se llama maletín, pero esto es un ejemplo tu la puedes llamar como desees, ahora veamos si lo que quieres guardar son números, esto será muy similar, dejemos como contenido será el numero de libros que llevaras ese día, “español, química y física ” son 3 entonces quedaría maletín igual a 3.
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_7.png)
+foto maletin3
 
 Ahora creemos otra variable, tu maletín se mojo por una fuerte lluvia, así que al día siguiente llevas otro morral este se llamara “maleta”.
 
@@ -129,36 +129,36 @@ Ahora creemos otra variable, tu maletín se mojo por una fuerte lluvia, así que
 
 Al crear esta variable nos aparecerá de esta forma automáticamente, para seleccionar la que queremos arrastramos el bloque rectangular damos clic sobre el nombre que este en ese momento en la variable y la seleccionamos:
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_8.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_7.png)
 
 Ahora seleccionamos a maleta y le damos contenido de por que dos fueron los libros que llevaste. y este día llevas  “ingles y música”. La variable seria maleta igual a 2. Que son 2 libros.
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_9.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_8.png)
 
 Las variables maletín, y maleta, quedan automáticamente guardadas , si queremos saber cuantos libros llevaste esta semana, lo podemos deducir, cierto? Ahora veamos si con Edublocks podemos dar esta respuesta, por ahora arrastremos el bloque maleta debajo de maletín. Enseguida creemos una variable nueva con el nombre numero de libros
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_0.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_9.png)
 
 Nosotros sabemos que para dar la respuesta de la cantidad de libros necesitaremos una suma, bueno Edublocks cuanta con una pestaña “math”. Allí encontraremos este bloque de forma ovalada y color azul oscuro. 
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_11.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_0.png)
 
 Ahí encontramos el signo “+” si desplegamos las opciones de la flecha veras, signos de algunas operaciones como, resta, dividir, porcentaje y multiplicación, acá usaremos, la suma. Este bloque lo arrastramos al circulo vació que es donde le asignamos un contenido a la variable “numero de libros”:
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_12.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_11.png)
 
 En los espacios que dicen true, irán las variables maletín y maleta, recuerdas las de los bloques ovalados, esto es para hacer la suma de ellas, y saber el numero de libros que llevaste, pero ya vimos que podemos hacer mas operaciones de esta forma.
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_13.png)
+foto maletin,male, numero
 
 Para saber la respuesta recuerda llamar tu bloque “print”, y lo que queremos saber es el resultado de la variable “Numero de libros” quedara algo así:
 
-(FOTO vari_14)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_12.png)
 
 Con este bloque naranja estamos pidiendo que nos muestre el valor de la variable  ya lo sabes?
 Play a nuestro código; y el valor de “Numero de libros” es igual a: 
 
-(FOTO vari_15)
+(FOTO vari_13)
 
 
 
