@@ -176,7 +176,7 @@ Muy bien, ya sabes crear variables.
 
 
 
-![if_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_0.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_0.png)
 
 
 Las condicionales nos dan opciones, imagínate por un momento que estas jugando parqués con tus amigos, cuando el juego inicia, todas las fichas están en la cárcel y para sacar las fichas de la cárcel tienes que lanzar los dados y obtener pares para poder liberar las fichas y de esta forma empezar a moverte por el tablero, en este caso se crea la primera condición que es “si” tu sacas pares las fichas que están en la cárcel pueden salir, a esta condición la vamos a llamar “if”, y vamos a determinar la condición como verdadera (true) cuando sacas pares con los dados y falsa (false) cuando no hay pares. ¿Pero qué pasa si no sacas pares al primer intento?, en este caso será el turno del siguiente jugador a la derecha tuya, a esta condición le vamos a llamar “else” que traduce “si no”, y esta ocurre cuando la primera condición no se cumple (“si no” hay pares en el primer lanzamiento) se realiza otra tarea diferente en este caso que el jugador de la derecha comience su turno. 
@@ -324,3 +324,25 @@ Esto será divertido, como ya lo notaste tu k3OS cuenta con una cámara, con est
 En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variables, logic, loops.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cam_1.png)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_0.png.jpg)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_1.png.jpg)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_2.png.jpg)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_4.png.jpg)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_5.png.jpg)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_7.png.jpg)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_8.png.jpg)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_9.png.jpg)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_10.png.jpg)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_11.png.jpg)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_12.png.jpg)
