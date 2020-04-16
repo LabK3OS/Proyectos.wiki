@@ -179,17 +179,18 @@ Muy bien, ya sabes crear variables.
 ![if_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_0.png)
 
 
-Las condicionales nos dan opciones, imagínate por un momento que estas jugando parqués con tus amigos, cuando el juego inicia, todas las fichas están en la cárcel y para sacar las fichas de la cárcel tienes que lanzar los dados y obtener pares para poder liberar las fichas y de esta forma empezar a moverte por el tablero, en este caso se crea la primera condición que es “si” tu sacas pares las fichas que están en la cárcel pueden salir, a esta condición la vamos a llamar “if”, y vamos a determinar la condición como verdadera (true) cuando sacas pares con los dados y falsa (false) cuando no hay pares. ¿Pero qué pasa si no sacas pares al primer intento?, en este caso será el turno del siguiente jugador a la derecha tuya, a esta condición le vamos a llamar “else” que en términos coloquiales traduce “si no”, y esta ocurre cuando la primera condición no se cumple (“si no” hay pares en el primer lanzamiento) se ejecuta otra tarea diferente en este caso que el jugador de la derecha comience su turno. hay varias condicionales y las puedes encontrar en la barra de herramientas con el nombre de “logic” como ya te darás cuenta son de color de verde, pero para entenderlas mucho mejor hagamos un ejemplo.
+Las condicionales nos dan opciones, imagínate por un momento que estas jugando parqués con tus amigos, cuando el juego inicia, todas las fichas están en la cárcel y para sacar las fichas de la cárcel tienes que lanzar los dados y obtener pares para poder liberar las fichas y de esta forma empezar a moverte por el tablero, en este caso se crea la primera condición que es “si” tu sacas pares las fichas que están en la cárcel pueden salir, a esta condición la vamos a llamar “if”, y vamos a determinar la condición como verdadera (true) cuando sacas pares con los dados y falsa (false) cuando no hay pares. ¿Pero qué pasa si no sacas pares al primer intento?, en este caso será el turno del siguiente jugador a la derecha tuya, a esta condición le vamos a llamar “else” que traduce “si no”, y esta ocurre cuando la primera condición no se cumple (“si no” hay pares en el primer lanzamiento) se realiza otra tarea diferente en este caso que el jugador de la derecha comience su turno. 
 
 Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta son de color verde. Para entenderlos mucho mejor hagamos un ejercicio:
 
 
-Tú misión será encender un led con un botón. La condición es la siguiente: Si el botón está presionado el led se encenderá, sino estará apagado. Primero busca los componentes, luego conecta el led en el pin 19 y el botón en el pin 20 que se encuentran en las salidas y entradas de tu k3os, estas son las encargadas de llevar electricidad a tus componentes gracias a la programación que estás haciendo, y tus componentes funcionaran para que tú los veas.
+Tú misión será encender un led con un botón. La condición es la siguiente: Si el botón está presionado el led se encenderá, si no estará apagado. Primero busca los componentes (protoboard, botón, led), luego conecta el "Boton" en el pin 19 y el led en el pin 20 estos pines se encuentran en las salidas y entradas de tu k3os, estas son las encargadas de llevar electricidad a tus componentes por medio de la programación que estás haciendo, y tus componentes funcionaran para que tú los veas, te dejamos una imagen de como deben ir tus componentes:
+
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/Esquematico.jpeg)
 
 
-Empecemos, arrastremos el bloque “importar gpiozero” que sirve para activar las entradas y salidas de tu K3OS, ahora reconoce este bloque que se llama "boton" y pertenece a la pestaña "" . Y un bloque de led en el pin 20. Por último, se guarda el estado del botón en una variable llamada “estadoBoton” (Esta parte se facilita con la explicación de la pestaña entradas y salidas que no se encuentra ya que se esta trabajando en la modificación de edublocks)
+Empecemos, arrastremos el bloque “importar gpiozero” que sirve para activar las entradas y salidas de tu K3OS, ahora reconoce este bloque que se llama "botón" y pertenece a la pestaña "" en esta pestaña también encuentras el bloque con "led" a estos componentes que tienes tanto físicamente como virtualmente debes asignar el pin al que se activaran es decir botón pin 19 (salida de tu k3OS) Y led pin 20. Por último, creemos una variable llamada “estadoBoton” donde guardaremos el estado es decir si fue o no presionado el botón.(Esta parte se facilita con la explicación de la pestaña entradas y salidas que no se encuentra ya que se esta trabajando en la modificación de edublocks).
 
 Ahora coloca tu primer bloque condicional, el bloque “if”. Este bloque ejecuta la tarea que tú quieras, según la condición que coloques en el bloque. Si la condición es verdadera la tarea se ejecuta, y si es falsa la tarea no se ejecuta. 
 
@@ -203,16 +204,16 @@ Ahora que ya tenemos nuestros bloques ordenados vamos a hacer un pequeño cambio
 ![if_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_6.png)
  
 
-Continuando con el ejemplo, lo único que falta es añadirle una condición al bloque “if”, en este caso debes comparar el estado del botón que esta guardado en la variable “estadoBoton” con 1 usando el símbolo ”==”, de esta manera cuando “estadoBoton” sea 1 (si oprimo el Botón), la condición será verdadera el led se enciende , y cuando “estadoBoton” sea 0 (no oprimo el boton), la condición será falsa y el led estará apagado.
+Continuando con el ejemplo, lo único que falta es añadirle una condición al bloque “if”, en este caso debes comparar el estado del botón que esta guardado en la variable “estadoBoton” del bloque ovalado con 1 usando el símbolo ”==”, de esta manera cuando “estadoBoton” sea 1 (si oprimo el Botón), la condición será verdadera el led se enciende , y cuando “estadoBoton” sea 0 (no oprimo el boton), la condición será falsa y el led estará apagado.
 
 ![if_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_8.png)
 	
-Por último, debes colocar el bloque condición en el bloque if, esto lo puedes hacer fácilmente arrastrando un bloque dentro de otro. Si seguiste los pasos adecuadamente, este será el resultado:
+Por último, debes colocar el bloque condición en el bloque if, esto lo puedes hacer fácilmente arrastrando un bloque dentro de otro, y dentro de este bloque arrastramos el bloque rojo de led, con el estado "on" si prendido. Si seguiste los pasos adecuadamente, este será el resultado:
 	
 
 ![if_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_10.png)
 
-Hasta ahora solo hemos programado una parte de la tarea la del led prendido, nos falta decirle al programa la condición de cuando el led debe estar apagado, para ello utilizaremos el bloque "else", ¿te acuerdas de que pasa en el juego de parques si en el primer lanzamiento de dados no sacamos pares? Exacto juega el siguiente jugador, para esto vamos a usar el bloque “else” ,este bloque te permite ejecutar una tarea, en caso de que la condición del bloque “if”, que se encuentra encima del bloque “else”, no se cumpla, así que lo único que debes hacer es colocar el bloque “else” debajo del bloque if, y dentro de él, colocar la tarea que quieres ejecutar en caso de que la condición no se cumpla, en este caso, apagar el led.
+Hasta ahora solo hemos programado una parte de la tarea la del led prendido, nos falta decirle al programa la condición de cuando el led debe estar apagado, para ello utilizaremos el bloque "else", ¿te acuerdas de que pasa en el juego de parques si en el primer lanzamiento de dados no sacamos pares? Exacto juega el siguiente jugador, para esto vamos a usar el bloque “else” ,este bloque te permite ejecutar una tarea, en caso de que la condición del bloque “if”, que se encuentra encima del bloque “else”, no se cumpla, así que lo único que debes hacer es colocar el bloque “else” debajo del bloque if, y dentro de él, colocar la tarea que quieres ejecutar en caso de que la condición no se cumpla, en este caso, apagar el led "off".
 
 ![if_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_12.png)
 
@@ -220,7 +221,7 @@ Esta pestaña de condicionales cuenta con mas bloques que por ahora no usaremos,
 
 | Signo | Nombre del Bloque | Funcionamiento |
 | :----------------: | :---: |---------|
-|![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG)                                          | “elif” |
+|![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG)| “elif”|
  Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes crear una secuencia de varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
 |![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG)                                        | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla|
 |![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG)                                        | Bloque de operación lógica	 | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sea verdadero. Cuando usas and, el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
@@ -231,15 +232,13 @@ Si deseas ejecutar una tarea de manera repetitiva en tu proyecto, es decir, que 
 Hay muchos bloques tipo bucle, solo veremos algunos, los básicos para que te hagas una idea. 
 
 
-
-
 ![for_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_0.PNG)
 
 ### Bloque “While”
 
 ¿Te acuerdas del ejercicio en que prendimos un led con bloques condicionales?  Bueno qué tal si le hacemos una modificación y usamos los bucles para repetir esta acción las veces que quieras.
 
-El bloque While se utiliza de la misma manera que un bloque condicional. Es perfecto cuando quieres ejecutar una tarea una y otra vez, y no sabes exactamente cuándo debe parar. Este bloque ejecuta la tarea que contiene si su condición es verdadera, en caso de que la condición sea falsa, la tarea no se ejecuta y el bucle termina. Veamos como queda en el ejercicio.
+El bloque While se utiliza de la misma manera que un bloque condicional. Es perfecto cuando quieres ejecutar una tarea una y otra vez, y no sabes exactamente cuándo debe parar. Este bloque ejecuta la tarea que contiene si su condición es verdadera, en caso de que la condición sea falsa, la tarea no se realiza y el bucle termina. Veamos como queda en el ejercicio.
 
 ![for_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_2.png)
 
