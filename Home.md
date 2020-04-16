@@ -325,19 +325,33 @@ En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variable
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cam_1.png)
 
+Escalón 1
+Llamaremos las librerías que vamos a necesitar. ¿Sabes de cuales te hablo? Las de la pestaña rosada ubicadas en la parte superior izquierda “imports”, importaremos dos librerías, arrastraremos la de tiempos “Import time” y las de las entradas y salidas de tu K3OS “import gpiozero”, y los colocaremos unidos uno detrás de otro, “import gpiozero” la usaremos para encender un Led, Cuando tu maquina reconozca uno de los rostros previamente cargados o uno desconocido. aunque tú puedes probar con varios de tus componentes como botones, motores, matriz.
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_0.png.jpg)
+
+Enseguida vienen los bloques rojos, ¿recuerdas este ejercicio?, dirígete otra vez a la barra del lado izquierdo, donde se encuentran todas las pestañas y selecciona “gpiozero” el cual tiene el símbolo de un bombillo, dale click y este desglosara un sub menú, del cual vamos a escoger la opción “outputs” y luego “led” Arrastremos nuestro bloque rojo para su funcionamiento, en el círculo blanco anotaremos que va estar conectado al pin 20, perteneciente a las salidas de tu K3OS, en el bloque de abajo simplemente lo dejamos “off” apagado, y más adelante volveremos con él.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_1.png.jpg)
 
+
+
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_2.png.jpg)
+
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_4.png.jpg)
 
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_5.png.jpg)
+
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_7.png.jpg)
 
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_8.png.jpg)
+
+
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_9.png.jpg)
 
