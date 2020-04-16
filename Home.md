@@ -39,7 +39,8 @@ En la parte superior encontrarás una barra para crear, abrir y guardar tus proy
 ![img3 ](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_3.png)
 
 Este botón pone en marcha tu proyecto es como darle play a una canción para que suene. 
-![img4 ](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_4.png)
+
+![img4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/img_4.png)
 
 En la parte izquierda de la pantalla encontrarás varias opciones que te permitirán empezar a crear tus proyectos. Te mostraremos una pequeña descripción, pero no te preocupes, no queremos que los memorices ni te los aprendas en un segundo. Recuerda, la práctica hace al maestro, en la medida que vayas avanzando entenderás cada vez más lo que estamos hablando. 
 
@@ -103,15 +104,15 @@ Después de crear la variable, esta se visualizará automáticamente ¿lo notast
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_1.png)
 
 
-Uno en forma de bloque rectangular y otro en forma de ovalo, el primero te aparece con un igual a la derecha de la palabra maletín, este signo hace referencia a que será igual al contenido que llevara, y el circulo blanco que sigue es para que anotes su contenido. Para escribir este contenido debes arrastrar el bloque a la página de programador o entorno. Ese día tu maletín llevará los libros, siendo así maletín será igual a libros, veamos como se ve:
+Uno en forma de bloque rectangular y otro en forma de ovalo, el primero te aparece con un igual a la derecha de la palabra maletín, este signo hace referencia a que será igual al contenido que llevara, y el circulo blanco que sigue es para que anotes su contenido. Para escribir este contenido debes arrastrar el bloque a la página de programador o entorno. Ese día tu maletín llevará los libros, siendo así, maletín será igual a libros, veamos como se ve:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_2.png)
 
-Si oprimes el = encontraras que las variables pueden incrementar su contenido con +=, o decrementar con -=, por ahora aprendamos a crearlas con = .
+Seguro notaste que escribimos libros dentro de "" , esto se deba a que su contenido son palabras o letras. Si oprimes el = encontraras que las variables pueden incrementar su contenido con +=, o decrementar con -=, por ahora aprendamos a crearlas con = .
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_3.png)
 
-Ahora veamos el bloque en forma de ovalo, este aparece con la opción de encajar en los círculos de otros bloque como es el caso del bloque  “print” de color naranja estamos pidiendo que nos muestre el valor de la variable, para ello arrastramos el bloque ovalado y lo asignamos en el el espacio que dice variable. 
+Ahora veamos el bloque en forma de ovalo, este aparece con la opción de encajar en los círculos de otros bloques, como es el caso del bloque  “print” de color naranja, arrástralo al entorno, encajando justo debajo de la variable "Maletín"  este lo usamos para poder ver el valor de la variable, para ello arrastramos el bloque ovalado con el nombre de la variable "Maletín" y lo asignamos en el el espacio que dice variable. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_4.png)
 
@@ -119,7 +120,7 @@ Al darle play, lo que nos debe aparecer será el contenido de la variable:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_5.png)
 
-Muy bien, ya sabes crear variables, tu variable se llama maletín, pero esto es un ejemplo tu la puedes llamar como desees, ahora veamos si lo que quieres guardar son números, esto será muy similar, dejemos como contenido será el numero de libros que llevaras ese día, “español, química y física ” son 3 entonces quedaría maletín igual a 3.
+Muy bien, ya sabes crear variables, tu variable se llama maletín, pero esto es un ejemplo tu la puedes llamar como desees, ahora veamos si lo que quieres guardar son números, esto será muy similar, el contenido en este ejemplo sera el numero de libros que llevaras ese día, “español, química y física ” son 3 entonces quedaría maletín igual a 3.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/mal_1.png)
 
@@ -127,48 +128,41 @@ Ahora creemos otra variable, tu maletín se mojo por una fuerte lluvia, así que
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_6.png)
 
-Al crear esta variable nos aparecerá de esta forma automáticamente, para seleccionar la que queremos arrastramos el bloque rectangular damos clic sobre el nombre que este en ese momento en la variable y la seleccionamos:
+Al crear esta variable nos aparecerá de esta forma automáticamente. Para seleccionar la variable que queremos arrastramos el bloque rectangular, damos click sobre el nombre que este en ese momento en la variable y la seleccionamos:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_7.png)
 
-Ahora seleccionamos a maleta y le damos contenido de por que dos fueron los libros que llevaste. y este día llevas  “ingles y música”. La variable seria maleta igual a 2. Que son 2 libros.
+Ahora seleccionamos la variable "Maleta" y le asignamos un contenido, este sera los libros que llevaste el día siguiente,  “ingles y música”  es decir dos libros. La variable seria maleta igual a 2. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_8.png)
 
-Las variables maletín, y maleta, quedan automáticamente guardadas , si queremos saber cuantos libros llevaste esta semana, lo podemos deducir, cierto? Ahora veamos si con Edublocks podemos dar esta respuesta, por ahora arrastremos el bloque maleta debajo de maletín. Enseguida creemos una variable nueva con el nombre numero de libros
+Las variables maletín, y maleta, quedan automáticamente guardadas , si queremos saber cuantos libros llevaste esta semana, lo podemos deducir, cierto? Ahora veamos si con Edublocks podemos dar esta respuesta, por ahora arrastremos el bloque maleta debajo de maletín. Enseguida creemos una variable nueva con el nombre "Numero de libros" y arrastremos este bloque bajo nuestras demás variables.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_9.png)
 
-Nosotros sabemos que para dar la respuesta de la cantidad de libros necesitaremos una suma, bueno Edublocks cuanta con una pestaña “math”. Allí encontraremos este bloque de forma ovalada y color azul oscuro. 
+Nosotros sabemos que para dar la respuesta de la cantidad de libros necesitaremos una suma. Para esto Edublocks cuenta con una pestaña “math”. Allí encontraremos este bloque de forma ovalada y color azul oscuro. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_0.png)
 
-Ahí encontramos el signo “+” si desplegamos las opciones de la flecha veras, signos de algunas operaciones como, resta, dividir, porcentaje y multiplicación, acá usaremos, la suma. Este bloque lo arrastramos al circulo vació que es donde le asignamos un contenido a la variable “numero de libros”:
+Ahí encontramos el signo “+” si desplegamos las opciones de la flecha, veras signos de algunas operaciones como, resta, dividir, porcentaje y multiplicación, acá usaremos, la suma. Este bloque lo arrastramos al circulo vació que es donde le asignamos un contenido a la variable “numero de libros”:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_11.png)
 
-En los espacios que dicen true, irán las variables maletín y maleta, recuerdas las de los bloques ovalados, esto es para hacer la suma de ellas, y saber el numero de libros que llevaste, pero ya vimos que podemos hacer mas operaciones de esta forma.
+En los espacios que dicen True, irán las variables Maletín y Maleta, recuerdas las de los bloques ovalados, esto es para hacer la suma de ellas, y saber el numero de libros que llevaste. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/mal_2.png)
 
-Para saber la respuesta recuerda llamar tu bloque “print”, y lo que queremos saber es el resultado de la variable “Numero de libros” quedara algo así:
+Para saber la respuesta recuerda llamar tu bloque “print” este bloque es el encargado de representar por medio de una consola la respuesta del programa que estamos creando, y lo que queremos saber es el resultado de la variable “Numero de libros” quedara algo así:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_12.png)
 
-Con este bloque naranja estamos pidiendo que nos muestre el valor de la variable  ya lo sabes?
+Con este bloque naranja estamos pidiendo que nos muestre el valor de la variable. ¿ya lo sabes?
+
 Play a nuestro código; y el valor de “Numero de libros” es igual a: 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_13.png)
 
-
-
-|||
-| :---: |:---:|
-|Guardar |datos y estados.|
-|Asignar| valores de una variable a otra.|
-|Representar| valores dentro de una expresión matemática.|
-
-
+Muy bien, ya sabes crear variables.
 
 ## 4. Bloques de entradas y salidas:
 
@@ -296,6 +290,14 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 | ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | Bloque global |Cada vez que quieras usar una variable que ya habías creado antes, dentro de una función, debes colocar este bloque, y en su interior debes colocar la variable. Esto también aplica cuando se crea un led, botón, etc. |
 | ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | Bloque int | Con este bloque, puedes convertir un numero real, a un número entero, es decir, quitarle los decimales. También puedes usarlo para convertir texto en un número entero, por ejemplo “123” se puede convertir al numero 123. |
 | ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | Bloque str |Con este bloque, es posible convertir una variable que contiene un numero en texto, arrastrando la variable a su interior, por ejemplo, una variable cuyo valor es 12,5 puede ser convertida al texto “12,5” |
+
+#QUE MAS PUEDO HACER CON LAS VARIABLES?
+
+|||
+| :---: |:---:|
+|Guardar |datos y estados.|
+|Asignar| valores de una variable a otra.|
+|Representar| valores dentro de una expresión matemática.|
 
 ## Comparaciones para condicionales:
 
