@@ -1,4 +1,4 @@
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/con_1.png)# Que es K3OS?
+# Que es K3OS?
 
 K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel, con K3OS puedes desarrollar tus proyectos conectando tu mundo físico con el virtual. Interactúa con tu realidad de una forma totalmente diferente y deja que las ideas fluyan.  Fíjate bien, tu K3OS cuenta con unos conectores tanto en el lado derecho, como en el lado izquierdo, con esto podrás programar leds, motores, sensores, botones, entre otros componentes, pues estos conectores les denominamos entradas y salidas, las entradas son la información que le darás a tu k3OS y las salidas sera la respuesta. Cuando te levantas de la cama tu le das una orden a tu cerebro para que mueva tu cuerpo, esta orden sera la entrada que le das a tu K3Os y la salida sera la respuesta de tu cuerpo.
 
@@ -100,56 +100,56 @@ Es muy sencillo, haz clic en el bloque “Variables” y en la casilla que dice 
 
 Después de crear la variable, esta se visualizará automáticamente ¿lo notaste? Apareció dos bloques con la palabra “Maletín” 
 
-(FOTO vari_1)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_1.png)
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/var_4.png)
+
 Uno en forma de bloque rectangular y otro en forma de ovalo, el primero te aparece con un igual a la derecha de la palabra maletín, este signo hace referencia a que será igual al contenido que llevara, y el circulo blanco que sigue es para que anotes su contenido. Para escribir este contenido debes arrastrar el bloque a la página de programador o entorno. Ese día tu maletín llevará los libros, siendo así maletín será igual a libros, veamos como se ve:
 
-(FOTO vari_2)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_2.png)
 
 Si oprimes el = encontraras que las variables pueden incrementar su contenido con +=, o decrementar con -=, por ahora aprendamos a crearlas con = .
 
-(FOTO vari_3)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_3.png)
 
 Ahora veamos el bloque en forma de ovalo, este aparece con la opción de encajar en los círculos de otros bloque como es el caso del bloque  “print” de color naranja estamos pidiendo que nos muestre el valor de la variable, para ello arrastramos el bloque ovalado y lo asignamos en el el espacio que dice variable. 
 
-(FOTO vari_4)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_4.png)
 
 Al darle play, lo que nos debe aparecer será el contenido de la variable:
 
-(FOTO vari_5)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_5.png)
 
 Muy bien, ya sabes crear variables, tu variable se llama maletín, pero esto es un ejemplo tu la puedes llamar como desees, ahora veamos si lo que quieres guardar son números, esto será muy similar, dejemos como contenido será el numero de libros que llevaras ese día, “español, química y física ” son 3 entonces quedaría maletín igual a 3.
 
-(FOTO vari_6)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_7.png)
 
 Ahora creemos otra variable, tu maletín se mojo por una fuerte lluvia, así que al día siguiente llevas otro morral este se llamara “maleta”.
 
-(FOTO vari_7)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_6.png)
 
 Al crear esta variable nos aparecerá de esta forma automáticamente, para seleccionar la que queremos arrastramos el bloque rectangular damos clic sobre el nombre que este en ese momento en la variable y la seleccionamos:
 
-(FOTO vari_8)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_8.png)
 
 Ahora seleccionamos a maleta y le damos contenido de por que dos fueron los libros que llevaste. y este día llevas  “ingles y música”. La variable seria maleta igual a 2. Que son 2 libros.
 
-(FOTO vari_9)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_9.png)
 
 Las variables maletín, y maleta, quedan automáticamente guardadas , si queremos saber cuantos libros llevaste esta semana, lo podemos deducir, cierto? Ahora veamos si con Edublocks podemos dar esta respuesta, por ahora arrastremos el bloque maleta debajo de maletín. Enseguida creemos una variable nueva con el nombre numero de libros
 
-(FOTO vari_10)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_0.png)
 
 Nosotros sabemos que para dar la respuesta de la cantidad de libros necesitaremos una suma, bueno Edublocks cuanta con una pestaña “math”. Allí encontraremos este bloque de forma ovalada y color azul oscuro. 
 
-(FOTO vari 11)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_11.png)
 
 Ahí encontramos el signo “+” si desplegamos las opciones de la flecha veras, signos de algunas operaciones como, resta, dividir, porcentaje y multiplicación, acá usaremos, la suma. Este bloque lo arrastramos al circulo vació que es donde le asignamos un contenido a la variable “numero de libros”:
 
-(FOTO vari_12)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_12.png)
 
 En los espacios que dicen true, irán las variables maletín y maleta, recuerdas las de los bloques ovalados, esto es para hacer la suma de ellas, y saber el numero de libros que llevaste, pero ya vimos que podemos hacer mas operaciones de esta forma.
 
-(FOTO vari_13)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_13.png)
 
 Para saber la respuesta recuerda llamar tu bloque “print”, y lo que queremos saber es el resultado de la variable “Numero de libros” quedara algo así:
 
