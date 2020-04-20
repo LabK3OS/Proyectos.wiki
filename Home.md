@@ -338,13 +338,13 @@ FOTO SAHKIRA, NAIRO.
 
 Llego el momento de interactuar con tu realidad y lo virtual, lo primero que debemos saber es que para la funcionalidad de este proyecto, abriremos uno de los ejemplos del programa, llamado "".
 
-foto
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/i1.png)
 
 En la hoja de programador veras a tu máquina, ahora pongámosla a funcionar, pongamos en práctica lo aprendido.
 
 En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variables, logic, loops.
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cam_1.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/i2.png)
 
 Escalón 1
 
