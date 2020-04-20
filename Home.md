@@ -409,7 +409,7 @@ Un método en programación viene siendo, el comportamiento del objeto, como la 
 
 Continuando dentro de tu bloque “self” de tono naranja, crearemos dos elementos rostro 1 y rostro 2, como vemos en la imagen, ellos son los encargados de guardar los rostros de las personas que queremos reconocer este [0], que observar al finalizar =conjuntorostro1[0] es una posición, como cuando empiezas una carrera partes de un punto cero y al finalizar ves cuantos kilómetros avanzaste, pues esta posición 0, para arrancar, puesto que cada imagen debe tener un solo rostro.
 
-  c_13.jgp
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f6.png)
 
 Estos elementos rostro 1 y rostro 2 ya serán reconocidos y estarán dentro de un objeto, también tendremos el objeto camera para interactuar con ella y dichos objetos los podemos almacenar en una variable, y cuando se desee utilizarlos llamaremos “self_nombreDelElemento”. Recuerdas tu maleta como variable puede contener como objeto la cartuchera y ella tiene elementos como marcadores, esferos y colores eso mismo pasa en programación. 
 
@@ -423,17 +423,21 @@ Este procedimiento, es utilizado para llamar el procedimiento “start_preview�
 
 Es necesario llamar un bloque “def” para poder crear, definir el método que será “mostrarCamera”, este no requiere argumentos (es como sacar par para liberar tu ficha de parques), solo se coloca el argumento self, este hace parte la sintaxis cuando se utilizan objetos. 
 
-  c_14
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f7.png)
 
 Dentro del bloque se almacena el elemento camera en una variable con el mismo nombre del objeto “camera” para que sea fácil el uso de sus procedimientos.
+
 Escalón 9
+
 El siguiente bloque será el procedimiento “start_preview” para que la ventana de la imagen se muestre en tiempo real y la función termine.
 
 Cierre de previsualización de cámara:
 Este procedimiento es similar al anterior como cuando entras algún sitio abres la puerta y luego la cierras, en nuestro programa se trata de cerrar la ventana de previsualización, con el procedimiento “stop_preview” del objeto camera.
- c_15
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f8.png)
 
 Escalón 10
+
 Procedimiento de ejecución de algoritmo de reconocimiento facial:
 De los procedimientos que ya hemos visto este es esencial, sin el no podremos realizar un reconocimiento de rostro, lo que viene es una explicación de su código.
 Supongo que ya probaste la funcionalidad de este proyecto “luces cámara y acción” te diste cuenta que la cámara busca capturar rostros, para comparar con las fotos que tu guardaste en la carpeta “tus fotos”. Dependiendo de la imagen que fue capturada, nuestro programa te dice si es un rostro desconocido o si por lo contrario es la persona1 o la persona 2 
@@ -442,7 +446,7 @@ Supongo que ya probaste la funcionalidad de este proyecto “luces cámara y acc
 Lo que vamos hacer es arrastrar un nuevo bloque “def” y colocarlo exactamente debajo del anterior bloque, ese al que le pusimos “ocultar cámara” solo que en este caso lo vamos a nombrar “aQuienVeo” y rellenar la parte entre paréntesis con la sintaxis “ self “ 
 
 
-  c_16
+ ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f9.png)
 
 
 Recuerdas la librería “numpy”, la que nos servía para crear matrices, tomar fotos, y dar resolución de imagen, bueno pues ella contiene objetos comi np, y funciones como empty, esto ira almacenado en una variable nueva la cual vamos a llamar output. lo primero es determinar la resolución de las fotos que estamos tomando en otras palabras el tamaño de la imagen 240*320 pixeles, y lo segundo es determinar nuestro formato de color (r;red,g; Green; b; blue) la combinación necesaria para los tonos de un pixel en una fotografía , para esto vamos a escribir en el espacio en blanco de la variable “ np.empty((240, 320, 3), dtype=np.uint8). 
