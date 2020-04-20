@@ -321,11 +321,33 @@ Si observas el bloque, te darás cuenta de que puedes comparar dos valores que p
 
 Esto será divertido, como ya lo notaste tu k3OS cuenta con una cámara, con esta tomaremos fotos y haremos reconocimiento de rostro, si leíste muy bien reconocimiento de rostro. ¿Sabías que ya hay celulares que se puedes desbloquear con esta tecnología?
 
+¿Cómo funciona?
+
+Este proyecto tiene como función la comparación de fotos guardadas con anterioridad en tu k3os, y los rostros que la cámara te muestra en tiempo real, dando como resultado el nombre de la persona que reconoce, o en caso contrario desconocido si no la reconoce. Como algunos celulares que tienen la función de reconocer el rostro para poder desbloquearse, o tú mismo cuando reconoces a alguien, esto se debe a que tu cerebro almacena imágenes y cuando ves algo similar puedes asociar si le reconoces o no, en este proyecto tu cámara es la encargada de realizar ese reconocimiento.
+
+
+1.	TUS FOTOS
+Como te venia mencionando estas fotos están en tu K3os, las encontraras en el escritorio en una carpeta llamada “tus proyectos” esta carpeta contiene 2 archivos un archivo que se llamara “reconocimiento_facial” y una carpeta que se llama “tus fotos” los rostros de estas fotos serán los que se comparen con las capturas de la cámara cuando tu proyecto este andando, estas fotos las puedes cambiar, lo único que debes tener presente es que su terminación sea .png. 
+
+FOTOS "TUS FOTOS"
+En esta carpeta encontraras estos rostros que seguro te resultaran familiares: 
+
+FOTO SAHKIRA, NAIRO.
+
+2 RECONOCIMIENTO FACIAL 
+
+Llego el momento de interactuar con tu realidad y lo virtual, lo primero que debemos saber es que para la funcionalidad de este proyecto, abriremos uno de los ejemplos del programa, llamado "".
+
+foto
+
+En la hoja de programador veras a tu máquina, ahora pongámosla a funcionar, pongamos en práctica lo aprendido.
+
 En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variables, logic, loops.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cam_1.png)
 
 Escalón 1
+
 Llamaremos las librerías que vamos a necesitar. ¿Sabes de cuales te hablo? Las de la pestaña rosada ubicadas en la parte superior izquierda “imports”, importaremos dos librerías, arrastraremos la de tiempos “Import time” y las de las entradas y salidas de tu K3OS “import gpiozero”, y los colocaremos unidos uno detrás de otro, “import gpiozero” la usaremos para encender un Led, Cuando tu maquina reconozca uno de los rostros previamente cargados o uno desconocido. aunque tú puedes probar con varios de tus componentes como botones, motores, matriz.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_0.png.jpg)
@@ -355,8 +377,8 @@ While ¿recuerdas nuestro ciclo “while’?, está en la pestaña “loops”, 
 
 Foto del while
 
-Como primer bloque dentro del ciclo while ira una variable llamada "nombre" ella realizara el funciomaniento de quien esta viendo tu camara, para ello llama a la variable "maquina", trayendo esta variable mediante el bloque 
-Ahora viene la parte lógica, esa que le da sentido a todo, entonces el primer bloque que debes arrastrar de esta pestaña será “if” dentro del primer círculo de if, ira la variable “nombre” (en esta variable se guarda el rostro de la imagen que toma la cámara) y si esta es igual a  la persona 1, tu led se encenderá, si no es de esta manera, aquí entra en acción tu bloque “elif” donde si la variable es igual a persona 2 el led se enciende, o si por el contrario tu maquina reconoce el rostro de un desconocido, tu led también enciende. Y finalmente si tu cámara no capto ningún rostro el bloque “else” se encarga, entonces no encenderá EL Led, ¡ha y no se te olvide buscar el bloque rojo del led on y off en el menu gpiozero como te enseñamos anteriormente y ubicarlo dentro de todos tus bloques condicionales. Mira tus bloques acá para darle un vistazo de cómo debe ir tu código:
+Como primer bloque dentro del ciclo while ira una variable llamada "nombre" ella realizara el funciomaniento de quien esta viendo tu cámara, para ello llama a la variable "maquina", trayendo esta variable mediante el bloque 
+Ahora viene la parte lógica, esa que le da sentido a todo, entonces el primer bloque que debes arrastrar de esta pestaña será “if” dentro del primer círculo de if, ira la variable “nombre” (en esta variable se guarda el rostro de la imagen que toma la cámara) y si esta es igual a  la persona 1, tu led se encenderá, si no es de esta manera, aquí entra en acción tu bloque “elif” donde si la variable es igual a persona 2 el led se enciende, o si por el contrario tu maquina reconoce el rostro de un desconocido, tu led también enciende. Y finalmente si tu cámara no capto ningún rostro el bloque “else” se encarga, entonces no encenderá EL Led, ¡ha y no se te olvide buscar el bloque rojo del led on y off en el menu gpiozero como te enseñamos anteriormente y ubicar lo dentro de todos tus bloques condicionales. Mira tus bloques acá para darle un vistazo de cómo debe ir tu código:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_5.png)
 
@@ -364,6 +386,7 @@ En este proyecto hay un led encendiendo, pero seguro tú tienes más ideas, y lo
 
 ¿te da curiosidad de saber cómo funciona la “Maquina_ de_reconocimiento_facial”, esos bloques amarillos que están a un costado del trabajo que acabaste de realizar, si esto es así, quédate acá y continuemos:
 Supongamos que quieres realizar un pastel, mmm... que rico es pensar en el resultado, pero para empezar necesitaremos de unos cuantos ingredientes, y unos cuantos que son de tu exclusividad para que quede a tu gusto, bueno pues así le pasa a tu maquina necesita de ciertos bloques, y para darle el toque del programador necesita de variables, tu toque especial,  ahora ya tenemos los ingredientes paso a seguir, alistar los moldes, realizar las mezclas, seguir una receta similar a lo que deseamos, tener todo listo. Tu maquina también necesita prepararse y para ello le damos una serie de instrucciones, como saber dónde están las fotos guardadas para que luego las pueda comparar. Y como ya tenemos lista la mezcla en su molde, vamos a dejarla en el horno, y en un rato podemos disfrutar de ella, pero ten cuidado ¡no la dejes pasar del tiempo debido! ahora tu maquina esta lista para hacer lo que tu pides, eso sí teniendo en cuenta que todo esté en orden. Pon en marcha tu código como play a la canción, ¡ah, pero no te olvides tener tus imágenes a la mano para que tu maquina la reconozca. Recuerda no dejar quemar tu pastel y detén tu maquina pulsando “ctrl + c” 
+
 Escalon 6
 
 ##HABLEMOS DE EL CODIGO
