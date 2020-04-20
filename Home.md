@@ -362,7 +362,7 @@ En este escalon, llamaremos el funcionamiento de la “Maquina_de_reconocimiento
 
 Dentro de los paréntesis anotaremos la ruta donde se ubican las imágenes que queremos que nuestra maquina reconozca, la ruta simplemente es donde están guardadas tus fotos y es sencillo ubicas tu imagen que se encuentra dentro de la carpeta proyectos en tus fotos, das clic derecho y te aparecerá una barra de opciones, en esta escogerás “copiar ruta”
 
-foto---falta
+foto---falta 
 
 Esta ruta es la que copiaremos en dentro del paréntesis. Y si tienes más de una foto realizamos este mismo procedimiento y los separamos por comas “,”, sin perder nuestro ejemplo inicial (las comillas y los paréntesis) para que todo marche sobre ruedas. 
 
@@ -375,7 +375,7 @@ Escalón 4
 
 While ¿recuerdas nuestro ciclo “while’?, está en la pestaña “loops”, que nos permite realizar tareas las veces que nosotros queramos, este bloque va contener toda la parte lógica de nuestro programa para que repita las veces que sea necesario las actividades que le ordenamos, en este caso comparar las fotos que toma la maquina una y otra vez hasta que las condiciones se cumplan, para esto acuérdate de colocar todos los bloques que quieras que se repitan dentro del bloque “while” de color purpura.
 
-Foto del while
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/i5.png)
 
 Como primer bloque dentro del ciclo while ira una variable llamada "nombre" ella realizara el funciomaniento de quien esta viendo tu cámara, para ello llama a la variable "maquina", trayendo esta variable mediante el bloque 
 Ahora viene la parte lógica, esa que le da sentido a todo, entonces el primer bloque que debes arrastrar de esta pestaña será “if” dentro del primer círculo de if, ira la variable “nombre” (en esta variable se guarda el rostro de la imagen que toma la cámara) y si esta es igual a  la persona 1, tu led se encenderá, si no es de esta manera, aquí entra en acción tu bloque “elif” donde si la variable es igual a persona 2 el led se enciende, o si por el contrario tu maquina reconoce el rostro de un desconocido, tu led también enciende. Y finalmente si tu cámara no capto ningún rostro el bloque “else” se encarga, entonces no encenderá EL Led, ¡ha y no se te olvide buscar el bloque rojo del led on y off en el menu gpiozero como te enseñamos anteriormente y ubicar lo dentro de todos tus bloques condicionales. Mira tus bloques acá para darle un vistazo de cómo debe ir tu código:
