@@ -383,13 +383,13 @@ Crea la máquina, asigna el nombre, es importante que sepas que el nombre no deb
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_8.png)
 
 
-Escalon 7
+Escalón 7
 
 Ahora vienen los ingredientes, si lo que necesita tu maquina estos pueden ir al comienzo de tu código o al final, pero debe llevarlos acá para que te des cuenta que se puede en ambos casos estará al comienzo y al final, al inicio el ingrediente será la “camera”, para tomar las fotos o visualizaciones, también “camera.resolution” encargada de la nitidez de la imagen, esta resolución es de 320,240
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f1.png)
 
-Escalon 8
+Escalón 8
 
 Iniciemos la cámara, recuerda que cada paso que se piensa se debe escribir para que tu maquina haga lo que deseas en este caso si queremos iniciar debemos escribir __init__ lo guiones a los lados hacen parte de la estructura que llevan los códigos, tu bloque “def” ya trae paréntesis, bien dentro de ellos irán las rutas, nombradas, como si fuera una variable, un nombre y un contenido en ella, el contenido en este ejemplo es self,ruta1,ruta2, pero tú sabes que estos contenidos pueden tener el nombre que desees, y las comas, separan la cantidad de datos, que acá serán 3, con la diferencia que esta es una función.
  Vamos a iniciar arrastra tu bloque “def” y dentro de sus espacios en blanco, como si fuera una variable, la nombramos __init__ y en su contenido “self, ruta1, ruta2” esto haciendo referencia a Jobs y Obama, bueno las imágenes que contienen sus rostros, las que dejamos en la carpeta proyectos, esto no es una variable es similar, y le llamamos función en programación.
@@ -406,3 +406,115 @@ Un método en programación viene siendo, el comportamiento del objeto, como la 
 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f4.png)
+
+Continuando dentro de tu bloque “self” de tono naranja, crearemos dos elementos rostro 1 y rostro 2, como vemos en la imagen, ellos son los encargados de guardar los rostros de las personas que queremos reconocer este [0], que observar al finalizar =conjuntorostro1[0] es una posición, como cuando empiezas una carrera partes de un punto cero y al finalizar ves cuantos kilómetros avanzaste, pues esta posición 0, para arrancar, puesto que cada imagen debe tener un solo rostro.
+
+  c_13.jgp
+
+Estos elementos rostro 1 y rostro 2 ya serán reconocidos y estarán dentro de un objeto, también tendremos el objeto camera para interactuar con ella y dichos objetos los podemos almacenar en una variable, y cuando se desee utilizarlos llamaremos “self_nombreDelElemento”. Recuerdas tu maleta como variable puede contener como objeto la cartuchera y ella tiene elementos como marcadores, esferos y colores eso mismo pasa en programación. 
+
+Escalón 9
+
+Creando los procedimientos generales:
+
+Estas serán las funciones que fácilmente podras utilizar con facilidad para que tu maquina realice dichos trabajos que deseas 
+Procedimiento apertura de previsualización de cámara 
+Este procedimiento, es utilizado para llamar el procedimiento “start_preview” del elemento “camera”, el cual presenta en pantalla, la imagen en tiempo real de la cámara.
+
+Es necesario llamar un bloque “def” para poder crear, definir el método que será “mostrarCamera”, este no requiere argumentos (es como sacar par para liberar tu ficha de parques), solo se coloca el argumento self, este hace parte la sintaxis cuando se utilizan objetos. 
+
+  c_14
+
+Dentro del bloque se almacena el elemento camera en una variable con el mismo nombre del objeto “camera” para que sea fácil el uso de sus procedimientos.
+Escalón 9
+El siguiente bloque será el procedimiento “start_preview” para que la ventana de la imagen se muestre en tiempo real y la función termine.
+
+Cierre de previsualización de cámara:
+Este procedimiento es similar al anterior como cuando entras algún sitio abres la puerta y luego la cierras, en nuestro programa se trata de cerrar la ventana de previsualización, con el procedimiento “stop_preview” del objeto camera.
+ c_15
+
+Escalón 10
+Procedimiento de ejecución de algoritmo de reconocimiento facial:
+De los procedimientos que ya hemos visto este es esencial, sin el no podremos realizar un reconocimiento de rostro, lo que viene es una explicación de su código.
+Supongo que ya probaste la funcionalidad de este proyecto “luces cámara y acción” te diste cuenta que la cámara busca capturar rostros, para comparar con las fotos que tu guardaste en la carpeta “tus fotos”. Dependiendo de la imagen que fue capturada, nuestro programa te dice si es un rostro desconocido o si por lo contrario es la persona1 o la persona 2 
+
+
+Lo que vamos hacer es arrastrar un nuevo bloque “def” y colocarlo exactamente debajo del anterior bloque, ese al que le pusimos “ocultar cámara” solo que en este caso lo vamos a nombrar “aQuienVeo” y rellenar la parte entre paréntesis con la sintaxis “ self “ 
+
+
+  c_16
+
+
+Recuerdas la librería “numpy”, la que nos servía para crear matrices, tomar fotos, y dar resolución de imagen, bueno pues ella contiene objetos comi np, y funciones como empty, esto ira almacenado en una variable nueva la cual vamos a llamar output. lo primero es determinar la resolución de las fotos que estamos tomando en otras palabras el tamaño de la imagen 240*320 pixeles, y lo segundo es determinar nuestro formato de color (r;red,g; Green; b; blue) la combinación necesaria para los tonos de un pixel en una fotografía , para esto vamos a escribir en el espacio en blanco de la variable “ np.empty((240, 320, 3), dtype=np.uint8). 
+
+  c_17
+
+
+El siguiente paso es crear dos listas para ello antes vamos a crear dos nuevas variables la primera se va llamar “face_locations” y la segunda “face_encodings”, la primera la creamos porque al tomar las imágenes tenemos que guardar las ubicaciones de los rostros en las fotos, es como cuando tu familia sale a mercar y llega con todos los productos a tu casa y te piden que los guardes en la nevera para después usarlos, para esto creamos una lista y la llamamos “face_locations”  y posteriormente creamos una nueva lista para guardar la información que vamos a necesitar para comparar los rostros, siguiendo con el ejemplo del mercado imagínate que tu mamá te pidiera que le llevaras una manzana, por tu parte sabes que la manzana es roja y redonda y con estos datos es que tu mente identifica que es una manzana, esta es la información que se guarda en la segunda lista la cual llamaremos “face_encodings”
+  c_18
+Posteriormente le avisamos a la persona que está corriendo el programa que la maquina KEOS que ya está tomando las fotos para esto arrastramos el bloque “print” y colocamos entre comillas “capturando imagen” 
+  c_19
+
+El siguiente paso en nuestro trabajo como programadores es darle la orden a nuestra cámara para que tome las fotos. Y las imágenes serán guardadas en nuestra matriz output, aquí también se especifica el formato de la foto para que sean a color RGB( Red, Green, Blue) para esto arrastramos el bloque que dice “# tu propio codigo” y escribimos el siguiente código en el espacio en blanco “ self.camera.capture(output.format=”rgb”) “. 
+  c_20
+
+A continuación, se ejecuta el procedimiento face_locations, de la librería face_recognition, ya en este punto de construcción de “la maquina” le dijimos a la cámara como debía tomar las capturas de imagen, pero no le hemos dado la orden de buscar los rostros de las imágenes que capturo, para esto vamos a utilizar la variable “face_locations” donde le vamos a decir a la máquina que busque los rostros tomados en la captura ubicados en la variable “output” de la siguiente forma.
+
+  c_21
+
+Posteriormente vamos a enviar el mensaje de la cantidad de rostros que se encontraron en la captura de imagen, para esto vamos a usar el comando “print” y colocamos el mensaje entre comillas de la siguiente manera.
+  c_22
+
+
+“ Face_encodings “ retorna la lista de codificación, este último término hace referencia a almacenar y recuperar información, teniendo una codificación única para cada rostro que se encuentre en la imagen, este se almacena en la lista “face_encodings”. Encargándose de dar un código único para cada posibilidad única de rostro, puede distinguir 2 rostros distintos, para poder hacer la comparación se usan las codificaciones, este procedimiento tiene como argumento la foto que quiere comparar que como ya sabes está en la variable output, el arreglo, esto quiere decir que esta variable output tiene varios elementos guardados y los podemos usar individualmente, acá dicho arreglo contiene las ubicaciones de los rostros presentes en la foto, y si no hay un rostro, se retorna un arreglo vacío.
+
+  c_23
+el siguiente punto es crear dos variables más, la primera se va llamar “caras_detectadas” en la cual vamos a almacenar dos números 0 y 1 donde 0 representa que no se encontró ningún rostro y uno que se detectó un rostro. Y la segunda variable se va llamar “name” donde vamos a colocar lo que se encontró en el rostro en este caso vamos a poner “0” en la primera variable y “Nadie” en la segunda por defecto, asumiendo que de principio no encontró a nadie esto posteriormente va cambiar. 
+  c_24
+Escalon 11
+A continuación, vamos a darle la orden a la máquina que compare los rostros para ello vamos a utilizar el bucle “for” solo que en esta ocasión vamos a hacer un ligero cambio ya que cuando tomamos una captura de una imagen esta puede contener dos rostros, por lo cual necesitamos que la comparación que la maquina va hacer, lo haga para cada uno de los rostros detectados.  por esta razón vamos a usar el bucle “for each” este sirve para ejecutar el código por cada uno de los elementos, en este caso “face_encodings”,en cada repetición se almacena el elemento que se está revisando, en la variable “face_encoding”.
+
+Es decir, que este código se ejecutara una vez, por cada rostro presente en la imagen. En caso de que el arreglo este vacío, es decir, que no haya ningún rostro en la foto, el código al interior del bloque for, no se ejecutara.
+
+ 
+c_25
+
+Por lo anterior hay dos posibilidades:
+
+En caso de que, si existan rostros en la fotografía, se ejecuta por lo menos una vez el código dentro del bloque “for”, por lo tanto, lo primero es asignar a la variable “caras_detectadas”, el valor 1, con el fin de indicar que se ha identificado al menos un rostro.
+
+ 
+c_26
+Ahora vamos a ejecutar el procedimiento “compare faces” para esto vamos a necesitar agrupar los datos de los rostros para realizar la comparación, el primero, del objeto de “la máquina de reconocimiento facial” que hace parte de las imágenes almacenadas de rostro 1 y rostro 2 y también el de los datos guardados en “face encoding” de la iteración del bucle “for” esta agrupación la vamos a llamar tupla y va ser el argumento para el “compare faces”
+
+La respuesta de este procedimiento nos devolverá una lista de dos números la cual nos va indicar la coincidencia de nuestro rostro donde cada valor representa la coincidencia de cada rostro, siendo 0 sin coincidencia y 1 con coincidencia, estos valores se hacen para los dos rostros almacenados, por esta razón se nos devuelve una lista de dos números,  
+El valor retornado por el procedimiento se almacena en la lista “match” de esta manera: face_recognition.compare_faces([self.Rostro1,self.Rostro2], face_encoding).
+ 
+c_27
+Luego, se ejecuta la siguiente cadena de bloques condicionales te acuerdas del “if”, “elif” y “else”, en caso de que el elemento en la posición 0 de la lista “match” sea 1, (es decir que el rostro de la codificación que se está revisando, sea el mismo que “Rostro1”), se apaga la previsualización de la cámara, y se le asigna la palabra “Persona1” a la variable “name”, y se imprime en consola “Veo a Persona1”, para indicar que se encontrado una coincidencia.
+
+Sucede algo similar, en caso de que se dé la segunda comparación (elif), pero se cambian los valores, dado que se reconoció a la persona 2.
+
+En ultima (Else), si no se cumple ninguna de las dos condiciones anteriores, el valor asignado es el de “Desconocido”, dado que no hay ninguna coincidencia, pero si hay al menos un rostro en la imagen.
+
+Para lograr esto vamos a arrastrar el bloque “if”, posteriormente nos dirigimos a las listas donde arrastramos nuestra lista “match” y la incluimos en nuestro condicional if, posteriormente vamos utilizar el bloque “tu propio código” para ocultar la visualización de la cámara y le damos el comando “ self.ocultarCamara() ” volvemos a determinar la variable “name” pero en este caso para la “persona1” finalmente en este paso vamos a decirle a la persona que está usando la máquina de reconocimiento facial que veo la persona 1 esto se hace con el comando “Print”. Posteriormente ya como explicamos en el comando “elif” sucede algo similar solamente que con la persona dos, aquí está la muestra de cómo se debería ver tu código en este punto.
+ 
+c_28
+
+
+
+
+Recuerda que si hay más de un rostro en la foto, si eso lo puedes hacer..., es probable que ha este punto ya lo hayas intentado, los bloques condicionales se ejecutaran varias veces, con el fin de dar un buen resultado, es preferible que solo este una persona frente a la cámara, ya que “luces. Cámaras y acción, es pensado en seguridad, asi como la de los teléfonos cuando se desbloquean para que solo tú los puedas usar.
+
+Lo puedes cambiar, creando una variable con contenido de valor 1, si es que reconoce uno de los rostros guardados, y preguntar en cada condición “if” si la variable es 0, y cambiar el contenido de la variable “name”.
+
+b) En caso de que no haya ningún rostro en la foto, la variable “caras_detectadas”, tendrá como contenido 0, y por lo tanto ejecutara el código que se encuentra en su interior, primero se imprime un mensaje, indicando que no se ve a nadie en la foto, y luego se abre la previsualización de la cámara en caso de que estuviera abierta.
+
+De esta manera, la previsualización se mantiene abierta, cuando no se detecta ningún rostro, y se cierra cuando se detecta alguno. 
+ 
+c_29
+Escalón 12
+
+Por último, retornaremos el contenido de la variable “ name “. 
+ 
+C_30
