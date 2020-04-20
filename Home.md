@@ -451,55 +451,72 @@ Lo que vamos hacer es arrastrar un nuevo bloque “def” y colocarlo exactament
 
 Recuerdas la librería “numpy”, la que nos servía para crear matrices, tomar fotos, y dar resolución de imagen, bueno pues ella contiene objetos comi np, y funciones como empty, esto ira almacenado en una variable nueva la cual vamos a llamar output. lo primero es determinar la resolución de las fotos que estamos tomando en otras palabras el tamaño de la imagen 240*320 pixeles, y lo segundo es determinar nuestro formato de color (r;red,g; Green; b; blue) la combinación necesaria para los tonos de un pixel en una fotografía , para esto vamos a escribir en el espacio en blanco de la variable “ np.empty((240, 320, 3), dtype=np.uint8). 
 
-  c_17
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f10.png)
 
 
 El siguiente paso es crear dos listas para ello antes vamos a crear dos nuevas variables la primera se va llamar “face_locations” y la segunda “face_encodings”, la primera la creamos porque al tomar las imágenes tenemos que guardar las ubicaciones de los rostros en las fotos, es como cuando tu familia sale a mercar y llega con todos los productos a tu casa y te piden que los guardes en la nevera para después usarlos, para esto creamos una lista y la llamamos “face_locations”  y posteriormente creamos una nueva lista para guardar la información que vamos a necesitar para comparar los rostros, siguiendo con el ejemplo del mercado imagínate que tu mamá te pidiera que le llevaras una manzana, por tu parte sabes que la manzana es roja y redonda y con estos datos es que tu mente identifica que es una manzana, esta es la información que se guarda en la segunda lista la cual llamaremos “face_encodings”
-  c_18
-Posteriormente le avisamos a la persona que está corriendo el programa que la maquina KEOS que ya está tomando las fotos para esto arrastramos el bloque “print” y colocamos entre comillas “capturando imagen” 
-  c_19
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f11.png)
+
+Posteriormente le avisamos a la persona que está corriendo el programa que la maquina KEOS que ya está tomando las fotos para esto arrastramos el bloque “print” y colocamos entre comillas “capturando imagen”
+ 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/F12.png)
 
 El siguiente paso en nuestro trabajo como programadores es darle la orden a nuestra cámara para que tome las fotos. Y las imágenes serán guardadas en nuestra matriz output, aquí también se especifica el formato de la foto para que sean a color RGB( Red, Green, Blue) para esto arrastramos el bloque que dice “# tu propio codigo” y escribimos el siguiente código en el espacio en blanco “ self.camera.capture(output.format=”rgb”) “. 
-  c_20
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/F13.png)
 
 A continuación, se ejecuta el procedimiento face_locations, de la librería face_recognition, ya en este punto de construcción de “la maquina” le dijimos a la cámara como debía tomar las capturas de imagen, pero no le hemos dado la orden de buscar los rostros de las imágenes que capturo, para esto vamos a utilizar la variable “face_locations” donde le vamos a decir a la máquina que busque los rostros tomados en la captura ubicados en la variable “output” de la siguiente forma.
 
-  c_21
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/F14.png)
 
 Posteriormente vamos a enviar el mensaje de la cantidad de rostros que se encontraron en la captura de imagen, para esto vamos a usar el comando “print” y colocamos el mensaje entre comillas de la siguiente manera.
-  c_22
 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f15.png)
 
 “ Face_encodings “ retorna la lista de codificación, este último término hace referencia a almacenar y recuperar información, teniendo una codificación única para cada rostro que se encuentre en la imagen, este se almacena en la lista “face_encodings”. Encargándose de dar un código único para cada posibilidad única de rostro, puede distinguir 2 rostros distintos, para poder hacer la comparación se usan las codificaciones, este procedimiento tiene como argumento la foto que quiere comparar que como ya sabes está en la variable output, el arreglo, esto quiere decir que esta variable output tiene varios elementos guardados y los podemos usar individualmente, acá dicho arreglo contiene las ubicaciones de los rostros presentes en la foto, y si no hay un rostro, se retorna un arreglo vacío.
 
-  c_23
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f16.png)
+
 el siguiente punto es crear dos variables más, la primera se va llamar “caras_detectadas” en la cual vamos a almacenar dos números 0 y 1 donde 0 representa que no se encontró ningún rostro y uno que se detectó un rostro. Y la segunda variable se va llamar “name” donde vamos a colocar lo que se encontró en el rostro en este caso vamos a poner “0” en la primera variable y “Nadie” en la segunda por defecto, asumiendo que de principio no encontró a nadie esto posteriormente va cambiar. 
-  c_24
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f16.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f17.png)
+
 Escalon 11
 A continuación, vamos a darle la orden a la máquina que compare los rostros para ello vamos a utilizar el bucle “for” solo que en esta ocasión vamos a hacer un ligero cambio ya que cuando tomamos una captura de una imagen esta puede contener dos rostros, por lo cual necesitamos que la comparación que la maquina va hacer, lo haga para cada uno de los rostros detectados.  por esta razón vamos a usar el bucle “for each” este sirve para ejecutar el código por cada uno de los elementos, en este caso “face_encodings”,en cada repetición se almacena el elemento que se está revisando, en la variable “face_encoding”.
 
 Es decir, que este código se ejecutara una vez, por cada rostro presente en la imagen. En caso de que el arreglo este vacío, es decir, que no haya ningún rostro en la foto, el código al interior del bloque for, no se ejecutara.
 
  
-c_25
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f18.png)
 
 Por lo anterior hay dos posibilidades:
 
 En caso de que, si existan rostros en la fotografía, se ejecuta por lo menos una vez el código dentro del bloque “for”, por lo tanto, lo primero es asignar a la variable “caras_detectadas”, el valor 1, con el fin de indicar que se ha identificado al menos un rostro.
 
  
-c_26
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f19.png)
+
 Ahora vamos a ejecutar el procedimiento “compare faces” para esto vamos a necesitar agrupar los datos de los rostros para realizar la comparación, el primero, del objeto de “la máquina de reconocimiento facial” que hace parte de las imágenes almacenadas de rostro 1 y rostro 2 y también el de los datos guardados en “face encoding” de la iteración del bucle “for” esta agrupación la vamos a llamar tupla y va ser el argumento para el “compare faces”
 
 La respuesta de este procedimiento nos devolverá una lista de dos números la cual nos va indicar la coincidencia de nuestro rostro donde cada valor representa la coincidencia de cada rostro, siendo 0 sin coincidencia y 1 con coincidencia, estos valores se hacen para los dos rostros almacenados, por esta razón se nos devuelve una lista de dos números,  
 El valor retornado por el procedimiento se almacena en la lista “match” de esta manera: face_recognition.compare_faces([self.Rostro1,self.Rostro2], face_encoding).
  
-c_27
+c_27![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f20.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f21.png)
+
 Luego, se ejecuta la siguiente cadena de bloques condicionales te acuerdas del “if”, “elif” y “else”, en caso de que el elemento en la posición 0 de la lista “match” sea 1, (es decir que el rostro de la codificación que se está revisando, sea el mismo que “Rostro1”), se apaga la previsualización de la cámara, y se le asigna la palabra “Persona1” a la variable “name”, y se imprime en consola “Veo a Persona1”, para indicar que se encontrado una coincidencia.
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f22.png)
 
 Sucede algo similar, en caso de que se dé la segunda comparación (elif), pero se cambian los valores, dado que se reconoció a la persona 2.
 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f23.png)
+
 En ultima (Else), si no se cumple ninguna de las dos condiciones anteriores, el valor asignado es el de “Desconocido”, dado que no hay ninguna coincidencia, pero si hay al menos un rostro en la imagen.
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f24.png)
 
 Para lograr esto vamos a arrastrar el bloque “if”, posteriormente nos dirigimos a las listas donde arrastramos nuestra lista “match” y la incluimos en nuestro condicional if, posteriormente vamos utilizar el bloque “tu propio código” para ocultar la visualización de la cámara y le damos el comando “ self.ocultarCamara() ” volvemos a determinar la variable “name” pero en este caso para la “persona1” finalmente en este paso vamos a decirle a la persona que está usando la máquina de reconocimiento facial que veo la persona 1 esto se hace con el comando “Print”. Posteriormente ya como explicamos en el comando “elif” sucede algo similar solamente que con la persona dos, aquí está la muestra de cómo se debería ver tu código en este punto.
  
@@ -516,9 +533,10 @@ b) En caso de que no haya ningún rostro en la foto, la variable “caras_detect
 
 De esta manera, la previsualización se mantiene abierta, cuando no se detecta ningún rostro, y se cierra cuando se detecta alguno. 
  
-c_29
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f25.png)
+
 Escalón 12
 
 Por último, retornaremos el contenido de la variable “ name “. 
  
-C_30
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f26.png)
