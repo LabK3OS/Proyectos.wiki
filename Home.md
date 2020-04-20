@@ -387,22 +387,22 @@ Escalon 7
 
 Ahora vienen los ingredientes, si lo que necesita tu maquina estos pueden ir al comienzo de tu código o al final, pero debe llevarlos acá para que te des cuenta que se puede en ambos casos estará al comienzo y al final, al inicio el ingrediente será la “camera”, para tomar las fotos o visualizaciones, también “camera.resolution” encargada de la nitidez de la imagen, esta resolución es de 320,240
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_9.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f1.png)
 
 Escalon 8
 
 Iniciemos la cámara, recuerda que cada paso que se piensa se debe escribir para que tu maquina haga lo que deseas en este caso si queremos iniciar debemos escribir __init__ lo guiones a los lados hacen parte de la estructura que llevan los códigos, tu bloque “def” ya trae paréntesis, bien dentro de ellos irán las rutas, nombradas, como si fuera una variable, un nombre y un contenido en ella, el contenido en este ejemplo es self,ruta1,ruta2, pero tú sabes que estos contenidos pueden tener el nombre que desees, y las comas, separan la cantidad de datos, que acá serán 3, con la diferencia que esta es una función.
  Vamos a iniciar arrastra tu bloque “def” y dentro de sus espacios en blanco, como si fuera una variable, la nombramos __init__ y en su contenido “self, ruta1, ruta2” esto haciendo referencia a Jobs y Obama, bueno las imágenes que contienen sus rostros, las que dejamos en la carpeta proyectos, esto no es una variable es similar, y le llamamos función en programación.
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_10.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f2.png)
 
 Dentro de nuestro bloque “def” debajo de la función que le dimos, crearemos un par de variables imagen1 e imagen2 estas variables tendrán como contenido cargar las imágenes que en este caso ira escrito con esta sintaxis y a lo que hago referencia es, cuando en castellano escribes signos de admiración para que el lector entienda que hay sorpresa en esa oración, en los lenguajes de programación también es similar, como el guion al piso en este caso “load_imagen_file” eso es una sintaxis, este proceso está dentro de “face_recognition” bien continuemos este contenido hace parte de la librería “import reconocimiento facial” , reconocer imagen (face_reconigtion) es un objeto en programación, recordemos la librería tu amigo el que acomoda las fichas de parques, el acomoda objetos (fichas) estas fichas tienen características similares, aunque sus colores son distintos y esto hace que pertenezcan a otro jugador, bueno pues las fichas son como los objetos en programación. Objeto: ficha de parques. Característica: color. Funcionalidad: avanzar en el tablero. Esto lo iras entendiendo con los siguientes bloques.
 
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_11.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f3.png)
+
 
 Un método en programación viene siendo, el comportamiento del objeto, como la ficha de parques correr en el tablero de acuerdo a lo que el dado marque, en este caso nuestro método será “fac_encodings”, que pertenece al objeto “face_recognition” este tiene almacenada la imagen como un argumento, este último viene siendo un valor de entrada de una rutina, como el valor que sacas en los dados deben ser par para que tu ficha salga de la cárcel, si este no es par vuelves a lanzar los dados, en este caso el argumento imagen, retorna una lista que tiene almacenada todos los rostros que se encuentran en la imagen. Estas 2 listas, se almacenan en las variables “ConjuntoRostro1” y “ConjuntoRostro1”.
 
-https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_12.png
 
-
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f4.png)
