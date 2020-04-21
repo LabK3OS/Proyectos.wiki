@@ -166,13 +166,15 @@ Muy bien, ya sabes crear variables.
 
 ## 4. Bloques de entradas y salidas gpiozero:
 
-Estos bloques son los encargados de llevar las funciones a los elementos electrónicos que quieras ver en un funcionamiento, como, botones, sensores infrarrojo,ultrasonido de movimiento, foto resistencia, leds,buzzer, motores,servomotores, matriz de led, entre otros.
+Estos bloques son los encargados de llevar las funciones a los elementos electrónicos que quieras ver en un funcionamiento, como, botones, sensores infrarrojo,ultrasonido de movimiento, foto resistencia, leds,buzzer, motores,servomotores, matriz de led, entre otros. las entradas vienen siendo las que dan una opcion como cuando timbras en una casa el timbre sera la entrada ya que eres tu quien lo esta pulsando el enviara voltaje a la chicharra y esta como respuesta o como salida sonara, alguien oira y podra abrir la puerta. Asi se comportan estas entradas y salidas de tu K3OS. 
 
 edublocks en la pestaña gpiozero encontraras estas divisiones:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_2.png)
 
-Las entradas:
+Las entradas: 
+
+En esta pestaña encontraras bloques como botón para encender o apagar alguna función que le has creado a tu código, sensor infrarrojo este es capaz de medir la radiación electromagnética infrarroja, sensor de movimiento para saber cuando algo o alguien o algo se acerca, lDR o foto-resistencia que varia su valor de acuerdo a la luz que incide en ella, sensor ultrasonido son detectores de proximidad que detectan objetos en una distancia próxima a ellos, estos bloques cuentan al igual que la mayoría con un circulo blanco, donde tu escribes el pin al cual estará conectado, veamos que mas contiene esta pestaña y procedemos con un ejemplo para que nos sea mas claro.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_3.png)
 
