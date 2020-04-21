@@ -321,10 +321,10 @@ Los bloques de listas o también conocidos como "arreglos" te servirán para alm
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_15.png)
 
-| :---: |:---:
+| :---: |:---:|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_16.png)|bloque para crear de listas|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_18.png)|  Las listas tienen muchos métodos que podemos utilizar, y los encontramos oprimiendo append, Este método nos permite agregar nuevos elementos a una lista. Insert Para insertar un nuevo valor en determinada posición de la lista. Extend también nos permite agregar elementos dentro de una lista, pero a diferencia de append al momento de agregar una lista, cada elemento de esta lista se agrega como un elemento más dentro de la otra lista. El método remove va a remover un elemento que se le pase como parámetro de la lista a donde se le esté aplicando.
-|||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_18.png)| Las listas tienen muchos métodos que podemos utilizar, y los encontramos oprimiendo append, Este método nos permite agregar nuevos elementos a una lista. Insert Para insertar un nuevo valor en determinada posición de la lista. Extend también nos permite agregar elementos dentro de una lista, pero a diferencia de append al momento de agregar una lista, cada elemento de esta lista se agrega como un elemento más dentro de la otra lista. El método remove va a remover un elemento que se le pase como parámetro de la lista a donde se le esté aplicando.|
+
 
 ## Que otras posibilidades tienen las variables?
 
