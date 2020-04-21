@@ -166,7 +166,7 @@ Muy bien, ya sabes crear variables.
 
 ## 4. Bloques de entradas y salidas gpiozero:
 
-Estos bloques son los encargados de llevar las funciones a los elementos electrónicos que quieras ver en un funcionamiento, como, botones, sensores infrarrojo,ultrasonido de movimiento, foto resistencia, leds,buzzer, motores,servomotores, matriz de led, entre otros. las entradas vienen siendo las que dan una opcion como cuando timbras en una casa el timbre sera la entrada ya que eres tu quien lo esta pulsando el enviara voltaje a la chicharra y esta como respuesta o como salida sonara, alguien oira y podra abrir la puerta. Asi se comportan estas entradas y salidas de tu K3OS. 
+Estos bloques son los encargados de llevar las funciones a los elementos electrónicos que quieras ver en  funcionamiento, como, botones, sensores infrarrojo,ultrasonido de movimiento, foto resistencia, leds,buzzer, motores,servomotores, matriz de led, entre otros. las entradas vienen siendo las que dan una opción como cuando timbras en una casa. El timbre sera la entrada ya que eres tu quien lo esta pulsando el enviara voltaje a la chicharra y esta como respuesta o como salida sonara. Así se comportan estas entradas y salidas de tu K3OS. 
 
 edublocks en la pestaña gpiozero encontraras estas divisiones:
 
@@ -174,24 +174,24 @@ edublocks en la pestaña gpiozero encontraras estas divisiones:
 
 Las entradas: 
 
-En esta pestaña encontraras bloques como botón para encender o apagar alguna función que le has creado a tu código, sensor infrarrojo este es capaz de medir la radiación electromagnética infrarroja, sensor de movimiento para saber cuando algo o alguien o algo se acerca, lDR o foto-resistencia que varia su valor de acuerdo a la luz que incide en ella, sensor ultrasonido son detectores de proximidad que detectan objetos en una distancia próxima a ellos, estos bloques cuentan al igual que la mayoría con un circulo blanco, donde tu escribes el pin al cual estará conectado, veamos que mas contiene esta pestaña y procedemos con un ejemplo para que nos sea mas claro.
+En esta pestaña encontraras bloques como botón para encender o apagar alguna función que le has creado a tu código, sensor infrarrojo, sensor de movimiento para saber cuando algo o alguien o algo se acerca, lDR o foto-resistencia que varia su valor de acuerdo a la luz que incide en ella, sensor ultrasonido son detectores de proximidad que detectan objetos en una distancia próxima a ellos, estos bloques cuentan al igual que la mayoría con un circulo blanco, donde tu escribes el pin al cual estará conectado, veamos que mas contiene esta pestaña.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_3.png)
 
 Las salidas:
 
-estas seran las respuestas a las indicaciones que diste en las entradas como el sonido de la chicharra cuando timbran, o el encender un led, porque presionaste un boton, LED PWM te servira para controlar brillo de led por ciclos, buzzer este es a lo que conocemos como chicharra, motor y servomotor, al igual que los bloques de las entradas cuantan con el circulo blanco donde anotaras el pin al que este esta conectado.
+Estas serán las respuestas a las indicaciones que diste en las entradas como el sonido de la chicharra cuando timbran, o el encender un led, porque presionaste un botón, LED PWM te servirá para controlar brillo de led por ciclos, buzzer este es a lo que conocemos como chicharra, motor y servomotor, al igual que los bloques de las entradas cuentan con el circulo blanco donde anotaras el pin al que este esta conectado.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_4.png)
  
 Extras:
 
-Estos son adicionales que hemos querido agregar para que puedas crear mas poyectos, encontraras temperatura CP, bueno estos bloques son para leer la temperatura del procesador de la RaspberryPi, Tu K3os funciona gracias a esta tarjeta o tambien conocida como ordenador de dimensiones pequeñas, bloques ADC SPI con estos bloques puedes hacer cambios de análogo a digital, te has preguntado si el reloj de tu casa es análogo o digital, bueno pues si para leer la hora te guías por los minuteros y segunderos en forma de agujas largas este es análogo, o si tu lees la hora ejemplo 3:30pm este es digital, tambien como extra encuentras los bloques para controlar matriz de led.
+Estos son adicionales que hemos querido agregar para que puedas crear mas proyectos, encontraras temperatura CP, bueno estos bloques son para leer la temperatura del procesador de la RaspberryPi, Tu K3os funciona gracias a esta tarjeta o también conocida como ordenador de dimensiones pequeñas, bloques ADC SPI con estos bloques puedes hacer cambios de análogo a digital, te has preguntado si el reloj de tu casa es análogo o digital, bueno pues si para leer la hora te guías por los minuteros y segunderos en forma de agujas largas este es análogo, o si tu lees la hora ejemplo 3:30pm este es digital, también como extra encuentras los bloques para controlar matriz de led.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_5.png)
 
 
-Se que tienes curiosidad de su funcionamiento pues bien, veamos algo de las condiciones y Hagamos ejemplos.
+Se que tienes curiosidad de su funcionamiento pues bien, veamos algo de las condiciones y Hagamos un ejemplo con entradas y salidas de tu k3OS.
 
 
 ## 5. Bloques condicionales: 
@@ -212,7 +212,7 @@ Tú misión será encender un led con un botón. La condición es la siguiente: 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/Esquematico.jpeg)
 
 
-Empecemos, arrastremos el bloque “importar gpiozero” que sirve para activar las entradas y salidas de tu K3OS, ahora reconoce este bloque que se llama "botón" y pertenece a la pestaña "gpiozero" en esta pestaña también encuentras el bloque con "led" a estos componentes que tienes tanto físicamente como virtualmente debes asignar el pin al que se activaran es decir botón pin 19 (salida de tu k3OS) Y led pin 20. Por último, creemos una variable llamada “estadoBoton” donde guardaremos el estado es decir si fue o no presionado el botón. (Esta parte se facilita con la explicación de la pestaña entradas y salidas que no se encuentra ya que se esta trabajando en la modificación de edublocks).
+Empecemos, arrastremos el bloque “importar gpiozero” que sirve para activar las entradas y salidas de tu K3OS, ahora reconoce este bloque que se llama "botón" y pertenece a la pestaña "gpiozero" en esta pestaña también encuentras el bloque con "led" a estos componentes que tienes tanto físicamente como virtualmente debes asignar el pin al que se activaran es decir botón pin 19 (salida de tu k3OS) Y led pin 20. Por último, creemos una variable llamada “estadoBoton” donde guardaremos el estado es decir si fue o no presionado el botón.
 
 Ahora coloca tu primer bloque condicional, el bloque “if”. Este bloque ejecuta la tarea que tú quieras, según la condición que coloques en el bloque. Si la condición es verdadera la tarea se ejecuta, y si es falsa la tarea no se ejecuta. 
 
@@ -290,11 +290,8 @@ Listo, vamos play:
 La pestaña tiene además otros bloques, un bloque de variable para que puedas colocar una variable al bloque "for" de forma rápida, desde la misma pestaña, y otros dos bloques que se utilizan para realizar tareas más avanzadas. Una vez que tengas algo de experiencia, puedes experimentar con ellos.
 
 
+Seguramente ya te has encontrado con diferentes pestañas y bloques distintos, bueno te dejamos algunas explicaciones de ellos para entrar un poco mas al mundo de lo virtual y lo real.
 
-
-
-
-##Glosario
 
 ## 3. Bloques de propósito general:
 
@@ -364,10 +361,12 @@ Esto será divertido, como ya lo notaste tu k3OS cuenta con una cámara, con est
 Este proyecto tiene como función la comparación de fotos guardadas con anterioridad en tu k3os, y los rostros que la cámara te muestra en tiempo real, dando como resultado el nombre de la persona que reconoce, o en caso contrario desconocido si no la reconoce. Como algunos celulares que tienen la función de reconocer el rostro para poder desbloquearse, o tú mismo cuando reconoces a alguien, esto se debe a que tu cerebro almacena imágenes y cuando ves algo similar puedes asociar si le reconoces o no, en este proyecto tu cámara es la encargada de realizar ese reconocimiento.
 
 
-1.	TUS FOTOS
-Como te venia mencionando estas fotos están en tu K3os, las encontraras en el escritorio en una carpeta llamada “tus proyectos” esta carpeta contiene 2 archivos un archivo que se llamara “reconocimiento_facial” y una carpeta que se llama “tus fotos” los rostros de estas fotos serán los que se comparen con las capturas de la cámara cuando tu proyecto este andando, estas fotos las puedes cambiar, lo único que debes tener presente es que su terminación sea .png. 
+1.TUS FOTOS
+
+Como te venia mencionando estas fotos están en tu K3os, las encontraras en el escritorio en una carpeta llamada “tus fotos” esta carpeta contiene 2 archivos con terminacion ".png" esto ultimo hace referencia a que su formato es una imagen y los rostros de estas fotos serán los que se comparen con las capturas de la cámara cuando tu proyecto este andando, estas fotos las puedes cambiar, lo único que debes tener presente es que su terminación sea .png. 
 
 FOTOS "TUS FOTOS"
+
 En esta carpeta encontraras estos rostros que seguro te resultaran familiares: 
 
 FOTO SAHKIRA, NAIRO.
