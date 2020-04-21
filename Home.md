@@ -187,6 +187,7 @@ estas seran las respuestas a las indicaciones que diste en las entradas como el 
 Extras:
 
 Estos son adicionales que hemos querido agregar para que puedas crear mas poyectos, encontraras temperatura CP, bueno estos bloques son para leer la temperatura del procesador de la RaspberryPi, Tu K3os funciona gracias a esta tarjeta o tambien conocida como ordenador de dimensiones pequeñas, bloques ADC SPI con estos bloques puedes hacer cambios de análogo a digital, te has preguntado si el reloj de tu casa es análogo o digital, bueno pues si para leer la hora te guías por los minuteros y segunderos en forma de agujas largas este es análogo, o si tu lees la hora ejemplo 3:30pm este es digital, tambien como extra encuentras los bloques para controlar matriz de led.
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_5.png)
 
 
@@ -297,7 +298,7 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 
 ## 3. Bloques de propósito general:
 
-![gp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_0.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_10.png)
 
 | Bloque | Nombre del Bloque | Funcionamiento |
 | :---: | :---: |---|
@@ -309,6 +310,10 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 | ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | Bloque global |Cada vez que quieras usar una variable que ya habías creado antes, dentro de una función, debes colocar este bloque, y en su interior debes colocar la variable. Esto también aplica cuando se crea un led, botón, etc. |
 | ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | Bloque int | Con este bloque, puedes convertir un numero real, a un número entero, es decir, quitarle los decimales. También puedes usarlo para convertir texto en un número entero, por ejemplo “123” se puede convertir al numero 123. |
 | ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | Bloque str |Con este bloque, es posible convertir una variable que contiene un numero en texto, arrastrando la variable a su interior, por ejemplo, una variable cuyo valor es 12,5 puede ser convertida al texto “12,5” |
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_11.png)|Bloque Funcion||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_12.png)|Bloque Objeto||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_13.png)|Bloque Elemento||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_14.png)|Bloque Argumento||
 
 ## Que otras posibilidades tienen las variables?
 
