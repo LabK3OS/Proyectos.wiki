@@ -312,12 +312,23 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 | ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | Bloque str |Con este bloque, es posible convertir una variable que contiene un numero en texto, arrastrando la variable a su interior, por ejemplo, una variable cuyo valor es 12,5 puede ser convertida al texto “12,5” |
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_11.png)|Bloque Funcion|las funciones o métodos se deben definir para luego llamarlas a realizar la tarea o funcion que estaba planteada|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_12.png)|Bloque Objeto| Un objeto en programación es muy similar a un objeto en la vida real que se encarga de cumplir una función como las fichas de parques.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_13.png)|Bloque Elemento||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_13.png)|Bloque de asignacion|Con este bloque puedes asignar un valor a un atributo de un objeto es decir una característica de tu ficha de parques|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_14.png)|Bloque Argumento| con este bloque puedes crear argumentos que finalmente son las características que tienen una función|
+
+## Bloques de listas
+
+Los bloques de listas o también conocidos como "arreglos" te servirán para almacenar cualquier tipo de valor como enteros, cadenas,podemos hasta insertar una lista dentro de otra lista, entre otros, veamos estos bloques:
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_15.png)
+
+| :---: |:---:
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_16.png)|bloque para crear de listas|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_18.png)|  Las listas tienen muchos métodos que podemos utilizar, y los encontramos oprimiendo append, Este método nos permite agregar nuevos elementos a una lista. Insert Para insertar un nuevo valor en determinada posición de la lista. Extend también nos permite agregar elementos dentro de una lista, pero a diferencia de append al momento de agregar una lista, cada elemento de esta lista se agrega como un elemento más dentro de la otra lista. El método remove va a remover un elemento que se le pase como parámetro de la lista a donde se le esté aplicando.
+|||
 
 ## Que otras posibilidades tienen las variables?
 
-|||
+
 | :---: |:---:|
 |Guardar |datos y estados.|
 |Asignar| valores de una variable a otra.|
