@@ -310,10 +310,10 @@ La pestaña tiene además otros bloques, un bloque de variable para que puedas c
 | ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | Bloque global |Cada vez que quieras usar una variable que ya habías creado antes, dentro de una función, debes colocar este bloque, y en su interior debes colocar la variable. Esto también aplica cuando se crea un led, botón, etc. |
 | ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | Bloque int | Con este bloque, puedes convertir un numero real, a un número entero, es decir, quitarle los decimales. También puedes usarlo para convertir texto en un número entero, por ejemplo “123” se puede convertir al numero 123. |
 | ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | Bloque str |Con este bloque, es posible convertir una variable que contiene un numero en texto, arrastrando la variable a su interior, por ejemplo, una variable cuyo valor es 12,5 puede ser convertida al texto “12,5” |
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_11.png)|Bloque Funcion||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_12.png)|Bloque Objeto||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_11.png)|Bloque Funcion|las funciones o métodos se deben definir para luego llamarlas a realizar la tarea o funcion que estaba planteada|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_12.png)|Bloque Objeto| Un objeto en programación es muy similar a un objeto en la vida real que se encarga de cumplir una función como las fichas de parques.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_13.png)|Bloque Elemento||
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_14.png)|Bloque Argumento||
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_14.png)|Bloque Argumento| con este bloque puedes crear argumentos que finalmente son las características que tienen una función|
 
 ## Que otras posibilidades tienen las variables?
 
