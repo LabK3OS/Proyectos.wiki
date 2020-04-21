@@ -64,7 +64,7 @@ Cada pestaña cuenta con una serie de bloques que cumplen una función específi
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_12.png)|Con esta librería puedes interactuar con el videojuego minecraft.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_13.png)|Con esta librería puedes controlar las entradas y salidas de tu K3OS, encontrando sub pestañas para controlar entradas de gpiozero y control de salidas de gpiozero. |
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_14.png)|Te gustan los sonidos, esta librería es perfecta para ti.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_17.png)| Con esta librería, es posible ejecutar diferentes tareas de forma simultánea, esta librería es perfecta si quieres desarrollar un proyecto con interfaz gráfica, y reproducir sonido al mismo tiempo. |
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_6.png)| Con esta librería, es posible ejecutar diferentes tareas de forma simultánea, esta librería es perfecta si quieres desarrollar un proyecto con interfaz gráfica, y reproducir sonido al mismo tiempo. |
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_18.png)| Esta librería es útil para realizar gráficos de una manera sencilla, usando coordenadas.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/p_20.png)| Con esta librería puedes interactuar con la cámara de tu K3OS.|
 
@@ -164,9 +164,25 @@ Play a nuestro código; y el valor de “Numero de libros” es igual a:
 
 Muy bien, ya sabes crear variables.
 
-## 4. Bloques de entradas y salidas:
+## 4. Bloques de entradas y salidas gpiozero:
 
+Estos bloques son los encargados de llevar las funciones a los elementos electrónicos que quieras ver en un funcionamiento, como, botones, sensores infrarrojo,ultrasonido de movimiento, foto resistencia, leds,buzzer, motores,servomotores, matriz de led, entre otros.
 
+edublocks en la pestaña gpiozero encontraras estas divisiones:
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_2.png)
+
+Las entradas:
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_3.png)
+
+Las salidas:
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_4.png)
+ 
+Extras:
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_5.png)
 
 
 
