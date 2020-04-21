@@ -180,14 +180,17 @@ En esta pestaña encontraras bloques como botón para encender o apagar alguna f
 
 Las salidas:
 
+estas seran las respuestas a las indicaciones que diste en las entradas como el sonido de la chicharra cuando timbran, o el encender un led, porque presionaste un boton, LED PWM te servira para controlar brillo de led por ciclos, buzzer este es a lo que conocemos como chicharra, motor y servomotor, al igual que los bloques de las entradas cuantan con el circulo blanco donde anotaras el pin al que este esta conectado.
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_4.png)
  
 Extras:
 
+Estos son adicionales que hemos querido agregar para que puedas crear mas poyectos, encontraras temperatura CP, bueno estos bloques son para leer la temperatura del procesador de la RaspberryPi, Tu K3os funciona gracias a esta tarjeta o tambien conocida como ordenador de dimensiones pequeñas, bloques ADC SPI con estos bloques puedes hacer cambios de análogo a digital, te has preguntado si el reloj de tu casa es análogo o digital, bueno pues si para leer la hora te guías por los minuteros y segunderos en forma de agujas largas este es análogo, o si tu lees la hora ejemplo 3:30pm este es digital, tambien como extra encuentras los bloques para controlar matriz de led.
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_5.png)
 
 
-
+Se que tienes curiosidad de su funcionamiento pues bien, veamos algo de las condiciones y Hagamos ejemplos.
 
 
 ## 5. Bloques condicionales: 
