@@ -21,7 +21,7 @@ Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos n
 
 Edublocks es una herramienta que te acercara al mundo de la programación de una forma divertida.  Puedes usar programas como Processing y Sonic pi para darle vida a tus proyectos con imágenes y sonidos y puedes traerlos fuera de la pantalla con tus GPIOS que son las entradas y salidas que tiene tu K3OS. 
 
-Menos texto y más acción, así que empecemos, al ingresar al programa aparecerá una ventana de color negro, a esto le llamamos consola, espera unos segundos para que el programa se abra. 
+Menos texto y más acción, así que empecemos, al ingresar al programa "Edublocks" aparecerá una ventana de color negro, a esto le llamamos consola, espera unos segundos para que el programa se abra. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/con_1.png)
 
@@ -44,7 +44,7 @@ Este botón pone en marcha tu proyecto es como darle play a una canción para qu
 
 En la parte izquierda de la pantalla encontrarás varias opciones que te permitirán empezar a crear tus proyectos. Te mostraremos una pequeña descripción, pero no te preocupes, no queremos que los memorices ni te los aprendas en un segundo. Recuerda, la práctica hace al maestro, en la medida que vayas avanzando entenderás cada vez más lo que estamos hablando. 
 
-#Los colores:
+## Barra de herramientas:
 
 Cada pestaña cuenta con una serie de bloques que cumplen una función específica y si te das cuenta tienen un color diferente, es para que puedas reconocerlo fácilmente, tal vez ya lo notaste hay bloques en ingles pero nada que no puedas entender, también hemos creado unas ayudas en español para que esto no te detenga.
 
@@ -53,8 +53,8 @@ Cada pestaña cuenta con una serie de bloques que cumplen una función específi
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_1.png)| Aquí encontrarás las librerías que vas a importar, ¿librerías, importar? Más adelante te explicaremos qué significa |
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_2.png)|Las variables son como cajas a las cuales les puedes asignar un nombre y también eliges lo que puedes guardar en ellas, puede ser números o letras . Ya lo veremos en uno de nuestros ejemplos.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_3.png)|En esta pestaña puedes encontrar bloques que te permitirán imprimir palabras, asignar tiempos, ejecutar funciones, entre otros.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_4.png)|Acá se encuentran los bloques lógica de tu código, estos te permite ejecutar una tarea según se cumpla una condición u otra.|
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_5.png)| En esta pestaña hay bloques que te permitirán imprimir palabras, asignar tiempos, ejecutar funciones, entre otros.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_4.png)|Acá se encuentran los bloques de le dan lógica de tu código, estos te permite ejecutar una tarea según se cumpla una condición u otra.|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_5.png)| listas: en esta pestaña puedes guardar tu listas de datos. |
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_6.png)| ¿Sabes qué es un bucle? bueno, en programación es una serie de actividades que se repiten de forma repetitiva. En esta sección encuentras esos bloques que hacen acciones una y otra vez.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_7.png)|Las definiciones te permiten crear funciones y objetos.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/pe_8.png)| ¿Te asustan las matemáticas? No te preocupes, Edublocks se encarga de ellas. Con los bloques de esta pestaña puedes realizar estas operaciones en un dos por tres.|
@@ -70,7 +70,7 @@ Cada pestaña cuenta con una serie de bloques que cumplen una función específi
 
 ## 1. Bloques de importación:
 
-Los bloques de importación los puedes encontrar en la primera pestaña de color rosa, sirven para llamar una librería dentro de un código. ¿una librería? así es, en programación es un fragmento de código que otra persona escribió para utilizar una funcionalidad especíﬁca. Imagínate que te vas a reunir con tus amigos para jugar parques pero tu no sabes acomodar las fichas al inicio del juego, pero un amigo tuyo si, el se encarga de acomodar las fichas, para que el juego comience. En este caso tu amigo es la librería que acomoda las fichas, en programación es lo mismo, traemos a nuestro código librerías que ya tienen tareas desarrolladas, la verdad si somos sinceros estas hacen tú vida menos complicada. 
+Los bloques de importación los puedes encontrar en la primera pestaña de color rosa, sirven para llamar una librería dentro de un código. ¿una librería? así es, en programación es un fragmento de código que otra persona escribió para utilizar una funcionalidad especíﬁca. Imagínate que te vas a reunir con tus amigos para jugar parques pero tu no sabes acomodar las fichas al inicio del juego, pero un amigo tuyo si, el se encarga de acomodar las fichas, para que el juego comience. En este caso tu amigo es la librería que acomoda las fichas, en programación es lo mismo, traemos a nuestro código librerías que ya tienen tareas desarrolladas, las cuales hacen tú vida menos complicada. 
 
 ![imp_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/imp_0.png)
 
@@ -108,11 +108,11 @@ Uno en forma de bloque rectangular y otro en forma de ovalo, el primero te apare
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_2.png)
 
-Seguro notaste que escribimos libros dentro de "" , esto se deba a que su contenido son palabras o letras. Si oprimes el = encontraras que las variables pueden incrementar su contenido con +=, o decrementar con -=, por ahora aprendamos a crearlas con = .
+Seguro notaste que escribimos libros dentro de las comillas"" , esto se debe a que su contenido son palabras o letras. Si oprimes el = encontraras que las variables pueden incrementar su contenido con +=, o decrementar con -=, por ahora aprendamos a crearlas con = .
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_3.png)
 
-Ahora veamos el bloque en forma de ovalo, este aparece con la opción de encajar en los círculos de otros bloques, como es el caso del bloque  “print” de color naranja, arrástralo al entorno, encajando justo debajo de la variable "Maletín"  este lo usamos para poder ver el valor de la variable, para ello arrastramos el bloque ovalado con el nombre de la variable "Maletín" y lo asignamos en el el espacio que dice variable. 
+Ahora veamos el bloque en forma de ovalo, este aparece con la opción de encajar en los círculos de otros bloques, como es el caso del bloque  “print” este bloque lo encontraras dentro de la pestaña "declaraciones" de color naranja, arrástralo al entorno, encajando justo debajo de la variable "Maletín"  este lo usamos para poder ver el valor de la variable, para ello arrastramos el bloque ovalado con el nombre de la variable "Maletín" y lo asignamos en el el espacio que dice variable. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_4.png)
 
@@ -166,9 +166,9 @@ Muy bien, ya sabes crear variables.
 
 ## 4. Bloques de entradas y salidas gpiozero:
 
-Estos bloques son los encargados de llevar las funciones a los elementos electrónicos que quieras ver en  funcionamiento, como, botones, sensores infrarrojo,ultrasonido de movimiento, foto resistencia, leds,buzzer, motores,servomotores, matriz de led, entre otros. las entradas vienen siendo las que dan una opción como cuando timbras en una casa. El timbre sera la entrada ya que eres tu quien lo esta pulsando el enviara voltaje a la chicharra y esta como respuesta o como salida sonara. Así se comportan estas entradas y salidas de tu K3OS. 
+Estos bloques son los encargados de llevar las funciones a los elementos electrónicos que quieras ver en  funcionamiento, como, botones, sensores infrarrojo,ultrasonido de movimiento, foto resistencia, leds,buzzer, motores,servomotores, matriz de led, entre otros. las entradas vienen siendo las que dan una opción como cuando timbras en una casa. El timbre sera la entrada ya que eres tu quien lo esta pulsando el enviará voltaje a la chicharra y esta como respuesta o como salida sonará. Así se comportan estas entradas y salidas de tu K3OS. 
 
-edublocks en la pestaña gpiozero encontraras estas divisiones:
+Edublocks en la pestaña gpiozero encontraras estas divisiones:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_2.png)
 
@@ -212,7 +212,7 @@ Tú misión será encender un led con un botón. La condición es la siguiente: 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/Esquematico.jpeg)
 
 
-Empecemos, arrastremos el bloque “importar gpiozero” que sirve para activar las entradas y salidas de tu K3OS, ahora reconoce este bloque que se llama "botón" y pertenece a la pestaña "gpiozero" en esta pestaña también encuentras el bloque con "led" a estos componentes que tienes tanto físicamente como virtualmente debes asignar el pin al que se activaran es decir botón pin 19 (salida de tu k3OS) Y led pin 20. Por último, creemos una variable llamada “estadoBoton” donde guardaremos el estado es decir si fue o no presionado el botón.
+Empecemos, arrastremos el bloque “importar gpiozero” que sirve para activar las entradas y salidas de tu K3OS, ahora reconoce este bloque que se llama "botón" y pertenece a la pestaña "gpiozero" en esta pestaña también encuentras el bloque "led" a estos componentes que tienes tanto físicamente como virtualmente debes asignar el pin al que se activaran es decir botón pin 19 (salida de tu k3OS) Y led pin 20. Por último, creemos una variable llamada “estadoBoton” donde guardaremos el estado es decir si fue o no presionado el botón.
 
 Ahora coloca tu primer bloque condicional, el bloque “if”. Este bloque ejecuta la tarea que tú quieras, según la condición que coloques en el bloque. Si la condición es verdadera la tarea se ejecuta, y si es falsa la tarea no se ejecuta. 
 
@@ -245,7 +245,7 @@ Esta pestaña de condicionales cuenta con mas bloques que por ahora no usaremos,
 | :----------------: | :---: |---------|
 | ![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG) | “elif” | Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes crear una secuencia de varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
 |![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG) | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla |
-|![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG) | Bloque de operación lógica | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sea verdadero. Cuando usas and, el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
+|![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG) | Bloque de operación lógica | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sean verdaderas. Cuando usas "and", el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
 
 ## 6. Bloques tipo Bucle: 
 
@@ -265,13 +265,13 @@ El bloque While se utiliza de la misma manera que un bloque condicional. Es perf
 
 ¡felicidades has terminado tu primer código! 
 
-Queda darle play y ver su funcionamiento. 
+Y no se te olvide oprimir el botón en tu circuito, para ver que esta pasando con tu led.  
 
 Esto fue divertido, no necesitaste de todos los bloques, veamos de que se trata "for" que hace parte de esta pestaña de bucles.
 
 ### Bloque for
 
-Arrastremos el bloque for para entender un poco su funcionamiento.
+Vamos a crear un nuevo ejemplo para entender un poco mejor la funcionalidad del los bucles para esto vamos a arrastrar el bloque "for" a nuestro entorno.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_10.png)
 
@@ -337,10 +337,10 @@ Las listas tienen muchos métodos que podemos utilizar, y los encontramos oprimi
 
 ## Comparaciones para condicionales:
 
+Seguro notaste que en el bloque de condicionales de forma ovalada había mas signos, bueno acá tenemos una explicación para que los puedas usar en todo lo que tienes en mente con K3OS.
+
 ![if_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_6.png)
 
-
-Seguro notaste que en el bloque de condicionales de forma ovalada había mas signos, bueno acá tenemos una explicación para que los puedas usar en todo lo que tienes en mente con K3OS.
 
 Si observas el bloque, te darás cuenta de que puedes comparar dos valores que pueden ser variables, números o palabras con una serie de símbolos que tu puedes seleccionar. La siguiente tabla te muestra que valor te da el bloque de acuerdo con el símbolo que coloques:
 
@@ -391,7 +391,7 @@ Para que puedas ir realizando paso a paso hemos creado una plantilla esta la enc
 
 Escalón 1
 
-Llamaremos las librerías que vamos a necesitar. ¿Sabes de cuales te hablo? Las de la pestaña rosada ubicadas en la parte superior izquierda “imports”, importaremos dos librerías, arrastraremos la de tiempos “Import time” y las de las entradas y salidas de tu K3OS “import gpiozero”, y los colocaremos unidos uno detrás de otro, “import gpiozero” la usaremos para encender un Led, Cuando tu maquina reconozca uno de los rostros previamente cargados o uno desconocido. aunque tú puedes probar con varios de tus componentes electronicos.
+Llamaremos las librerías que vamos a necesitar. ¿Sabes de cuales te hablo? Las de la pestaña rosada ubicadas en la parte superior izquierda “imports”, importaremos dos librerías, arrastraremos la de tiempos “Import time” y las de las entradas y salidas de tu K3OS “import gpiozero”, y los colocaremos unidos uno detrás de otro, “import gpiozero” la usaremos para encender un Led, Cuando tu maquina reconozca uno de los rostros previamente cargados o uno desconocido. aunque tú puedes probar con varios de tus componentes electrónicos.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_0.png.jpg)
 
@@ -425,7 +425,7 @@ While ¿recuerdas nuestro ciclo “while’?, está en la pestaña “Bucles”,
 
 -Ejecución de identificación:
 
-Como primer bloque dentro del ciclo while ira una variable llamada "nombre" como contenido ira ella realizara el funcionamiento de quien está viendo tu cámara, para ello llama a la variable "maquina", y como contenido de maquina ira "aQuienVeo()" este contenido en programación se le conoce como método, ya que es llamado por una función. El procedimiento retorna la palabra “Persona1”, en caso de que se identifique el rostro de la primera foto, “Persona2” en caso de que identifique el rostro de la segunda foto, “Desconocido” en caso de que identifique rostros desconocidos, y “Nadie” en caso de que no identifique un rostro humano en la foto.
+Como primer bloque dentro del ciclo while ira una variable llamada "nombre" su contenido realizara el funcionamiento de quien está viendo tu cámara, para ello llama a la variable "maquina", y como contenido de maquina ira "aQuienVeo()" este contenido en programación se le conoce como método, ya que es llamado por una función. El procedimiento retorna la palabra “Persona1”, en caso de que se identifique el rostro de la primera foto, “Persona2” en caso de que identifique el rostro de la segunda foto, “Desconocido” en caso de que identifique rostros desconocidos, y “Nadie” en caso de que no identifique un rostro humano en la foto.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/maq.png)
 
