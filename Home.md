@@ -416,9 +416,9 @@ While ¿recuerdas nuestro ciclo “while’?, está en la pestaña “loops”, 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/i5.png)
 
-Como primer bloque dentro del ciclo while ira una variable llamada "nombre" ella realizara el funcionamiento de quien está viendo tu cámara, para ello llama a la variable "maquina", trayendo esta variable mediante el bloque.
+Como primer bloque dentro del ciclo while ira una variable llamada "nombre" ella realizara el funcionamiento de quien está viendo tu cámara, para ello llama a la variable "maquina", y como contenido de maquina ira "aQuienVeo()"
 
-foto variable maquina.
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/maq.png)
 
 Ahora viene la parte lógica, esa que le da sentido a todo, entonces el primer bloque que debes arrastrar de esta pestaña será “if” dentro del primer círculo de if, irá la variable “nombre” (en esta variable se guarda el rostro de la imagen que toma la cámara) y si esta es igual a  la persona 1, tu led se encenderá, si no es de esta manera, aquí entra en acción tu bloque “elif” donde si la variable es igual a persona 2 el led se enciende, o si por el contrario tu maquina reconoce el rostro de un desconocido, tu led también enciende. Y finalmente si tu cámara no capto ningún rostro el bloque “else” se encarga, entonces no encenderá EL Led, ¡ha y no se te olvide buscar el bloque rojo del led on y off en el menu gpiozero como te enseñamos anteriormente y ubicar lo dentro de todos tus bloques condicionales. Mira tus bloques acá para darle un vistazo de cómo debe ir tu código:
 
