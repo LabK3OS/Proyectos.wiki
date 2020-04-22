@@ -1,8 +1,8 @@
 # Que es K3OS?
 
-K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel, con K3OS puedes desarrollar tus proyectos conectando tu mundo físico con el virtual. Interactúa con tu realidad de una forma totalmente diferente y deja que las ideas fluyan.  Fíjate bien, tu K3OS cuenta con unos conectores tanto en el lado derecho, como en el lado izquierdo, con esto podrás programar leds, motores, sensores, botones, entre otros componentes, pues estos conectores les denominamos entradas y salidas, las entradas son la información que le darás a tu k3OS y las salidas sera la respuesta. Cuando te levantas de la cama tu le das una orden a tu cerebro para que mueva tu cuerpo, esta orden sera la entrada que le das a tu K3Os y la salida sera la respuesta de tu cuerpo.
+K3OS es una herramienta de creatividad en donde puedes llevar la tecnología a otro nivel, con K3OS puedes desarrollar tus proyectos conectando tu mundo físico con el virtual. Interactúa con tu realidad de una forma totalmente diferente y deja que las ideas fluyan.  Fíjate bien, tu K3OS cuenta con unos conectores tanto en el lado derecho, como en el lado izquierdo, con esto podrás programar leds, motores, sensores, botones, entre otros componentes, pues estos conectores les denominamos entradas y salidas, las entradas son la información que le darás a tu k3OS y las salidas será la respuesta. Cuando te levantas de la cama tú le das una orden a tu cerebro para que mueva tu cuerpo, esta orden será la entrada que le das a tu K3Os y la salida será la respuesta de tu cuerpo.
 
-No es necesario que tengas estos componentes también hay otros programas que puedes utilizar para crear videojuegos, programar secuencia de sonidos, crear animaciones llamativas, darle color a tus proyectos, tomar fotografías y hacer reconocimiento facial, ¡seguro con todo esto se te ocurrirán cosas increíbles!
+No es necesario que tengas estos componentes también hay otros programas que puedes utilizar para crear videojuegos, programar secuencia de sonidos, crear animaciones llamativas, darles color a tus proyectos, tomar fotografías y hacer reconocimiento facial, ¡seguro con todo esto se te ocurrirán cosas increíbles!
 
 Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos no la necesitaras.
 
@@ -12,8 +12,8 @@ Tu K3OS cuenta con conexión Wifi, sin embargo, para desarrollar tus proyectos n
 | :---: |:---:| --- |
 | ![tab1](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab1.png) | SONIC PI       |Entra al mundo de la música y déjate llevar por el ritmo. |
 | ![tab2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab2.jpg)           | PROCESSING     | Es una herramienta que te permite sacar tu lado artístico y darle color a tus ideas.  | 
-| ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | ¿te gustan los vieojuegos? Entra al mundo de Minecraft y crea tu propio imperio.              |
-| ![tab4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab4.png)         | NUMPTY PHYSICS |  Toma el crayon, crea diviértete y sumérgete en el mundo de la física  |
+| ![tab3](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab3.jpg)           | MINECRAFT      | ¿te gustan los videojuegos? Entra al mundo de Minecraft y crea tu propio imperio.              |
+| ![tab4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab4.png)         | NUMPTY PHYSICS | Toma el crayón, crea diviértete y sumérgete en el mundo de la física |
 | ![tab6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/tab_6.png)    | EduBlocks      |Entra al mundo virtual con la programación de Edublokcs creando programas con tan solo arrastrar bloques de tonos divertidos.              |
 
 # ¿Cómo funciona Edublocks?
@@ -46,7 +46,7 @@ En la parte izquierda de la pantalla encontrarás varias opciones que te permiti
 
 ## Barra de herramientas:
 
-Cada pestaña cuenta con una serie de bloques que cumplen una función específica y si te das cuenta tienen un color diferente, es para que puedas reconocerlo fácilmente, tal vez ya lo notaste hay bloques en ingles pero nada que no puedas entender, también hemos creado unas ayudas en español para que esto no te detenga.
+Cada pestaña cuenta con una serie de bloques que cumplen una función específica y si te das cuenta tienen un color diferente, es para que puedas reconocerlo fácilmente, tal vez ya lo notaste hay bloques en ingles, pero nada que no puedas entender, también hemos creado unas ayudas en español para que esto no te detenga.
 
 |  | Herramienta |
 | :---: |:---:|
@@ -120,7 +120,7 @@ Al darle play, lo que nos debe aparecer será el contenido de la variable:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_5.png)
 
-Muy bien, ya sabes crear variables, tu variable se llama maletín, pero esto es un ejemplo tu la puedes llamar como desees, ahora veamos si lo que quieres guardar son números, esto será muy similar, el contenido en este ejemplo sera el numero de libros que llevaras ese día, “español, química y física ” son 3 entonces quedaría maletín igual a 3.
+Muy bien, ya sabes crear variables, tu variable se llama maletín, pero esto es un ejemplo tu la puedes llamar como desees, ahora veamos si lo que quieres guardar son números, esto será muy similar, el contenido en este ejemplo será el numero de libros que llevaras ese día, “español, química y física ” son 3 entonces quedaría maletín igual a 3.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/mal_1.png)
 
@@ -132,11 +132,11 @@ Al crear esta variable nos aparecerá de esta forma automáticamente. Para selec
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_7.png)
 
-Ahora seleccionamos la variable "Maleta" y le asignamos un contenido, este sera los libros que llevaste el día siguiente,  “ingles y música”  es decir dos libros. La variable seria maleta igual a 2. 
+Ahora seleccionamos la variable "Maleta" y le asignamos un contenido, este será los libros que llevaste el día siguiente, “inglés y música” es decir dos libros. La variable seria maleta igual a 2. 
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_8.png)
+! [](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_8.png)
 
-Las variables maletín, y maleta, quedan automáticamente guardadas , si queremos saber cuantos libros llevaste esta semana, lo podemos deducir, cierto? Ahora veamos si con Edublocks podemos dar esta respuesta, por ahora arrastremos el bloque maleta debajo de maletín. Enseguida creemos una variable nueva con el nombre "Numero de libros" y arrastremos este bloque bajo nuestras demás variables.
+Las variables maletín, y maleta, quedan automáticamente guardadas, si queremos saber cuántos libros llevaste esta semana, lo podemos deducir, ¿cierto? Ahora veamos si con Edublocks podemos dar esta respuesta, por ahora arrastremos el bloque maleta debajo de maletín. Enseguida creemos una variable nueva con el nombre "Numero de libros" y arrastremos este bloque bajo nuestras demás variables.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_9.png)
 
@@ -144,11 +144,11 @@ Nosotros sabemos que para dar la respuesta de la cantidad de libros necesitaremo
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_0.png)
 
-Ahí encontramos el signo “+” si desplegamos las opciones de la flecha, veras signos de algunas operaciones como, resta, dividir, porcentaje y multiplicación, acá usaremos, la suma. Este bloque lo arrastramos al circulo vació que es donde le asignamos un contenido a la variable “numero de libros”:
+Ahí encontramos el signo “+” si desplegamos las opciones de la flecha, veras signos de algunas operaciones como, resta, dividir, porcentaje y multiplicación, acá usaremos, la suma. Este bloque lo arrastramos al círculo vació que es donde le asignamos un contenido a la variable “numero de libros”:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/vari_11.png)
 
-En los espacios que dicen True, irán las variables Maletín y Maleta, recuerdas las de los bloques ovalados, esto es para hacer la suma de ellas, y saber el numero de libros que llevaste. 
+En los espacios que dicen True, irán las variables Maletín y Maleta, recuerdas las de los bloques ovalados, esto es para hacer la suma de ellas, y saber el número de libros que llevaste. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/mal_2.png)
 
@@ -166,7 +166,7 @@ Muy bien, ya sabes crear variables.
 
 ## 4. Bloques de entradas y salidas gpiozero:
 
-Estos bloques son los encargados de llevar las funciones a los elementos electrónicos que quieras ver en  funcionamiento, como, botones, sensores infrarrojo,ultrasonido de movimiento, foto resistencia, leds,buzzer, motores,servomotores, matriz de led, entre otros. las entradas vienen siendo las que dan una opción como cuando timbras en una casa. El timbre sera la entrada ya que eres tu quien lo esta pulsando el enviará voltaje a la chicharra y esta como respuesta o como salida sonará. Así se comportan estas entradas y salidas de tu K3OS. 
+Estos bloques son los encargados de llevar las funciones a los elementos electrónicos que quieras ver en funcionamiento, como, botones, sensores infrarrojos, ultrasonido de movimiento, foto resistencia, leds, buzzer, motores, servomotores, matriz de led, entre otros. las entradas vienen siendo las que dan una opción como cuando timbras en una casa. El timbre será la entrada ya que eres tu quien lo está pulsando el enviará voltaje a la chicharra y esta como respuesta o como salida sonará. Así se comportan estas entradas y salidas de tu K3OS. 
 
 Edublocks en la pestaña gpiozero encontraras estas divisiones:
 
@@ -174,24 +174,24 @@ Edublocks en la pestaña gpiozero encontraras estas divisiones:
 
 Las entradas: 
 
-En esta pestaña encontraras bloques como "botón" para encender o apagar alguna función que le has creado a tu código, (TCTRT5000) sensor infrarrojo, (D-SUN PIR) sensor de movimiento para saber cuando algo o alguien o algo se acerca, (LDR) o foto-resistencia que varia su valor de acuerdo a la luz que incide en ella, (HC-SRO4) sensor ultrasonido son detectores de proximidad que detectan objetos en una distancia próxima a ellos, estos bloques cuentan al igual que la mayoría con un circulo blanco, donde tu escribes el pin al cual estará conectado, veamos que mas contiene esta pestaña.
+En esta pestaña encontraras bloques como "botón" para encender o apagar alguna función que le has creado a tu código, (TCTRT5000) sensor infrarrojo, (D-SUN PIR) sensor de movimiento para saber cuándo algo o alguien o algo se acerca, (LDR) o foto-resistencia que varía su valor de acuerdo a la luz que incide en ella, (HC-SRO4) sensor ultrasonido son detectores de proximidad que detectan objetos en una distancia próxima a ellos, estos bloques cuentan al igual que la mayoría con un circulo blanco, donde tu escribes el pin al cual estará conectado, veamos que más contiene esta pestaña.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_3.png)
 
 Las salidas:
 
-Estas serán las respuestas a las indicaciones que diste en las entradas como el sonido de la chicharra cuando timbran, o el encender un (lED), porque presionaste un botón, (LED PWM) te servirá para controlar brillo de led por ciclos, (Buzzer) este es a lo que conocemos como chicharra, (Motor) y (Servomotor), al igual que los bloques de las entradas cuentan con el circulo blanco donde anotaras el pin, al que este esta conectado.
+Estas serán las respuestas a las indicaciones que diste en las entradas como el sonido de la chicharra cuando timbran, o el encender un (led), porque presionaste un botón, (LED PWM) te servirá para controlar brillo de led por ciclos, (Buzzer) este es a lo que conocemos como chicharra, (Motor) y (Servomotor), al igual que los bloques de las entradas cuentan con el circulo blanco donde anotaras el pin, al que este está conectado.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_4.png)
  
 Extras:
 
-Estos son adicionales que hemos querido agregar para que puedas crear mas proyectos, encontraras temperatura CP, bueno estos bloques son para leer la temperatura del procesador de la RaspberryPi, Tu K3os funciona gracias a esta tarjeta o también conocida como ordenador de dimensiones pequeñas, bloques (ADC SPI) con estos bloques puedes hacer cambios de análogo a digital, te has preguntado si el reloj de tu casa es análogo o digital, bueno pues si para leer la hora te guías por los minuteros y segunderos en forma de agujas largas este es análogo, o si tu lees la hora ejemplo 3:30pm este es digital, también como extra encuentras los bloques para controlar (Matriz de led SP).
+Estos son adicionales que hemos querido agregar para que puedas crear más proyectos, encontraras temperatura CP, bueno estos bloques son para leer la temperatura del procesador de la RaspberryPi, Tu K3os funciona gracias a esta tarjeta o también conocida como ordenador de dimensiones pequeñas, bloques (ADC SPI) con estos bloques puedes hacer cambios de análogo a digital, te has preguntado si el reloj de tu casa es análogo o digital, bueno pues si para leer la hora te guías por los minuteros y segunderos en forma de agujas largas este es análogo, o si tu lees la hora ejemplo 3:30pm este es digital, también como extra encuentras los bloques para controlar (Matriz de led SP).
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_5.png)
 
 
-Se que tienes curiosidad de su funcionamiento pues bien, veamos algo de las condiciones y Hagamos un ejemplo con entradas y salidas de tu k3OS.
+Sé que tienes curiosidad de su funcionamiento, pues bien, veamos algo de las condiciones y Hagamos un ejemplo con entradas y salidas de tu k3OS.
 
 
 ## 5. Bloques condicionales: 
@@ -201,12 +201,12 @@ Se que tienes curiosidad de su funcionamiento pues bien, veamos algo de las cond
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_0.png)
 
 
-Las condicionales nos dan opciones, imagínate por un momento que estas jugando parqués con tus amigos, cuando el juego inicia, todas las fichas están en la cárcel y para sacar las fichas de la cárcel tienes que lanzar los dados y obtener pares para poder liberar las fichas y de esta forma empezar a moverte por el tablero, en este caso se crea la primera condición que es “si” tu sacas pares las fichas que están en la cárcel pueden salir, a esta condición la vamos a llamar “if”, y vamos a determinar la condición como verdadera (true) cuando sacas pares con los dados y falsa (false) cuando no hay pares. ¿Pero qué pasa si no sacas pares al primer intento?, en este caso será el turno del siguiente jugador a la derecha tuya, a esta condición le vamos a llamar “else” que traduce “si no”, y esta ocurre cuando la primera condición no se cumple (“si no” hay pares en el primer lanzamiento) se realiza otra tarea diferente en este caso que el jugador de la derecha comience su turno. 
+Las condicionales nos dan opciones, imagínate por un momento que estás jugando parqués con tus amigos, cuando el juego inicia, todas las fichas están en la cárcel y para sacar las fichas de la cárcel tienes que lanzar los dados y obtener pares para poder liberar las fichas y de esta forma empezar a moverte por el tablero, en este caso se crea la primera condición que es “si” tu sacas pares las fichas que están en la cárcel pueden salir, a esta condición la vamos a llamar “if”, y vamos a determinar la condición como verdadera (true) cuando sacas pares con los dados y falsa (false) cuando no hay pares. ¿Pero qué pasa si no sacas pares al primer intento?, en este caso será el turno del siguiente jugador a la derecha tuya, a esta condición le vamos a llamar “else” que traduce “si no”, y esta ocurre cuando la primera condición no se cumple (“si no” hay pares en el primer lanzamiento) se realiza otra tarea diferente en este caso que el jugador de la derecha comience su turno. 
 
 Estos bloques puedes encontrarlos en las pestañas de "Logic" y si te das cuenta son de color verde. Para entenderlos mucho mejor hagamos un ejercicio:
 
 
-Tú misión será encender un led con un botón. La condición es la siguiente: Si el botón está presionado el led se encenderá, si no estará apagado. Primero busca los componentes (protoboard, botón, led), luego conecta el "Boton" en el pin 19 y el led en el pin 20 estos pines se encuentran en las salidas y entradas de tu k3os, estas son las encargadas de llevar electricidad a tus componentes por medio de la programación que estás haciendo, y tus componentes funcionaran para que tú los veas, te dejamos una imagen de como deben ir tus componentes:
+Tú misión será encender un led con un botón. La condición es la siguiente: Si el botón está presionado el led se encenderá, si no estará apagado. Primero busca los componentes (protoboard, botón, led), luego conecta el "Botón" en el pin 19 y el led en el pin 20 estos pines se encuentran en las salidas y entradas de tu k3os, estas son las encargadas de llevar electricidad a tus componentes por medio de la programación que estás haciendo, y tus componentes funcionaran para que tú los veas, te dejamos una imagen de cómo deben ir tus componentes:
 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/Esquematico.jpeg)
@@ -226,25 +226,25 @@ Ahora que ya tenemos nuestros bloques ordenados vamos a hacer un pequeño cambio
 ![if_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_6.png)
  
 
-Continuando con el ejemplo, lo único que falta es añadirle una condición al bloque “if”, en este caso debes comparar el estado del botón que esta guardado en la variable “estadoBoton” del bloque ovalado con 1 usando el símbolo ”==”, de esta manera cuando “estadoBoton” sea 1 (si oprimo el Botón), la condición será verdadera el led se enciende , y cuando “estadoBoton” sea 0 (no oprimo el boton), la condición será falsa y el led estará apagado.
+Continuando con el ejemplo, lo único que falta es añadirle una condición al bloque “if”, en este caso debes comparar el estado del botón que está guardado en la variable “estadoBoton” del bloque ovalado con 1 usando el símbolo” ==”, de esta manera cuando “estadoBoton” sea 1 (si oprimo el Botón), la condición será verdadera el led se enciende, y cuando “estadoBoton” sea 0 (no oprimo el botón), la condición será falsa y el led estará apagado.
 
-![if_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_8.png)
+! [if_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_8.png)
 	
 Por último, debes colocar el bloque condición en el bloque if, esto lo puedes hacer fácilmente arrastrando un bloque dentro de otro, y dentro de este bloque arrastramos el bloque rojo de led, con el estado "on" si prendido. Si seguiste los pasos adecuadamente, este será el resultado:
 	
 
 ![if_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_10.png)
 
-Hasta ahora solo hemos programado una parte de la tarea la del led prendido, nos falta decirle al programa la condición de cuando el led debe estar apagado, para ello utilizaremos el bloque "else", ¿te acuerdas de que pasa en el juego de parques si en el primer lanzamiento de dados no sacamos pares? Exacto juega el siguiente jugador, para esto vamos a usar el bloque “else” ,este bloque te permite ejecutar una tarea, en caso de que la condición del bloque “if”, que se encuentra encima del bloque “else”, no se cumpla, así que lo único que debes hacer es colocar el bloque “else” debajo del bloque if, y dentro de él, colocar la tarea que quieres ejecutar en caso de que la condición no se cumpla, en este caso, apagar el led "off".
+Hasta ahora solo hemos programado una parte de la tarea la del led prendido, nos falta decirle al programa la condición de cuando el led debe estar apagado, para ello utilizaremos el bloque "else", ¿te acuerdas de que pasa en el juego de parques si en el primer lanzamiento de dados no sacamos pares? Exacto juega el siguiente jugador, para esto vamos a usar el bloque “else”, este bloque te permite ejecutar una tarea, en caso de que la condición del bloque “if”, que se encuentra encima del bloque “else”, no se cumpla, así que lo único que debes hacer es colocar el bloque “else” debajo del bloque if, y dentro de él, colocar la tarea que quieres ejecutar en caso de que la condición no se cumpla, en este caso, apagar el led "off".
 
 ![if_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_12.png)
 
-Esta pestaña de condicionales cuenta con mas bloques que por ahora no usaremos, sin embargo, son muy útiles y permiten que tu proyecto sea más fácil de desarrollar y entender. A continuación, encontraras una pequeña descripción de estos bloques.
+Esta pestaña de condicionales cuenta con más bloques que por ahora no usaremos, sin embargo, son muy útiles y permiten que tu proyecto sea más fácil de desarrollar y entender. A continuación, encontraras una pequeña descripción de estos bloques.
 
 | Signo | Nombre del Bloque | Funcionamiento |
 | :----------------: | :---: |---------|
 | ![if_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_14.PNG) | “elif” | Este bloque te permite colocar un bloque else con una condición propia, es decir que puedes crear una secuencia de varios bloques condicionales, empezando con un bloque ·if·, luego varios bloques “elif”, y por ultimo un bloque ·else·, de esta manera podrás asignar una tarea distinta para cada condición |
-|![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG) | “not”  | Este bloque te permite negar una condición, es decir que si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla |
+|![if_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_16.PNG) | “not”  | Este bloque te permite negar una condición, es decir que, si colocas un bloque condicional en su interior, en caso de que el bloque diera verdadero cuando la condición era cierta, el bloque “not”, invertirá la condición y dará falso en caso de que la condición se cumpla |
 |![if_18](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_18.PNG) | Bloque de operación lógica | Con este bloque podemos unir dos bloques condicionales, hay dos formas de hacerlo. Cuando usas “or”, el bloque dará verdadero siempre que alguna de las condiciones al interior del bloque sean verdaderas. Cuando usas "and", el bloque te dará verdadero solo si las dos condiciones al interior del bloque son verdaderas |
 
 ## 6. Bloques tipo Bucle: 
@@ -265,21 +265,21 @@ El bloque While se utiliza de la misma manera que un bloque condicional. Es perf
 
 ¡felicidades has terminado tu primer código! 
 
-Y no se te olvide oprimir el botón en tu circuito, para ver que esta pasando con tu led.  
+Y no se te olvide oprimir el botón en tu circuito, para ver que está pasando con tu led.  
 
 Esto fue divertido, no necesitaste de todos los bloques, veamos de que se trata "for" que hace parte de esta pestaña de bucles.
 
 ### Bloque for
 
-Vamos a crear un nuevo ejemplo para entender un poco mejor la funcionalidad del los bucles para esto vamos a arrastrar el bloque "for" a nuestro entorno.
+Vamos a crear un nuevo ejemplo para entender un poco mejor la funcionalidad de los bucles para esto vamos a arrastrar el bloque "for" a nuestro entorno.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_10.png)
 
-Este bloque esta en forma de herradura y tiene dos círculos blancos al primer circulo vamos a traer la variable "numero de libros" , como la que viste en el ejemplo y le asignaras un rango determinado de 0 a 5 en el siguiente circulo. Cada vez que se ejecuta la tarea, la variable se incrementa en 1 libro. 
+Este bloque está en forma de herradura y tiene dos círculos blancos al primer círculo vamos a traer la variable "numero de libros”, como la que viste en el ejemplo y le asignaras un rango determinado de 0 a 5 en el siguiente circulo. Cada vez que se ejecuta la tarea, la variable se incrementa en 1 libro. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_11.png)
 
-Dentro de este bloque ira nuestro bloque naranja "print" para ver el incremento de 0 a 5, imprimimos la variable "numero de libros". este sera el resultado:
+Dentro de este bloque colocaremos dentro un bloque naranja "print" para ver el incremento de 0 a 5, imprimimos la variable "numero de libros". este será el resultado:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/for_8.png)
 
@@ -290,7 +290,7 @@ Listo, vamos play:
 La pestaña tiene además otros bloques, un bloque de variable para que puedas colocar una variable al bloque "for" de forma rápida, desde la misma pestaña, y otros dos bloques que se utilizan para realizar tareas más avanzadas. Una vez que tengas algo de experiencia, puedes experimentar con ellos.
 
 
-Seguramente ya te has encontrado con diferentes pestañas y bloques distintos, bueno te dejamos algunas explicaciones de ellos para entrar un poco mas al mundo de lo virtual y lo real.
+Seguramente ya te has encontrado con diferentes pestañas y bloques distintos, bueno te dejamos algunas explicaciones de ellos para entrar un poco más al mundo de lo virtual y lo real.
 
 
 ## 3. Bloques de propósito general:
@@ -302,19 +302,19 @@ Seguramente ya te has encontrado con diferentes pestañas y bloques distintos, b
 | ![gp_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_2.png) | Bloque de espera | Con este bloque puedes detener el programa durante el tiempo en segundos que desees, si usas decimales puedes ajustar un tiempo menor a un segundo, puede ser útil por ejemplo para lograr para que un led parpadee, o para ejecutar una tarea cada cierto tiempo.|
 | ![gp_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_4.png) | Bloque tu propio código | Edublocks usa un lenguaje de programación llamado Python. Todos los bloques que ves en Edublocks, generan código en este lenguaje. Si sabes algo de este lenguaje, puedes utilizar este bloque en caso de que no encuentres un bloque adecuado para la tarea que quieres hacer.|
 | ![gp_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_6.png) | Bloque de llamado de funciones | Con este bloque es posible ejecutar una función previamente definida.|
-| ![gp_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_8.png) | Bloque print | Con este bloque, es posible imprimir en la consola ya sea texto, números variables, etc. Recuerda que para imprimir texto debes usar comillas, ejm: “Texto”. |
+| ![gp_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_8.png) | Bloque print | Con este bloque, es posible imprimir en la consola ya sea texto, números variables, etc. Recuerda que para imprimir texto debes usar comillas, ej.: “Texto”. |
 | ![gp_10](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_10.png) | Bloque input | Con este bloque puedes almacenar un valor ingresado en consola, dentro de una variable. Cuando el programa llegue a la línea que contiene un bloque de este tipo, podrás ingresar un valor numérico o una palabra o frase en la consola, y luego presionar Enter. De esta manera el valor ingresado, se guardará en la variable determinada por el programa.|
 | ![gp_12](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_12.png) | Bloque global |Cada vez que quieras usar una variable que ya habías creado antes, dentro de una función, debes colocar este bloque, y en su interior debes colocar la variable. Esto también aplica cuando se crea un led, botón, etc. |
-| ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | Bloque int | Con este bloque, puedes convertir un numero real, a un número entero, es decir, quitarle los decimales. También puedes usarlo para convertir texto en un número entero, por ejemplo “123” se puede convertir al numero 123. |
+| ![gp_14](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_14.png) | Bloque int | Con este bloque, puedes convertir un número real, a un número entero, es decir, quitarle los decimales. También puedes usarlo para convertir texto en un número entero, por ejemplo “123” se puede convertir al número 123. |
 | ![gp_16](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gp_16.png) | Bloque str |Con este bloque, es posible convertir una variable que contiene un numero en texto, arrastrando la variable a su interior, por ejemplo, una variable cuyo valor es 12,5 puede ser convertida al texto “12,5” |
-|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_11.png)|Bloque Funcion|las funciones o métodos se deben definir para luego llamarlas a realizar la tarea o funcion que estaba planteada|
+|![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_11.png)|Bloque Funcion|las funciones o métodos se deben definir para luego llamarlas a realizar la tarea o función que estaba planteada|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_12.png)|Bloque Objeto| Un objeto en programación es muy similar a un objeto en la vida real que se encarga de cumplir una función como las fichas de parques.|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_13.png)|Bloque de asignacion|Con este bloque puedes asignar un valor a un atributo de un objeto es decir una característica de tu ficha de parques|
 |![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_14.png)|Bloque Argumento| con este bloque puedes crear argumentos que finalmente son las características que tienen una función|
 
 ## Bloques de listas
 
-Los bloques de listas o también conocidos como "arreglos" te servirán para almacenar cualquier tipo de valor como enteros, cadenas,podemos hasta insertar una lista dentro de otra lista, entre otros, veamos estos bloques:
+Los bloques de listas o también conocidos como "arreglos" te servirán para almacenar cualquier tipo de valor como enteros, cadenas, podemos hasta insertar una lista dentro de otra lista, entre otros, veamos estos bloques:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_15.png)
 
@@ -337,12 +337,12 @@ Las listas tienen muchos métodos que podemos utilizar, y los encontramos oprimi
 
 ## Comparaciones para condicionales:
 
-Seguro notaste que en el bloque de condicionales de forma ovalada había mas signos, bueno acá tenemos una explicación para que los puedas usar en todo lo que tienes en mente con K3OS.
+Seguro notaste que en el bloque de condicionales de forma ovalada había más signos, bueno acá tenemos una explicación para que los puedas usar en todo lo que tienes en mente con K3OS.
 
 ![if_6](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_6.png)
 
 
-Si observas el bloque, te darás cuenta de que puedes comparar dos valores que pueden ser variables, números o palabras con una serie de símbolos que tu puedes seleccionar. La siguiente tabla te muestra que valor te da el bloque de acuerdo con el símbolo que coloques:
+Si observas el bloque, te darás cuenta de que puedes comparar dos valores que pueden ser variables, números o palabras con una serie de símbolos que tú puedes seleccionar. La siguiente tabla te muestra que valor te da el bloque de acuerdo con el símbolo que coloques:
 
 
 
@@ -366,7 +366,7 @@ Este proyecto tiene como función la comparación de fotos guardadas con anterio
 
 1.TUS FOTOS
 
-Como te venia mencionando estas fotos están en tu K3os, las encontraras en el escritorio en una carpeta llamada “tus fotos” esta carpeta contiene 2 archivos con terminación ".png" esto ultimo hace referencia a que su formato es una imagen y los rostros de estas fotos serán los que se comparen con las capturas de la cámara cuando tu proyecto este andando, estas fotos las puedes cambiar, lo único que debes tener presente es que su terminación sea .png. En esta carpeta encontraras rostros que seguro te resultaran familiares.
+Como te venia mencionando estas fotos están en tu K3os, las encontraras en el escritorio en una carpeta llamada “tus fotos” esta carpeta contiene 2 archivos con terminación ".png" esto último hace referencia a que su formato es una imagen y los rostros de estas fotos serán los que se comparen con las capturas de la cámara cuando tu proyecto este andando, estas fotos las puedes cambiar, lo único que debes tener presente es que su terminación sea .png. En esta carpeta encontraras rostros que seguro te resultaran familiares.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto.png)
 
@@ -378,16 +378,16 @@ Llego el momento de interactuar con tu realidad y lo virtual, abriremos uno de l
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/i1.png)
 
-En la hoja de programador veras a tu máquina, un gran numero de bloques, bueno pues dale Play, y que empiece el reconocimiento.
+En la hoja de programador veras a tu máquina, un gran número de bloques, bueno pues dale Play, y que empiece el reconocimiento.
 
-las fotos que encontraste en tu carpeta son de una gran artista colombiana "shakira" y un gran famoso ciclista "nairo quintana", Para que tu proyecto reconozca estos rostros basta con acercar una imagen de ellos a la cámara de tu k3os.
+las fotos que encontraste en tu carpeta son de una gran artista colombiana "shakira" y un famoso ciclista "nairo quintana", Para que tu proyecto reconozca estos rostros basta con acercar una imagen de ellos a la cámara de tu k3os, cuando desees detener tu programa, oprime Ctrl +C. 
 
-Ya vimos lo que podemos hacer con tu k3Os, seguro viste que hay varios bloques de los que estuvimos hablando en las paginas anteriores,como; gpiozero, variables, logic, loops. y que hay dos columnas de bloques una al lado derecho y otra al lado izquierdo, que tal si empezamos realizando la del lado izquierdo, esta:
+Ya vimos lo que podemos hacer con tu k3Os, seguro viste que hay varios bloques de los que estuvimos hablando en las páginas anteriores, cómo; gpiozero, variables, logic, loops. y que hay dos columnas de bloques una al lado derecho y otra al lado izquierdo, que tal si empezamos realizando la del lado izquierdo, esta:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/i2.png)
 
 
-Para que puedas ir realizando paso a paso hemos creado una plantilla esta la encuentras en ejemplo selecciona "Plantilla reconocimiento facial" desde este ejemplo podrás ir colocando tus propios bloques. ¡Empezamos!
+Para que puedas ir realizando paso a paso hemos creado una plantilla está la encuentras en ejemplo selecciona "Plantilla reconocimiento facial" desde este ejemplo podrás ir colocando tus propios bloques. ¡Empezamos!
 
 Escalón 1
 
@@ -395,14 +395,14 @@ Llamaremos las librerías que vamos a necesitar. ¿Sabes de cuales te hablo? Las
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_0.png.jpg)
 
-Enseguida vienen los bloques rojos, ¿recuerdas este ejercicio?, dirígete otra vez a la barra del lado izquierdo, donde se encuentran todas las pestañas y selecciona “gpiozero” el cual tiene el símbolo de un bombillo, dale click y este desglosara un sub menú, del cual vamos a escoger la opción “salidas” y luego “led” Arrastremos nuestro bloque rojo para su funcionamiento, en el círculo blanco anotaremos que va estar conectado al pin 20, perteneciente a las salidas de tu K3OS, recuerda alistar tu protoboard y tu led, como lo hicimos en el ejemplo de entradas y salidas, bueno si los tienes, de no ser así, no pasa nada tu maquina de reconocimiento facial también funcionara.
+Enseguida vienen los bloques rojos, ¿recuerdas este ejercicio?, dirígete otra vez a la barra del lado izquierdo, donde se encuentran todas las pestañas y selecciona “gpiozero” el cual tiene el símbolo de un bombillo, dale click y este desglosara un sub menú, del cual vamos a escoger la opción “salidas” y luego “led” Arrastremos nuestro bloque rojo para su funcionamiento, en el círculo blanco anotaremos que va estar conectado al pin 20, perteneciente a las salidas de tu K3OS, recuerda alistar tu protoboard y tu led, como lo hicimos en el ejemplo de entradas y salidas, bueno si los tienes, de no ser así, no pasa nada tu máquina de reconocimiento facial también funcionara.
 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/i3.png)
 
-Escalón 3
+Escalón 2
 
-En este escalón, llamaremos el funcionamiento de la “Maquina_de_reconocimiento_facial”. ¿qué hacemos?, creamos una variable con el nombre “maquina” arrastramos su bloque justo debajo del bloque rojo, dentro del circulo que trae el bloque traeremos uno de los bloques ovalados que tiene la pestaña "declaraciones" y anotaremos la función “Maquina_de_reconocimiento_facial”, dentro de los paréntesis del bloque colocaremos otro bloque ovalado, que separa 2 círculos por una "," este bloque también lo encuentras en la pestaña "declaraciones" en estos círculos irán las rutas de los rostros que queremos reconocer, te dejo una foto para que veas como es que podemos ingresar bloques dentro de otros. 
+En este escalón, llamaremos el funcionamiento de la “Maquina_de_reconocimiento_facial”. ¿qué hacemos?, creamos una variable con el nombre “maquina” arrastramos su bloque justo debajo del bloque rojo, dentro del circulo que trae el bloque traeremos uno de los bloques ovalados que tiene la pestaña "declaraciones" y anotaremos la función “Maquina_de_reconocimiento_facial”, dentro de los paréntesis del bloque colocaremos otro bloque ovalado, que separa 2 círculos por una "," este bloque también lo encuentras en la pestaña "declaraciones" en estos círculos  se dejaran las rutas de los rostros que queremos reconocer, te dejo una foto para que veas como es que podemos ingresar bloques dentro de otros. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/fotos3.png)
 
@@ -410,28 +410,28 @@ Anotaremos la ruta donde se ubican las imágenes que queremos que nuestra maquin
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/Fotos1.png) 
 
-Bien así debe lucir este bloque,  en este paso ya sabes que los bloques pueden ir unos dentro de otros dependiendo lo que queremos realizar.
+Bien así debe lucir este bloque, en este paso ya sabes que los bloques pueden ir unos dentro de otros dependiendo lo que queremos realizar.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/i4.png)
 
 Con estos pasos realizados, la maquina se enciende enviando directamente la señal a tu cámara y ella nos mostrará lo que su lente está viendo. ¡La máquina se está preparando!  Como cuando haces estiramientos antes de un partido de fútbol, ella está cargando las fotos de los rostros que va a reconocer. Y antes de que empiece el partido esperamos el pito del árbitro, acá la maquina está esperando tu orden para tomar la foto y hacer su comparación.
 Si tu maquina identifica un rostro de los que tiene almacenados o no, la pantalla que muestra la imagen se va a cerrar para que tú puedas ver completa la pantalla de tu K3OS.
 
-Escalón 4
+Escalón 3
 
-While ¿recuerdas nuestro ciclo “while’?, está en la pestaña “Bucles”, que nos permite realizar tareas las veces que nosotros queramos, este bloque va contener toda la parte lógica de nuestro programa para que repita las veces que sea necesario las actividades que le ordenamos, en este caso comparar las fotos que toma la maquina una y otra vez hasta que las condiciones se cumplan, para esto acuérdate de colocar todos los bloques que quieras que se repitan dentro del bloque “while” de color purpura.
+¿recuerdas nuestro ciclo “while’?, está en la pestaña “Bucles”, que nos permite realizar tareas las veces que nosotros queramos, este bloque va contener toda la parte lógica de nuestro programa para que repita las veces que sea necesario las actividades que le ordenamos, en este caso comparar las fotos que toma la maquina una y otra vez hasta que las condiciones se cumplan, para esto acuérdate de colocar todos los bloques que quieras que se repitan dentro del bloque “while” de color purpura.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/while.png)
 
 -Ejecución de identificación:
 
-Como primer bloque dentro del ciclo while ira una variable llamada "nombre" su contenido realizara el funcionamiento de quien está viendo tu cámara, para ello llama a la variable "maquina", y como contenido de maquina ira "aQuienVeo()" este contenido en programación se le conoce como método, ya que es llamado por una función. El procedimiento retorna la palabra “Persona1”, en caso de que se identifique el rostro de la primera foto, “Persona2” en caso de que identifique el rostro de la segunda foto, “Desconocido” en caso de que identifique rostros desconocidos, y “Nadie” en caso de que no identifique un rostro humano en la foto.
+Como primer bloque dentro del ciclo while va un bloque de  variable llamada "nombre" en su contenido llevara el bloque naranja "objeto.funcion" en objeto colocamos el bloque ovalado "maquina" y su funcionamiento será a quien está viendo tu cámara,"aQuienVeo()".El procedimiento retorna la palabra “Persona1”, en caso de que se identifique el rostro de la primera foto, “Persona2” en caso de que identifique el rostro de la segunda foto, “Desconocido” en caso de que identifique rostros desconocidos, y “Nadie” en caso de que no identifique un rostro humano en la foto.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/maq.png)
 
-- Cadena de bloques condicionales:
+-Cadena de bloques condicionales:
 
-Ahora viene la parte lógica, esa que le da sentido a todo, entonces el primer bloque que debes arrastrar de esta pestaña será “if” dentro del primer círculo de if, irá la variable “nombre” (en esta variable se guarda el rostro de la imagen que toma la cámara) y si esta es igual a  la persona 1, tu led se encenderá, si no es de esta manera, aquí entra en acción tu bloque “elif” donde si la variable es igual a persona 2 el led se enciende, o si por el contrario tu maquina reconoce el rostro de un desconocido, tu led también enciende. Y finalmente si tu cámara no capto ningún rostro el bloque “else” se encarga, entonces no encenderá EL Led, ¡ha y no se te olvide buscar el bloque rojo del led en el menu gpiozero como te enseñamos anteriormente y ubicar lo dentro de todos tus bloques condicionales. Mira tus bloques acá para darle un vistazo de cómo debe ir tu código:
+Ahora viene la parte lógica, esa que le da sentido a todo, entonces el primer bloque que debes arrastrar de esta pestaña será “if” dentro del primer círculo de if, irá la variable “nombre” (en esta variable se guarda el rostro de la imagen que toma la cámara) y si esta es igual a  la persona 1, tu led se encenderá, si no es de esta manera, aquí entra en acción tu bloque “elif” donde si la variable es igual a persona 2 el led se enciende, o si por el contrario tu maquina reconoce el rostro de un desconocido, tu led también enciende. Y finalmente si tu cámara no capto ningún rostro el bloque “else” se encarga, entonces no encenderá EL Led, ¡ha y no se te olvide buscar el bloque rojo del led en el menú gpiozero como te enseñamos anteriormente y ubicar lo dentro de todos tus bloques condicionales. Mira tus bloques acá para darle un vistazo de cómo debe ir tu código:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cambio.png)
 
@@ -440,9 +440,9 @@ En este proyecto hay un led encendiendo, pero seguro tú tienes más ideas, y lo
 
 ¿te da curiosidad saber cómo funciona la “Maquina_ de_reconocimiento_facial”, esos bloques amarillos que están a un costado del trabajo que acabaste de realizar, si esto es así, quédate acá y continuemos:
 
-Supongamos que quieres realizar un pastel, mmm... que rico es pensar en el resultado, pero para empezar necesitaremos de unos cuantos ingredientes, y unos cuantos que son de tu exclusividad para que quede a tu gusto, bueno pues así le pasa a tu maquina necesita de ciertos requerimientos como funciones,listas, y para darle el toque del programador necesita de variables, tu toque especial,  ahora ya tenemos los ingredientes paso a seguir, alistar los moldes, realizar las mezclas, seguir una receta similar a lo que deseamos, tener todo listo. Tu maquina también necesita prepararse y para ello le damos una serie de instrucciones, como saber dónde están las fotos guardadas para que luego las pueda comparar. Y como ya tenemos lista la mezcla en su molde, vamos a dejarla en el horno, y en un rato podemos disfrutar de ella, pero ten cuidado ¡no la dejes pasar del tiempo debido! ahora tu maquina esta lista para hacer lo que tu pides, eso sí teniendo en cuenta que todo esté en orden. Pon en marcha tu código como play a la canción, ¡ah, pero no te olvides tener tus imágenes a la mano para que tu maquina la reconozca. Recuerda no dejar quemar tu pastel y detén tu maquina pulsando “ctrl + c”. 
+Supongamos que quieres realizar un pastel, mmm... que rico es pensar en el resultado, pero para empezar necesitaremos de unos cuantos ingredientes, y unos cuantos que son de tu exclusividad para que quede a tu gusto, bueno pues así le pasa a tu maquina necesita de ciertos requerimientos como funciones, listas, y para darle el toque del programador necesita de variables, tu toque especial,  ahora ya tenemos los ingredientes paso a seguir, alistar los moldes, realizar las mezclas, seguir una receta similar a lo que deseamos, tener todo listo. Tu maquina también necesita prepararse y para ello le damos una serie de instrucciones, como saber dónde están las fotos guardadas para que luego las pueda comparar. Y como ya tenemos lista la mezcla en su molde, vamos a dejarla en el horno, y en un rato podemos disfrutar de ella, pero ten cuidado ¡no la dejes pasar del tiempo debido! ahora tu maquina esta lista para hacer lo que tu pides, eso sí teniendo en cuenta que todo esté en orden. Pon en marcha tu código como play a la canción, ¡ah, pero no te olvides tener tus imágenes a la mano para que tu maquina la reconozca. Recuerda no dejar quemar tu pastel y detén tu maquina pulsando “ctrl + c”. 
 
-Escalon 6
+Escalón 4
 
 ##HABLEMOS DE EL CODIGO
 
@@ -457,40 +457,39 @@ A este punto seguro has notado palabras como "objeto" Los objetos son elementos 
 
 -Procedimientos generales de la maquina:
 
-Por lo anterior, cada vez que se llama un procedimiento de la máquina, existe la posibilidad de que ser deba guardar el resultado del procedimiento en una variable
+Por lo anterior, cada vez que se llama un procedimiento de la máquina, existe la posibilidad de que se deba guardar el resultado del procedimiento en una variable
 
+Escalón 5
 
-
--Importar Librerías:
-
- 
-El código de tu maquina inicia con los bloques de importación: import camera: para llamar funciones como tomar fotos, grabar videos, mostrar capturas instantáneas como le dicen en tiempo real. Import numpy; la utilizaremos en este caso para llamar matrices tridimensionales, las fotos las utilizan para guardar los cambios en cada captura o reconocer la imagen.  Reconocimiento facial: ella es la encargada de hacer todo este reconocimiento facial, haciéndonos las cosas más fáciles, y como dato tiene una efectividad del 99.38%.
+-Importar Librerías: 
+El código de tu maquina inicia con los bloques de importación: import camera: para llamar funciones como tomar fotos, grabar vídeos, mostrar capturas instantáneas como le dicen en tiempo real. Import numpy; la utilizaremos en este caso para llamar matrices tridimensionales, las fotos las utilizan para guardar los cambios en cada captura o reconocer la imagen.  Reconocimiento facial: ella es la encargada de hacer todo este reconocimiento facial, haciéndonos las cosas más fáciles, y como dato tiene una efectividad del 99.38%.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_7%20(2).png)
+
+
+Escalón 6
 
 Al crear la maquina es importante asignar un nombre, y para ello debes saber que no debe tener espacios, y al final de este hay que dejar un paréntesis. Posteriormente vamos a incluir todo lo que quiero que haga nuestra “Maquina_de_reconocimiento_facial” en el bloque llamado “class”  
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_8.png)
 
 
-Escalón 7
-
-Ahora vienen los ingredientes, ¡si!, lo que necesita tu máquina para funcionar, estos pueden ir al comienzo de tu código o al final y son objetos, pero debe llevarlos. Para que te des cuenta que se puede en ambos casos estará al comienzo y al final. 
+Ahora vienen los ingredientes, ¡sí!, lo que necesita tu máquina para funcionar, estos pueden ir al comienzo de tu código o al final y son objetos, pero debe llevarlos. 
 
 Al inicio se crea el elemento “cámara”, que es un objeto PiCamera(), que es capaz de tomar fotografías, vídeos, o pre-visualización, utilizando la cámara de tu K3OS, entonces arrastra los bloques de tono azul oscuro.
 
-también buscaremos el bloque "camara.resolution"  encargado de la nitidez de la imagen, y le daremos un valor de resolución de 320,240 estos últimos serán los argumentos.
+también buscaremos el bloque "camara. resolution” encargado de la nitidez de la imagen, y le daremos un valor de resolución de 320,240 estos últimos serán los argumentos.
 
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f1.png)
+! [](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f1.png)
 
-Escalón 8
+Escalón 7
 
-Vamos a iniciar arrastra tu bloque “def” y dentro de sus espacios en blanco, la nombramos __init__y su función es la de inicializar , sus argumentos seran “self, ruta1, ruta2” , en estas rutas irán las imágenes que contienen los rostros a reconocer , las que dejamos en la carpeta "tus fotos".
+Vamos a iniciar, arrastra tu bloque “def” y dentro de sus espacios en blanco, la nombramos __init__y su función es la de inicializar la máquina, sus argumentos serán “self, ruta1, ruta2” , en estas rutas irán las imágenes que contienen los rostros a reconocer, las que dejamos en la carpeta "tus fotos".
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f2.png)
 
-Dentro de nuestro bloque “def” debajo de la función que le dimos, crearemos un par de variables imagen1 e imagen2 estas variables tendrán como contenido cargar las imágenes que en este caso ira escrito con esta sintaxis y a lo que hago referencia es que, cuando en castellano escribes signos de admiración para que el lector entienda que hay sorpresa en esa oración, en los lenguajes de programación también es similar, como el guion al piso en este caso “load_imagen_file” eso es una sintaxis, este proceso está dentro de “face_recognition” bien continuemos este contenido hace parte de la librería “import reconocimiento facial” , reconocer imagen (face_reconigtion) es un objeto en programación, recordemos la librería tu amigo el que acomoda las fichas de parques, el acomoda objetos (fichas) estas fichas tienen características similares, aunque sus colores son distintos y esto hace que pertenezcan a otro jugador, bueno pues las fichas son como los objetos en programación. Objeto: ficha de parques. Característica: color. Funcionalidad: avanzar en el tablero. Esto lo iras entendiendo con los siguientes bloques. No olvides al finalizar dentro del paréntesis irán las rutas de los rostros a reconocer.
+Dentro de nuestro bloque “def” debajo de la función que le dimos, crearemos un par de variables imagen1 e imagen2 estas variables tendrán como contenido cargar las imágenes que en este caso está escrito con esta sintaxis. A lo que hago referencia es; cuando en castellano escribes signos de admiración para que el lector entienda que hay sorpresa en esa oración, en los lenguajes de programación también es similar, como el guion al piso en este caso “load_imagen_file” eso es una sintaxis, este proceso está dentro de “face_recognition” bien continuemos este contenido hace parte de la librería “import reconocimiento facial” , reconocer imagen (face_reconigtion) es un objeto en programación, recordemos la librería tu amigo el que acomoda las fichas de parques, el acomoda objetos (fichas) estas fichas tienen características similares, aunque sus colores son distintos y esto hace que pertenezcan a otro jugador, bueno pues las fichas son como los objetos en programación. Objeto: ficha de parques. Característica: color. Funcionalidad: avanzar en el tablero. Esto lo entenderás mejor con los siguientes bloques. No olvides al finalizar dentro del paréntesis van las rutas de los rostros a reconocer.
 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f3.png)
@@ -501,7 +500,7 @@ Un método en programación viene siendo, el comportamiento del objeto, como la 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f4.png)
 
-Ahora nos ubicamos en la pestaña declaraciones, y traemos dos bloques “elemento=valor” dentro del ovalo elemento ira el bloque ovalado “objeto. Función” y dentro de su objeto ira “self” y como función tendrá a “Rostro1” y en la parte valor traemos un bloque de listas y seleccionamos “ConjuntoRostros1”, teniendo en cuenta que esto también lo repites para “ConjuntoRostros2”. Se toma el rostro en la posición [0] de cada lista como cuando empiezas una carrera partes de un punto cero y al finalizar ves cuantos kilómetros avanzaste, pues esta posición 0, para arrancar, puesto que cada imagen debe tener un solo rostro.
+Ahora nos ubicamos en la pestaña declaraciones, y traemos dos bloques “elemento=valor” dentro del ovalo elemento encajaremos el bloque ovalado “objeto. Función” y dentro de su objeto estará “self” y como función tendrá a “Rostro1” y en la parte valor traemos un bloque de listas y seleccionamos “ConjuntoRostros1”, teniendo en cuenta que esto también lo repites para “ConjuntoRostros2”. Se toma el rostro en la posición [0] de cada lista como cuando empiezas una carrera partes de un punto cero y al finalizar ves cuantos kilómetros avanzaste, pues esta posición 0, para arrancar, puesto que cada imagen debe tener un solo rostro.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f6.png)
 
@@ -514,39 +513,39 @@ pero no siempre serán variables en el caso anterior vimos que era el nombre de 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/liscon.png)
  
-Estos elementos rostro 1 y rostro 2 ya serán reconocidos y estarán dentro de un objeto, también tendremos el objeto camera para interactuar con ella y dichos objetos los podemos almacenar en una variable, para cuando deseemos llamarlos.Recuerdas tu maleta como variable puede contener como objeto la cartuchera y ella tiene elementos como marcadores, esferos y colores eso mismo pasa en programación. 
+Estos elementos rostro 1 y rostro 2 ya serán reconocidos y estarán dentro de un objeto, también tendremos el objeto camera para interactuar con ella y dichos objetos los podemos almacenar en una variable, para cuando deseemos llamarlos. Recuerdas tu maleta como variable puede contener como objeto la cartuchera y ella tiene elementos como marcadores, bolígrafos y colores eso mismo pasa en programación. 
 
-Escalón 9
+Escalón 8
 
 Creando los procedimientos generales:
 
-Estas serán funciones que podrás utilizar con facilidad para que tu maquina realice los trabajos que tu deseas. en este punto vamos a determinar el procedimiento de apertura y previsualización de tu cámara, para ello vamos a llamar el bloque “.start_preview” del elemento “camera” el cual nos muestra en tiempo real en la pantalla la imagen de la cámara 
+Estas serán funciones que podrás utilizar con facilidad para que tu maquina realice los trabajos que tu deseas. en este punto vamos a determinar el procedimiento de apertura y visualización de tu cámara, para ello vamos a llamar el bloque “. start_preview” del elemento “camera” el cual nos muestra en tiempo real en la pantalla la imagen de la cámara 
 
 Para ello es necesario llamar un bloque “def” donde vamos a almacenar el bloque “.start_preview”, para poder crear y definir el método, que en este caso será “mostrarcamera” que va estar escrito en el espacio en blanco del bloque “def”. En esta ocasión no se requieren argumentos (es como sacar par para liberar tu ficha de parques), solo se coloca el argumento “self”, este hace parte la sintaxis cuando se utilizan objetos. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f7.png)
 
 
-Cierre de previsualización de cámara:
+Cierre de pre visualización de cámara:
 
-Este procedimiento es similar al anterior como cuando entras algún sitio abres la puerta y luego la cierras, en nuestro programa se trata de cerrar la ventana de previsualización, con el procedimiento “stop_preview” del objeto camera.
+Este procedimiento es similar al anterior como cuando entras algún sitio abres la puerta y luego la cierras, en nuestro programa se trata de cerrar la ventana de pre visualización, con el procedimiento “stop_preview” del objeto camera.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f8.png)
 
-Escalón 10
+Escalón 9
 
 Procedimiento de ejecución de algoritmo de reconocimiento facial:
-De los procedimientos que ya hemos visto este es esencial, sin el no podremos realizar un reconocimiento de rostro, lo que viene es una explicación de su código.
+De los procedimientos que ya hemos visto este es esencial, sin él no podremos realizar un reconocimiento de rostro, lo que viene es una explicación de su código.
 Recuerdas cuando probaste la funcionalidad de este proyecto “luces cámara y acción” te diste cuenta que la cámara busca capturar rostros, para comparar con las fotos que tu guardaste en la carpeta “tus fotos”. Dependiendo de la imagen que fue capturada, nuestro programa te dice si es un rostro desconocido o si por lo contrario es la persona1 o la persona 2. 
 
 
-Lo que vamos hacer es arrastrar un nuevo bloque “def” y colocarlo exactamente debajo del anterior bloque, ese al que le pusimos “ocultar cámara” solo que en este caso lo vamos a nombrar  “aQuienVeo” como funcion  y dentro del parentesis "self" este ultimo es un argumento.
+Lo que vamos hacer es arrastrar un nuevo bloque “def” y colocarlo exactamente debajo del anterior bloque, ese al que le pusimos “ocultar cámara” solo que en este caso lo vamos a nombrar “aQuienVeo” como función y dentro del paréntesis "self" este último es un argumento.
 
 
  ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f9.png)
 
 
-Recuerdas la librería “numpy”, la que nos servía para crear matrices, tomar fotos, y dar resolución de imagen, bueno pues ella contiene objetos como np, y funciones como empty, esto ira almacenado en una variable nueva la cual vamos a llamar output. lo primero es determinar la resolución de las fotos que estamos tomando en otras palabras el tamaño de la imagen 240*320 pixeles, y lo segundo es determinar nuestro formato de color (R;red,G; Green; B; blue) la combinación necesaria para los tonos de un pixel en una fotografía , para esto vamos a escribir en el espacio entre parentesis "(240, 320, 3), dtype=np.uint8". 
+Recuerdas la librería “numpy”, la que nos servía para crear matrices, tomar fotos, y dar resolución de imagen, bueno pues ella contiene objetos como np, y funciones como empty, esto se va almacenando en una variable nueva la cual vamos a llamar output. lo primero es determinar la resolución de las fotos que estamos tomando en otras palabras el tamaño de la imagen 240*320 pixeles, y lo segundo es determinar nuestro formato de color (R; red,G; Green; B; blue) la combinación necesaria para los tonos de un pixel en una fotografía, para esto vamos a escribir en el espacio entre paréntesis "(240, 320, 3), dtype=np.uint8". 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f10.png)
 
@@ -559,7 +558,7 @@ Posteriormente le avisamos a la persona que está corriendo el programa que la m
  
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/F12.png)
 
-El siguiente paso en nuestro trabajo como programadores es darle la orden a nuestra cámara para que capture las imágenes. para ello traemos de la pestaña “picamera” el bloque “cámara.capture()” en la opción cámara, encajaremos el bloque “objeto.funcion” de la pestaña declaraciones, en objeto ira “self” y al lado derecho ira el elemento  “cámara”  donde vamos a determinar el lugar de almacenamiento de las fotos, las cuales serán almacenadas en la variable “output” creada anteriormente , aquí también se especifica el formato de la foto para que sean a color RGB( Red, Green, Blue).
+El siguiente paso en nuestro trabajo como programadores es darle la orden a nuestra cámara para que capture las imágenes. para ello traemos de la pestaña “picamera” el bloque “cámara.capture()” en la opción cámara, encajaremos el bloque “objeto. Función” de la pestaña declaraciones, en objeto va a ir “self” y al lado derecho el elemento “cámara” donde vamos a determinar el lugar de almacenamiento de las fotos, las cuales serán almacenadas en la variable “output” creada anteriormente, aquí también se especifica el formato de la foto para que sean a color RGB (Red, Green, Blue).
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/F13.png)
 
@@ -567,11 +566,11 @@ A continuación, se ejecuta el procedimiento face_locations, de la librería fac
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/F14.png)
 
-Posteriormente vamos a enviar el mensaje de la cantidad de rostros que se encontraron en la captura de imagen, para esto vamos a usar el comando “print”, al cual le vamos a insertar dos bloques “Math” de operación uno dentro del otro (estos bloques deben estar con el operador de suma), en el cual vamos a determinar el mensaje a mostrar, como te habrás dado cuanta hay tres espacios en blanco los cuales llenaremos de la siguiente forma: el primero vamos a imprimir la palabra “encontré” en el segundo vamos a imprimir la cantidad de rostros encontrados en la imagen para ello vamos a usar el bloque “str” con el comando “len” en “fase_locations” el cual es el encargado de identificar los rostros de la imagen capturada y llamamos la ubicación donde se guardo la captura en este caso “output” y finalmente en el tercer espacio terminamos con el mensaje “rostro(s) en la imagen”, la siguiente imagen debería mostrar como se debe ver este bloque.  
+Posteriormente vamos a enviar el mensaje de la cantidad de rostros que se encontraron en la captura de imagen, para esto vamos a usar el comando “print”, al cual le vamos a insertar dos bloques “Math” de operación uno dentro del otro (estos bloques deben estar con el operador de suma), en el cual vamos a determinar el mensaje a mostrar, como te habrás dado cuanta hay tres espacios en blanco los cuales llenaremos de la siguiente forma: el primero vamos a imprimir la palabra “encontré” en el segundo vamos a imprimir la cantidad de rostros encontrados en la imagen para ello vamos a usar el bloque “str” con el comando “len” en “fase_locations” el cual es el encargado de identificar los rostros de la imagen capturada y llamamos la ubicación donde se guardó la captura en este caso “output” y finalmente en el tercer espacio terminamos con el mensaje “rostro(s) en la imagen”, la siguiente imagen debería mostrar cómo se debe ver este bloque.  
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f15.png)
 
-“ Face_encodings “ retorna la lista de codificación, este último término hace referencia a almacenar y recuperar información, teniendo una codificación única para cada rostro que se encuentre en la imagen, este se almacena en la lista “face_encodings”. Encargándose de dar un código único para cada posibilidad única de rostro, puede distinguir 2 rostros distintos, para poder hacer la comparación se usan las codificaciones, este procedimiento tiene como argumento la foto que quiere comparar que como ya sabes está en la variable output, el arreglo, esto quiere decir que esta variable output tiene varios elementos guardados y los podemos usar individualmente, acá dicho arreglo contiene las ubicaciones de los rostros presentes en la foto, y si no hay un rostro, se retorna un arreglo vacío.
+“Face_encodings “retorna la lista de codificación, este último término hace referencia a almacenar y recuperar información, teniendo una codificación única para cada rostro que se encuentre en la imagen, este se almacena en la lista “face_encodings”. Encargándose de dar un código único para cada posibilidad única de rostro, puede distinguir 2 rostros distintos, para poder hacer la comparación se usan las codificaciones, este procedimiento tiene como argumento la foto que quiere comparar que como ya sabes está en la variable output, el arreglo, esto quiere decir que esta variable output tiene varios elementos guardados y los podemos usar individualmente, acá dicho arreglo contiene las ubicaciones de los rostros presentes en la foto, y si no hay un rostro, se retorna un arreglo vacío.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f16.png)
 
@@ -581,7 +580,7 @@ almacenar dos números (0 o 1) donde 0 representa que no se encontró ningún ro
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f17.png)
 
-Escalon 11
+Escalón 10
 
 A continuación, vamos a darle la orden a la máquina que compare los rostros para ello vamos a utilizar el bucle “for”, este sirve para ejecutar el código por cada uno de los elementos, en este caso “face_encodings”,en cada repetición se almacena el elemento que se está revisando, en la variable “face_encoding”
 
@@ -597,15 +596,16 @@ a) En caso de que, si existan rostros en la fotografía, se ejecuta por lo menos
  
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f19.png)
 
-Ahora vamos a ejecutar el procedimiento “compare faces” para esto vamos a necesitar agrupar los datos de los rostros para realizar la comparación, el primero, del objeto de “la máquina de reconocimiento facial” que hace parte de las imágenes almacenadas de rostro 1 y rostro 2  y también el de los datos guardados en “face encoding” del bucle “for” irán en un bloque azul agua marina correspondiente a la pestaña "listas".
+Ahora vamos a ejecutar el procedimiento “compare faces” para esto vamos a necesitar agrupar los datos de los rostros para realizar la comparación, el primero, del objeto de “la máquina de reconocimiento facial” que hace parte de las imágenes almacenadas de rostro 1 y rostro 2  y también el de los datos guardados en “face_encoding” del bucle “for” irán en un bloque azul agua marina correspondiente a la pestaña "listas".
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f20.png)
 
 La respuesta de este procedimiento nos devolverá una lista de dos números la cual nos va a indicar la coincidencia de nuestro rostro donde cada valor representa la coincidencia de cada rostro, siendo 0 sin coincidencia y 1 con coincidencia, estos valores se hacen para los dos rostros almacenados, por esta razón se nos devuelve una lista de dos números,
-El valor retornado por el procedimiento se almacena en la lista “rostros”, posteriormente creámos la variable “match” y en esta vamos a guardar las coincidencias utilizando el objeto “Face_recognition” y el comando “compare_faces” con el argumento de “rostros” y “face_encodings”.
+El valor retornado por el procedimiento se almacena en la lista “rostros”, posteriormente creamos la variable “match” y en esta vamos a guardar las coincidencias utilizando el objeto “Face_recognition” y el comando “compare_faces” con el argumento de “rostros” y “face_encodings”.
  
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f21.png)
 
-Luego, se ejecuta la siguiente cadena de bloques condicionales te acuerdas del “if”, “elif” y “else”, en caso de que el elemento en la posición 0 de la lista “match” sea 1, (es decir que el rostro de la codificación que se está revisando, sea el mismo que “Rostro1”), se apaga la previsualización de la cámara, y se le asigna la palabra “Persona1” a la variable “name”, y se imprime en consola “Veo a Persona1”, para indicar que se encontrado una coincidencia.
+Escalón 11
+Luego, se ejecuta la siguiente cadena de bloques condicionales te acuerdas del “if”, “elif” y “else”, en caso de que el elemento en la posición 0 de la lista “match” sea 1, (es decir que el rostro de la codificación que se está revisando, sea el mismo que “Rostro1”), se apaga la pre visualización de la cámara, y se le asigna la palabra “Persona1” a la variable “name”, y se imprime en consola “Veo a Persona1”, para indicar que se encontrado una coincidencia.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f22.png)
 
@@ -617,17 +617,19 @@ En ultima (Else), si no se cumple ninguna de las dos condiciones anteriores, el 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f24.png)
 
-Recuerda que si hay más de un rostro en la foto, si eso lo puedes hacer..., es probable que ha este punto ya lo hayas intentado, los bloques condicionales se ejecutaran varias veces, con el fin de dar un buen resultado, es preferible que solo este una persona frente a la cámara, ya que “luces. Cámaras y acción, es pensado en seguridad, asi como la de los teléfonos cuando se desbloquean para que solo tú los puedas usar.
+
+Recuerda que si hay más de un rostro en la foto, si eso lo puedes hacer..., es probable que ha este punto ya lo hayas intentado, los bloques condicionales se ejecutaran varias veces, con el fin de dar un buen resultado, es preferible que solo este una persona frente a la cámara, ya que “luces. Cámaras y acción, es pensado en seguridad, así como la de los teléfonos cuando se desbloquean para que solo tú los puedas usar.
+
+Escalón 12
 
 Lo puedes cambiar, creando una variable con contenido de valor 1, si es que reconoce uno de los rostros guardados, y preguntar en cada condición “if” si la variable es 0, y cambiar el contenido de la variable “name”.
 
-b) En caso de que no haya ningún rostro en la foto, la variable “caras_detectadas”, tendrá como contenido 0, y por lo tanto ejecutara el código que se encuentra en su interior, primero se imprime un mensaje, indicando que no se ve a nadie en la foto, y luego se abre la previsualización de la cámara en caso de que estuviera abierta.
+b) En caso de que no haya ningún rostro en la foto, la variable “caras_detectadas”, tendrá como contenido 0, y por lo tanto ejecutara el código que se encuentra en su interior, primero se imprime un mensaje, indicando que no se ve a nadie en la foto, y luego se abre la visualización de la cámara en caso de que estuviera abierta.
 
-De esta manera, la previsualización se mantiene abierta, cuando no se detecta ningún rostro, y se cierra cuando se detecta alguno. 
+De esta manera, la visualización se mantiene abierta, cuando no se detecta ningún rostro, y se cierra cuando se detecta alguno. 
  
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f25.png)
 
-Escalón 12
 
 Por último, retornaremos el contenido de la variable “ name “. 
  
