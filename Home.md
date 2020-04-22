@@ -363,13 +363,10 @@ Este proyecto tiene como función la comparación de fotos guardadas con anterio
 
 1.TUS FOTOS
 
-Como te venia mencionando estas fotos están en tu K3os, las encontraras en el escritorio en una carpeta llamada “tus fotos” esta carpeta contiene 2 archivos con terminacion ".png" esto ultimo hace referencia a que su formato es una imagen y los rostros de estas fotos serán los que se comparen con las capturas de la cámara cuando tu proyecto este andando, estas fotos las puedes cambiar, lo único que debes tener presente es que su terminación sea .png. 
+Como te venia mencionando estas fotos están en tu K3os, las encontraras en el escritorio en una carpeta llamada “tus fotos” esta carpeta contiene 2 archivos con terminación ".png" esto ultimo hace referencia a que su formato es una imagen y los rostros de estas fotos serán los que se comparen con las capturas de la cámara cuando tu proyecto este andando, estas fotos las puedes cambiar, lo único que debes tener presente es que su terminación sea .png. En esta carpeta encontraras estos rostros que seguro te resultaran familiares:
 
 FOTOS "TUS FOTOS"
 
-En esta carpeta encontraras estos rostros que seguro te resultaran familiares: 
-
-FOTO SAHKIRA, NAIRO.
 
 2 RECONOCIMIENTO FACIAL 
 
@@ -382,6 +379,8 @@ En la hoja de programador veras a tu máquina, ahora pongámosla a funcionar, po
 En esta imagen puedes notar que hay bloques de las pestañas; gpiozero, variables, logic, loops. Puede que al principio no entiendas todo, por eso vamos a ir escalón a escalón. 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/i2.png)
+
+Para que puedas ir realizando paso a paso, también en ejemplos encuentras uno llamado "Plantilla reconocimiento facial" desde este ejemplo podrás ir colocando tus propios bloques.
 
 Escalón 1
 
@@ -396,15 +395,17 @@ Enseguida vienen los bloques rojos, ¿recuerdas este ejercicio?, dirígete otra 
 
 Escalón 3
 
-En este escalon, llamaremos el funcionamiento de la “Maquina_de_reconocimiento_facial”. ¿qué hacemos?, creamos una variable con el nombre “maquina” arrastramos su bloque justo debajo de los bloques rojos y en el espacio en blanco anotamos el nombre completo y abrimos paréntesis, de esta forma; Maquina_de_reconocimiento_facial ().
+En este escalón, llamaremos el funcionamiento de la “Maquina_de_reconocimiento_facial”. ¿qué hacemos?, creamos una variable con el nombre “maquina” arrastramos su bloque justo debajo de los bloques rojos, dentro del circulo que trae el bloque traeremos uno de los bloques ovalados que tiene la pestaña "declaraciones" y anotaremos la función “Maquina_de_reconocimiento_facial”, dentro de los paréntesis del bloque colocaremos otro bloque ovalado, que separa 2 círculos por una"como" en estos círculos irán las rutas de los rostros que queremos reconocer.
 
-Dentro de los paréntesis anotaremos la ruta donde se ubican las imágenes que queremos que nuestra maquina reconozca, la ruta simplemente es donde están guardadas tus fotos y es sencillo ubicas tu imagen que se encuentra dentro de la carpeta proyectos en tus fotos, das clic derecho y te aparecerá una barra de opciones, en esta escogerás “copiar ruta”
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/fotos3.png)
 
-foto---falta 
+Anotaremos la ruta donde se ubican las imágenes que queremos que nuestra maquina reconozca, la ruta simplemente es donde están guardadas tus fotos y es sencillo ubicas tu imagen que se encuentra dentro de la carpeta proyectos en tus fotos, das clic derecho y te aparecerá una barra de opciones, en esta escogerás “copiar ruta”
 
-Esta ruta es la que copiaremos en dentro del paréntesis. Y si tienes más de una foto realizamos este mismo procedimiento y los separamos por comas “,”, sin perder nuestro ejemplo inicial (las comillas y los paréntesis) para que todo marche sobre ruedas. 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/Fotos1.png) 
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_4.png)
+Si tienes más de una foto realizamos este mismo procedimiento, bien así debe lucir este bloque, en este paso ya sabes que los bloques pueden ir unos dentro de otros dependiendo lo que queremos realizar.
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/i4.png)
 
 Con estos pasos realizados, la maquina se enciende enviando directamente la señal a tu cámara y ella nos mostrará lo que su lente está viendo. ¡La máquina se está preparando!  Como cuando haces estiramientos antes de un partido de fútbol, ella está cargando las fotos de los rostros que va a reconocer. Y antes de que empiece el partido esperamos el pito del árbitro, acá la maquina está esperando tu orden para tomar la foto y hacer su comparación.
 Si tu maquina identifica un rostro de los que tiene almacenados o no, la pantalla que muestra la imagen se va a cerrar para que tú puedas ver completa la pantalla de tu K3OS.
@@ -416,9 +417,13 @@ While ¿recuerdas nuestro ciclo “while’?, está en la pestaña “loops”, 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/i5.png)
 
 Como primer bloque dentro del ciclo while ira una variable llamada "nombre" ella realizara el funcionamiento de quien está viendo tu cámara, para ello llama a la variable "maquina", trayendo esta variable mediante el bloque.
+
+foto variable maquina.
+
 Ahora viene la parte lógica, esa que le da sentido a todo, entonces el primer bloque que debes arrastrar de esta pestaña será “if” dentro del primer círculo de if, irá la variable “nombre” (en esta variable se guarda el rostro de la imagen que toma la cámara) y si esta es igual a  la persona 1, tu led se encenderá, si no es de esta manera, aquí entra en acción tu bloque “elif” donde si la variable es igual a persona 2 el led se enciende, o si por el contrario tu maquina reconoce el rostro de un desconocido, tu led también enciende. Y finalmente si tu cámara no capto ningún rostro el bloque “else” se encarga, entonces no encenderá EL Led, ¡ha y no se te olvide buscar el bloque rojo del led on y off en el menu gpiozero como te enseñamos anteriormente y ubicar lo dentro de todos tus bloques condicionales. Mira tus bloques acá para darle un vistazo de cómo debe ir tu código:
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_5.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/cambio.png)
+
 
 En este proyecto hay un led encendiendo, pero seguro tú tienes más ideas, y lograras resultados a un más espectaculares, puedes probar con ventiladores, sensores de ultrasonido, matrices y más, las salidas que tiene tu K3OS hace referencia a 3.3voltios o 5voltios suficiente electricidad para que tus componentes se activen.
 
@@ -432,28 +437,27 @@ Escalon 6
 
 Tú ya has realizado un código, pues la construcción de tus bloques es un código, así le llaman los programadores, y si lo deseas ver de esta forma, oprime la pestaña que dice bloques y te aparecerá tu código en lenguaje Python
 
-footo...c_6
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_6.png)
 
- allí podrás escribir sin bloques, pero como consejo los bloques ayudan mucho cuando olvidamos algunos signos o puntaciones que se usan en este lenguaje, esto de los lenguajes, es una forma de decir que existen diversas formas de programar y que lo puedes hacer desde distintos programas, pero no te afanes, con que aprendas uno te puedes defender en los demás. 
+Allí podrás escribir sin bloques, pero como consejo los bloques ayudan mucho cuando olvidamos algunos signos o puntuaciones que se usan en este lenguaje, esto de los lenguajes, es una forma de decir que existen diversas formas de programar y que lo puedes hacer desde distintos programas, pero no te afanes, con que aprendas uno te puedes defender en los demás. 
 El código de tu maquina inicia con los bloques de importación: import camera: para llamar funciones como tomar fotos, grabar videos, mostrar capturas instantáneas como le dicen en tiempo real. Import numpy; la utilizaremos en este caso para llamar matrices tridimensionales, las fotos las utilizan para guardar los cambios en cada captura o reconocer la imagen.  Reconocimiento facial: ella es la encargada de hacer todo este reconocimiento facial, haciéndonos las cosas más fáciles, y como dato tiene una efectividad del 99.38%.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_7%20(2).png)
 
-Al crear la maquina es importante asignar un nombre, y para ello debes saber que no debe tener espacios, y al final de este hay que dejar un paréntesis. Posteriormente vamos a incluir todo lo que quiero que haga nuestra “maquina_de_reconocimiento_facial” en el bloque llamado “class”  
+Al crear la maquina es importante asignar un nombre, y para ello debes saber que no debe tener espacios, y al final de este hay que dejar un paréntesis. Posteriormente vamos a incluir todo lo que quiero que haga nuestra “Maquina_de_reconocimiento_facial” en el bloque llamado “class”  
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/c_8.png)
 
 
 Escalón 7
 
-Ahora vienen los ingredientes, ¡si!, lo que necesita tu máquina para funcionar, estos pueden ir al comienzo de tu código o al final, pero debe llevarlos. Para que te des cuenta que se puede en ambos casos estará al comienzo y al final. Al inicio el ingrediente será la “camera” para estos vamos a arrastra el bloque “PiCamera()” , para tomar las fotos o visualizaciones, también buscaremos “camera.resolution” encargada de la nitidez de la imagen, y le daremos un valor de resolución de 320,240.
+Ahora vienen los ingredientes, ¡si!, lo que necesita tu máquina para funcionar, estos pueden ir al comienzo de tu código o al final, pero debe llevarlos. Para que te des cuenta que se puede en ambos casos estará al comienzo y al final. Al inicio el ingrediente será la variable “camara” para estos vamos ir a la pestaña Picamera y arrastramos el primer bloque que dice  “PiCamera()” y donde esta el espacio que dice cámara, traemos la variable de forma ovalada, esto para tomar las fotos o visualizaciones, también buscaremos el bloque "camara.resolution"  encargado de la nitidez de la imagen, y le daremos un valor de resolución de 320,240.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f1.png)
 
 Escalón 8
 
-Iniciemos la cámara, recuerda que cada paso que se piensa se debe escribir para que tu maquina haga lo que deseas en este caso si queremos iniciar debemos escribir __init__ lo guiones a los lados hacen parte de la estructura que llevan los códigos, tu bloque “def” ya trae paréntesis, bien dentro de ellos irán las rutas, nombradas, como si fuera una variable, un nombre y un contenido en ella, el contenido en este ejemplo es self,ruta1,ruta2, pero tú sabes que estos contenidos pueden tener el nombre que desees, y las comas, separan la cantidad de datos, que acá serán 3, con la diferencia que esta es una función.
- Vamos a iniciar arrastra tu bloque “def” y dentro de sus espacios en blanco, como si fuera una variable, la nombramos __init__ y en su contenido “self, ruta1, ruta2” esto haciendo referencia a Jobs y Obama, bueno las imágenes que contienen sus rostros, las que dejamos en la carpeta proyectos, esto no es una variable es similar, y le llamamos función en programación.
+Vamos a iniciar arrastra tu bloque “def” y dentro de sus espacios en blanco, como si fuera una variable, la nombramos __init__ y en su contenido “self, ruta1, ruta2” , en estas rutas iran las imágenes que contienen los rostros a reconocer , las que dejamos en la carpeta "tus fotos", esto no es una variable es similar, y le llamamos función en programación.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f2.png)
 
