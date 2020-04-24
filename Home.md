@@ -652,14 +652,14 @@ Tu programa Edublocks cuenta con una herramienta llamada Processing, esta herram
 Una interfaz gráfica es la encargada de mostrarnos una pantalla en la cual podemos interactuar, es similar a la de una aplicación del celular, cuando entramos a alguna cambiamos de interfaz para poder hacer uso de ella. 
 Processing cuenta con una estructura para su uso, en la barra de herramientas de Edublocks encontraras una pestaña llamada Processing, de ella traerás el bloque “import processing” de tono fucsia, ya lo sabes esto para poder traer todas sus librerías, enseguida el bloque “def” en el espacio en blanco ira la función “setup” este realizara las tareas, ellas son las que irán dentro de este bloque, 1 sola vez. Enseguida ira otro bloque “def” y en su espacio en blanco anotaremos la función “draw” este a diferencia de “setup”, realizará las tareas que lleve en su interior más de 1 vez. Si ya has interactuado con pronto arduino conoces la estructura, vendría siendo “void setup” a lo que en Processing en “def setup”, “void loop” a lo que es “def draw”, adicional a ello en la pestaña de Processing, hay un bloque llamado RUN, este es muy importante ya que debe ir al finalizar el código para que se pueda ver la interfaz, su trabajo es llamar las funciones setup, y draw.
 
-FOTO PONG (1)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto1.png)
 
 
 1.1	Coordenadas
 
 Las coordenadas se utilizan para facilitar la localización de los elementos de un plano o de un mapa, en el vídeo juego pong se utilizan para dar las ubicaciones de los objetos que vamos a recrear. Veamos una imagen de como son las coordenadas que vamos a usar.
 
-FOTO (2)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%202.png)
 
 1.2	 
 
@@ -667,11 +667,11 @@ La interfaz como bien nos damos cuenta cuando abrimos una aplicación, tiene un 
 
 Para ello creamos 2 variables “ancho” y “alto” como contenido de la variable ancho escribimos 600, y contenido de alto 400, dentro del bloque “def” que lleva por función “setup” traemos el bloque “size” perteneciente a la pestaña “processing” este bloque, dentro de este bloque arrastramos los argumentos “ancho” y “alto” estos argumentos son las características que tiene la interfaz. Así deben lucir tus bloques:
 
-Foto (3)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%203.png)
 
 Para que puedas observar como está quedando tu interfaz, dale clic a “ejecutar” encontraras una ventana similar a esta:
 
-Foto (4)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%204.png)
 
 El color por defecto será el que vemos, pero este tono lo podemos cambiar, al igual que todos los elementos que componen tu pong.
 
@@ -679,24 +679,24 @@ El color por defecto será el que vemos, pero este tono lo podemos cambiar, al i
 
 Creemos dos variables nuevas “posiciónpelotaX” y “posiciónpelotaY” serán las coordenadas de la pelota, usamos variables ya que estas pueden guardar, almacenar datos que posteriormente podemos cambiar y como sabemos la pelota tendrá movimiento, el contenido inicial de las variables será “300” en X y “200” en Y, siendo este el centro de la interfaz e inicio de la posición que tendrá la pelota.
 
-Foto (5)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%205.png)
 
 Crear un videojuego es divertido, y también le puedes dar un toque de tu personalidad con tamaños y colores, los colores pueden ser los que desees, el bloque que te permite dar tonalidades se llama “fill” y hace parte de la pestaña “processing”, solo debes tener en cuenta que debemos crear 3 argumentos, RGB las tonalidades se dan por la unión de cierta cantidad de rojo “RED”, verde “GREEN”, azul “BLUE”. Y cada argumento le damos un valor que va de 0 a 255, que representa la cantidad de color. Y así puedes mezclar los tonos para que finalmente puedas tener el tuyo en este caso el tono de la pelota será verde, rojo será 0, verde 255, y azul 0. Este bloque “fill” lo colocaremos debajo el bloque “size”. De la siguiente forma:
 
-Foto (6)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%206.png)
 
 Bien continuemos con el bloque “def draw” dentro de este bloque ira el fondo de la ventana de la interfaz que será 0 ya que deseamos que este fondo sea negro para una mejor visualización, este bloque se llama “background” y hace parte de la pestaña “processing”.
 Ahora grafiquemos nuestra pelota, con el bloque “elipse” no te preocupes tu pelota será redonda solo que con este bloque podemos crear círculos y elipses, tiene 3 argumentos, el primero será la “posición” que también es un bloque de la pestaña “processing” en este bloque van las coordenadas “posicionPelotaX” y “posicionPelotaY” estas coordenadas serán el centro de la elipse. y los otros 2 argumentos “20.20” son el tamaño de la elipse son iguales para que su resultado sea un circulo.
 
-Foto (7)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%207.png)
 
 Si vas llevando esta secuencia, el resultado de tus bloques será como este:
 
-Foto (8)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%208.png)
 
 Y si ejecutas tu programa encontraras tu interfaz de tono negro y la pelota de tono verde en el centro.
 
-Foto (9)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%209.png)
  
 Muy bien, ya aprendiste a crear interfaz gráfica, figuras, colores, tamaños y posiciones, puedes jugar con esto. – cambia el tamaño de la interfaz – cambia el color de la interfaz y de la pelota – crea tu pelota de forma elíptica, cambiando sus valores- cambia la posición de la pelota, modificando los valores en sus coordenadas. 
 
@@ -709,7 +709,7 @@ Crearemos un par de variables “velocidadPelotaX” “velocidadPelotaY” pues
 Dentro de la pestaña “importar” encuentras un bloque llamado “import random” este será el encargado de tener librerías para los números aleatorios por ello lo arrastramos y quedando debajo del bloque “import processing”.
 
 
-FOTO (10)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2010.png)
 
 
 Vamos a darle valores a las velocidades, esto solo lo tienes que hacer una vez y por ello será al inicio del programa, serán llamadas “velocidadPelotaX” y “velocidadPelotaY”.
@@ -719,22 +719,22 @@ Estas variables serán globales, cuando menciono variables globales hago referen
 
 A estas variables les daremos un valor aleatorio, esto lo hacemos con ayuda del bloque “random.randint” que hace parte de la pestaña “aleatorios” y genera un numero aleatorio, lo acomodamos en el contenido de la variable y dentro del bloque nos fijamos que hay dos espacios en blanco uno para definir un valor mínimo y el otro para un valor máximo en este caso será 3 y 10. Nuestro objetivo usando números aleatorios será que la pelota se mueva a distinta velocidad cada vez que el juego inicie.
 
-Foto (11)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2011.png)
 
 La velocidad es el incremento de posición en el tiempo, ya creamos las velocidades y tenemos una posición inicial de la pelota, ahora debemos sumar la velocidad a la posición de en X y Y. Seguro te preguntas como es que existe el movimiento en las animaciones, y bien existen varias formas, cuando se crea un personaje con movimiento sobre varias hojas de papel se realiza como una historieta y cuando mueves rápidamente las hojas debido a la velocidad nuestros ojos ven el movimiento del personaje, bueno en este caso tu programa cada vez que ejecuta la función “draw” dibuja la interfaz de fondo negro sobre la pantalla anterior y luego dibuja la pelota encima y así el dibujo anterior es eliminado.
 
 Para esto también debemos traer las variables “posicionPelotaX” y “posicionPelotaY” como globales pero esta vez dentro del bloque “def draw” que es quien se repite, enseguida las variables de posición y como contenido la suma de ella con la velocidad, así como vemos en la siguiente imagen.
 
-Foto (12)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2012.png)
 
 Veamos cómo vamos hasta el momento; 
 
 
-Foto (13)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2013.png)
 
 Si ejecutas tu programa el resultado será que la pelota se mueve en la dirección indicada previamente.
 
-Foto (14)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2014.png)
 
 Bien ahora si deseas ver lo que está pasando puedes quitar el bloque de tu fondo “background” y todo cobrara más sentido, también puedes cambiar la velocidad modificando sus mínimos y máximos.
 
