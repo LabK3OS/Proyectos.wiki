@@ -634,3 +634,116 @@ De esta manera, la visualización se mantiene abierta, cuando no se detecta ning
 Por último, retornaremos el contenido de la variable “ name “. 
  
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f26.png)
+
+
+
+Proyecto 2, PONG 
+
+
+Seguro que has jugado millones de veces a este singular juego, bastante parecido al tenis o al ping pong donde tienes que golpear la bola con una pequeña barra. 
+
+¿Qué tal si creamos nuestro propio videojuego? Seguramente en algún momento hemos pensado esto, ¡llego el momento! Las siguientes líneas van dedicadas a la creación del videojuego pong, conoceremos como crear una interfaz gráfica, controlar por el mouse con un jugador y un sensor de distancia por ultrasonido para otro jugador, un movimiento de un personaje en un videojuego y mucho más. ¡Que gane el mejor!
+
+
+
+1-	Creación de la interfaz gráfica:
+
+Tu programa Edublocks cuenta con una herramienta llamada Processing, esta herramienta es la encargada de hacer la interfaz gráfica de los proyectos que realices, en este caso será el pong.
+Una interfaz gráfica es la encargada de mostrarnos una pantalla en la cual podemos interactuar, es similar a la de una aplicación del celular, cuando entramos a alguna cambiamos de interfaz para poder hacer uso de ella. 
+Processing cuenta con una estructura para su uso, en la barra de herramientas de Edublocks encontraras una pestaña llamada Processing, de ella traerás el bloque “import processing” de tono fucsia, ya lo sabes esto para poder traer todas sus librerías, enseguida el bloque “def” en el espacio en blanco ira la función “setup” este realizara las tareas, ellas son las que irán dentro de este bloque, 1 sola vez. Enseguida ira otro bloque “def” y en su espacio en blanco anotaremos la función “draw” este a diferencia de “setup”, realizará las tareas que lleve en su interior más de 1 vez. Si ya has interactuado con pronto arduino conoces la estructura, vendría siendo “void setup” a lo que en Processing en “def setup”, “void loop” a lo que es “def draw”, adicional a ello en la pestaña de Processing, hay un bloque llamado RUN, este es muy importante ya que debe ir al finalizar el código para que se pueda ver la interfaz, su trabajo es llamar las funciones setup, y draw.
+
+FOTO PONG (1)
+
+
+1.1	Coordenadas
+
+Las coordenadas se utilizan para facilitar la localización de los elementos de un plano o de un mapa, en el vídeo juego pong se utilizan para dar las ubicaciones de los objetos que vamos a recrear. Veamos una imagen de como son las coordenadas que vamos a usar.
+
+FOTO (2)
+
+1.2	 
+
+La interfaz como bien nos damos cuenta cuando abrimos una aplicación, tiene un tamaño este con el fin de no salirse de las dimensiones de la pantalla, lo que haremos en seguida es crear un tamaño para la interfaz y que nuestro pong luzca muy bien, este será de 600(horizontal)*400(vertical), este valor lo puedes modificar si deseas que tu interfaz sea más grande o más pequeña.
+
+Para ello creamos 2 variables “ancho” y “alto” como contenido de la variable ancho escribimos 600, y contenido de alto 400, dentro del bloque “def” que lleva por función “setup” traemos el bloque “size” perteneciente a la pestaña “processing” este bloque, dentro de este bloque arrastramos los argumentos “ancho” y “alto” estos argumentos son las características que tiene la interfaz. Así deben lucir tus bloques:
+
+Foto (3)
+
+Para que puedas observar como está quedando tu interfaz, dale clic a “ejecutar” encontraras una ventana similar a esta:
+
+Foto (4)
+
+El color por defecto será el que vemos, pero este tono lo podemos cambiar, al igual que todos los elementos que componen tu pong.
+
+2-	Creación de la pelota 
+
+Creemos dos variables nuevas “posiciónpelotaX” y “posiciónpelotaY” serán las coordenadas de la pelota, usamos variables ya que estas pueden guardar, almacenar datos que posteriormente podemos cambiar y como sabemos la pelota tendrá movimiento, el contenido inicial de las variables será “300” en X y “200” en Y, siendo este el centro de la interfaz e inicio de la posición que tendrá la pelota.
+
+Foto (5)
+
+Crear un videojuego es divertido, y también le puedes dar un toque de tu personalidad con tamaños y colores, los colores pueden ser los que desees, el bloque que te permite dar tonalidades se llama “fill” y hace parte de la pestaña “processing”, solo debes tener en cuenta que debemos crear 3 argumentos, RGB las tonalidades se dan por la unión de cierta cantidad de rojo “RED”, verde “GREEN”, azul “BLUE”. Y cada argumento le damos un valor que va de 0 a 255, que representa la cantidad de color. Y así puedes mezclar los tonos para que finalmente puedas tener el tuyo en este caso el tono de la pelota será verde, rojo será 0, verde 255, y azul 0. Este bloque “fill” lo colocaremos debajo el bloque “size”. De la siguiente forma:
+
+Foto (6)
+
+Bien continuemos con el bloque “def draw” dentro de este bloque ira el fondo de la ventana de la interfaz que será 0 ya que deseamos que este fondo sea negro para una mejor visualización, este bloque se llama “background” y hace parte de la pestaña “processing”.
+Ahora grafiquemos nuestra pelota, con el bloque “elipse” no te preocupes tu pelota será redonda solo que con este bloque podemos crear círculos y elipses, tiene 3 argumentos, el primero será la “posición” que también es un bloque de la pestaña “processing” en este bloque van las coordenadas “posicionPelotaX” y “posicionPelotaY” estas coordenadas serán el centro de la elipse. y los otros 2 argumentos “20.20” son el tamaño de la elipse son iguales para que su resultado sea un circulo.
+
+Foto (7)
+
+Si vas llevando esta secuencia, el resultado de tus bloques será como este:
+
+Foto (8)
+
+Y si ejecutas tu programa encontraras tu interfaz de tono negro y la pelota de tono verde en el centro.
+
+Foto (9)
+ 
+Muy bien, ya aprendiste a crear interfaz gráfica, figuras, colores, tamaños y posiciones, puedes jugar con esto. – cambia el tamaño de la interfaz – cambia el color de la interfaz y de la pelota – crea tu pelota de forma elíptica, cambiando sus valores- cambia la posición de la pelota, modificando los valores en sus coordenadas. 
+
+2.1 movimiento de pelota
+
+Es probable que haciendo lo anterior, notaste que para que tu pelota tenga movimiento es necesario cambiar los valores de las variables de posición de pelota.
+
+Crearemos un par de variables “velocidadPelotaX” “velocidadPelotaY” pues como bien sabes un movimiento requiere de una velocidad, se generan valores aleatorios para cada una, asi cuando el programa inicie la pelota tendrá recorridos distintos.
+
+Dentro de la pestaña “importar” encuentras un bloque llamado “import random” este será el encargado de tener librerías para los números aleatorios por ello lo arrastramos y quedando debajo del bloque “import processing”.
+
+
+FOTO (10)
+
+
+Vamos a darle valores a las velocidades, esto solo lo tienes que hacer una vez y por ello será al inicio del programa, serán llamadas “velocidadPelotaX” y “velocidadPelotaY”.
+
+
+Estas variables serán globales, cuando menciono variables globales hago referencia a que ellas estarán cambiando sus valores fuera de una función.  Para esto hay un bloque “global”, que se encuentra en la pestaña “declaraciones”, como las variables ya las creamos las traemos de forma ovalada a este bloque convirtiéndolas en globales.  Este bloque “global” va a ir dentro bloque “def setup”.
+
+A estas variables les daremos un valor aleatorio, esto lo hacemos con ayuda del bloque “random.randint” que hace parte de la pestaña “aleatorios” y genera un numero aleatorio, lo acomodamos en el contenido de la variable y dentro del bloque nos fijamos que hay dos espacios en blanco uno para definir un valor mínimo y el otro para un valor máximo en este caso será 3 y 10. Nuestro objetivo usando números aleatorios será que la pelota se mueva a distinta velocidad cada vez que el juego inicie.
+
+Foto (11)
+
+La velocidad es el incremento de posición en el tiempo, ya creamos las velocidades y tenemos una posición inicial de la pelota, ahora debemos sumar la velocidad a la posición de en X y Y. Seguro te preguntas como es que existe el movimiento en las animaciones, y bien existen varias formas, cuando se crea un personaje con movimiento sobre varias hojas de papel se realiza como una historieta y cuando mueves rápidamente las hojas debido a la velocidad nuestros ojos ven el movimiento del personaje, bueno en este caso tu programa cada vez que ejecuta la función “draw” dibuja la interfaz de fondo negro sobre la pantalla anterior y luego dibuja la pelota encima y así el dibujo anterior es eliminado.
+
+Para esto también debemos traer las variables “posicionPelotaX” y “posicionPelotaY” como globales pero esta vez dentro del bloque “def draw” que es quien se repite, enseguida las variables de posición y como contenido la suma de ella con la velocidad, así como vemos en la siguiente imagen.
+
+Foto (12)
+
+Veamos cómo vamos hasta el momento; 
+
+
+Foto (13)
+
+Si ejecutas tu programa el resultado será que la pelota se mueve en la dirección indicada previamente.
+
+Foto (14)
+
+Bien ahora si deseas ver lo que está pasando puedes quitar el bloque de tu fondo “background” y todo cobrara más sentido, también puedes cambiar la velocidad modificando sus mínimos y máximos.
+
+2.2 rebote con las paredes 
+
+3-	Creación de primer ji
+
+4-	Creación de la segunda barra
+
+
+
+
