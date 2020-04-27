@@ -805,17 +805,23 @@ Ya con nuestra función “reiniciarPosiciondePelota” la cual reinicia la ubic
 
 Posteriormente esta función va a llevar dos bloques condicionales “if” que en este caso vamos a usar para determinar el conteo de puntos del jugador 2 y “elif” que se utilizara para determinar el conteo de puntos del jugador 1. Para esto vamos a traer nuestro bloque “if”, y para la condición vamos arrastrar el bloque ovalado de comparación y lo colocaremos en el espacio en blanco que dice “True” en la primera posición colocamos la variable “posicionPelotaX” el operador “menor que” “<” y el valor de -10, aquí le estamos diciendo a la máquina que “si” la posición de la pelota en “X” es de  -10 (quiere decir afuera del rectángulo a la izquierda) realice la tarea del “if” que será sumar un punto al jugador 2 ósea sumar 1 a la variable “puntosJugador2” aquí llamamos la función que acabamos de construir “reiniciarPosicionPelota” para que la posición de la bola reinicie.
 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2031.png)
  
 Ahora bien si por el contrario el que anota el punto es el jugador 1 colocaremos el bloque “elif” y hacemos el mismo procedimiento anterior solo que en este caso en el bloque “elif” utilizamos el operador “mayor que” > y en el espacio en blanco colocamos un bloque ovalado de operación matemática donde le sumemos 10 a la variable “ancho” (quiere decir afuera del rectángulo a la derecha) posteriormente repetimos el procedimiento solo que en este caso usamos la variable “puntosJugador1”
 
- 
+ ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2032.png)
 
 El último paso es llamar a la función “evaluarPuntos” (que también contiene la función “reiniciarPosicionPelota”) en la función “draw” con el fin de revisar en cada movimiento si hay un punto en el juego y si es necesario reiniciar la posición de la pelota. 
  
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2033.png)
+
 El resultado de nuestro código en este punto será el siguiente 
  
+ ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2034.png)
  
- 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2035.png)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2036.png)
 
 Al ejecutar el programa, se debe observar que la pelota se mueve y rebota en las paredes de arriba y abajo, y cada vez que la pelota sobrepasa las paredes laterales, la pelota reaparecerá en el medio y volverá a moverse.
 
