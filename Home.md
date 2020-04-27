@@ -743,30 +743,43 @@ Bueno, ahora que ya le hemos dado movimiento a la pelota el siguiente paso en el
 
 Lo primero para crear la función, es arrastrar un nuevo bloque “def” que estará ubicado después de la declaración de variables (bloques azules) y antes del “setup”, esto lo hacemos así para asegurarnos que las restricciones estén creadas antes de empezar a jugar, es como saber las reglas de un juego antes de jugar. Y en el cual vamos a colocar en el primer espacio en blanco “evaluarGolpe” y en el segundo espacio en blanco de este bloque el que tiene los paréntesis lo vamos a dejar en blanco. 
  
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2015.png)
+
 Posteriormente a esto vamos a definir como “global” las variables “velocidadPelotaX” y “velocidadPelotaY” como ya lo hemos hecho anteriormente, Luego vamos a arrastrar un bloque “if” dentro de nuestro bloque “evaluarGolpe” y después del bloque “global”.
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2016.png)
  
- El bloque condicional “if” nos permitirá dar dos condiciones si la posición de la pelota en “Y” es mayor al alto de la ventana o si la posición es menor al comienzo de esta es decir en 0, y cuando se cumpla una de estas dos condiciones vamos a multiplicar “velocidadPelotaY” por -1, lo que logramos con esto es cambiar la dirección de la pelota en la coordenada “Y”, luego tenemos que crear el bloque “if” correctamente, para ello nos vamos a dirigir a condicionales y vamos arrastrar tres bloques ovalados dos de comparación (los que tienen 0 = 0) y uno “and” y a este último vamos a cambiar el “and” por “or”, luego vamos a encajar los dos bloque de comparación dentro del bloque “or” en el espacio que dice “True”.
+El bloque condicional “if” nos permitirá dar dos condiciones si la posición de la pelota en “Y” es mayor al alto de la ventana o si la posición es menor al comienzo de esta es decir en 0, y cuando se cumpla una de estas dos condiciones vamos a multiplicar “velocidadPelotaY” por -1, lo que logramos con esto es cambiar la dirección de la pelota en la coordenada “Y”, luego tenemos que crear el bloque “if” correctamente, para ello nos vamos a dirigir a condicionales y vamos arrastrar tres bloques ovalados dos de comparación (los que tienen 0 = 0) y uno “and” y a este último vamos a cambiar el “and” por “or”, luego vamos a encajar los dos bloque de comparación dentro del bloque “or” en el espacio que dice “True”.
  
- 
+ ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2017.png)
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2018.png)
 
 Con estos bloques vamos a decir que “si” la posición de la pelota en “Y” es mayor al alto de la pantalla cambio la dirección de la misma “o” si por el contrario la posición de la pelota es menor que 0 también cambien la dirección, lo que estamos diciendo aquí al usar el condicional “or” es que sin importar cualquiera de las dos condiciones la tarea dentro del bloque “if” se va realizar, luego vamos a arrastrar el bloque ovalado que acabamos de crear en el espacio que dice “true” del “If” de la siguiente manera.
  
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2019.png)
+
  Posteriormente arrastramos la variable “posiciónPelotaY” y la ubicamos en el primer espacio, cambiamos el signo a “mayor que” “>”  y arrastramos la variable “alto” a la siguiente posición, y después del “or”  vamos a ubicar otra vez la variable “posicionPelotaY” y cambiamos el operador “menor que” “<” y finalmente dejamos en el ultimo espacio el “0” como esta, este bloque debe quedar de la siguiente manera.
  
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2020.png)
+
 Y finalmente a este bloque “if” le tenemos que dar la orden a la pelota que cambie de dirección, para ello vamos a ubicar nuestro bloque azul rectangular con la variable “velocidadPelotaY” dentro del bloque “If” y colocaremos el bloque ovalado de operación de azul oscuro dentro del bloque de variable, al cual le vamos a asignar la multiplicación “*” y posteriormente la variable “velocidadPelota” en este punto el bloque “If” debería verse de esta forma.
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2021.png)
  
 Posteriormente llamamos la función “evaluarGolpe” en la función “draw” que desarrollamos anteriormente.
  
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2022.png)
 
 El resultado completo del código es el siguiente:
 
  
-
- 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2023.png)
+ ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2024.png)
 
 Luego de tener el código como se ve en la imagen puedes ejecutarlo y veras que como la pelota rebota en la pared superior e inferior de la siguiente manera.
 
- 
+ ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2025.png)
 
 2.3 Puntaje y reinicio de juego
 
@@ -774,20 +787,21 @@ Cuando juegas fútbol en el colegio o con tus amigos, y siempre que alguien marc
 
 Para esto lo primero que vamos a hacer es crear dos variables nuevas que van almacenar los puntos de cada jugador “puntosJugador1” y “puntosJugador2” con un valor inicial de 0.
 
- 
+ ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2026.png)
 
 
 Después de declarar las variables de puntos de jugador 1 y 2 vamos a determinar la función “reiniciarPosicionPelota” para llamarla posteriormente en una función que también vamos a crear que se va llamar “evaluarPuntos” con el bloque “def”. La idea es que cuando se anote un punto y se lleve la contabilidad de las anotaciones llamemos la función “reiniciarPosicionPelota” y esta se ejecute en el mismo momento, estas funciones van a ser como el arbitro del partido de futbol que suma la anotación y lleva el balón al centro de la cancha, para esto traemos de nuevo el bloque “def” y lo nombramos “reiniciarPposicionPelota”.
 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2027.png)
 
 
 En este punto volvemos a declarar globales las variables “velocidadPelotaX”, “velocidadPelotaY”, “posicionPelotaX” y “posicionPelotaY”. Posteriormente determinamos dichas variables, las primera son “velocidadPelotaX” y “velocidadPelotaY” y hacemos el mismo proceso que hicimos en “setup” dando valores random entre 3 y 10, y para las variables de posición de la pelota en “X” y “Y”  le asignaremos las coordenadas del centro del tablero, para ello nos ayudamos del bloque de operación en la pestaña de matemáticas y dividimos las constante “ancho” para la posición “X” en 2 y de la misma forma la constante “alto” para la posición “Y” en 2, esta operación nos ubicara la bola en el centro del campo.
 
- 
+ ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2028.png)
 
 Ya con nuestra función “reiniciarPosiciondePelota” la cual reinicia la ubicación y velocidad de la pelota vamos a determinar la función “evaluarPuntos” cuya función es llevar el conteo de anotaciones de 1 en 1, para ello lo primero que vamos a hacer es declarar como globales las variables “puntosJugador1” y “puntosJugador2” que como explicábamos anteriormente es donde vamos a guardar el puntaje de cada jugador
 
- 
+ ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2030.png)
 
 Posteriormente esta función va a llevar dos bloques condicionales “if” que en este caso vamos a usar para determinar el conteo de puntos del jugador 2 y “elif” que se utilizara para determinar el conteo de puntos del jugador 1. Para esto vamos a traer nuestro bloque “if”, y para la condición vamos arrastrar el bloque ovalado de comparación y lo colocaremos en el espacio en blanco que dice “True” en la primera posición colocamos la variable “posicionPelotaX” el operador “menor que” “<” y el valor de -10, aquí le estamos diciendo a la máquina que “si” la posición de la pelota en “X” es de  -10 (quiere decir afuera del rectángulo a la izquierda) realice la tarea del “if” que será sumar un punto al jugador 2 ósea sumar 1 a la variable “puntosJugador2” aquí llamamos la función que acabamos de construir “reiniciarPosicionPelota” para que la posición de la bola reinicie.
 
