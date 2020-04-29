@@ -228,7 +228,7 @@ Ahora que ya tenemos nuestros bloques ordenados vamos a hacer un pequeño cambio
 
 Continuando con el ejemplo, lo único que falta es añadirle una condición al bloque “if”, en este caso debes comparar el estado del botón que está guardado en la variable “estadoBoton” del bloque ovalado con 1 usando el símbolo” ==”, de esta manera cuando “estadoBoton” sea 1 (si oprimo el Botón), la condición será verdadera el led se enciende, y cuando “estadoBoton” sea 0 (no oprimo el botón), la condición será falsa y el led estará apagado.
 
-! [if_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_8.png)
+![if_8](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/if_8.png)
 	
 Por último, debes colocar el bloque condición en el bloque if, esto lo puedes hacer fácilmente arrastrando un bloque dentro de otro, y dentro de este bloque arrastramos el bloque rojo de led, con el estado "on" si prendido. Si seguiste los pasos adecuadamente, este será el resultado:
 	
@@ -480,8 +480,7 @@ Al inicio se crea el elemento “cámara”, que es un objeto PiCamera(), que es
 
 también buscaremos el bloque "camara. resolution” encargado de la nitidez de la imagen, y le daremos un valor de resolución de 320,240 estos últimos serán los argumentos.
 
-
-! [](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f1.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/f1.png)
 
 Escalón 7
 
@@ -860,7 +859,6 @@ En el bloque “draw” se añaden los llamados de las funciones para evaluar lo
 
 Demos un vistazo que tanto has construido
 
-Foto43,44,45,46,4748
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/44.png)
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/45.png)
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/46.png)
@@ -884,12 +882,13 @@ Para esto debemos modificar la variable “posiciónjugador2” dentro de la fun
 
 Muy bien ya tenemos un jugador, puedes probar e ir mirando y hasta jugando pues el objetivo es que la pelota no pase, ¡tú eres el arquero! Recuerda que, para mover el jugador, lo haces con el mouse.
 
-https://github.com/LabK3OS/Proyectos/blob/master/imagenes/53.png
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/53.png)
 
-Creemos un segundo jugador
+Creemos un segundo jugador:
+
 Este jugador es similar al que creamos anteriormente, tal vez te preguntes, ¿cómo lo puedes hacer mover?, bueno pues el movimiento de este jugador será por el sensor de distancia por ultrasonido, así que alista tus componentes electrónicos (sensor, portoboard)
 
-Foto del sensor (esquemático)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/Esquematico%20sensor.jpeg)
 
 Es hora de llamar a la librería “import gpiozero” para activar las salidas y entradas de tu k3os, traemos la variable “posicionjugador1”, también el bloque correspondiente al objeto “sensor de distancia por ultrasonido” (HC-SR04) los argumentos vienen siendo los números de los pines al que ira conectado.
 
