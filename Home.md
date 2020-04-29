@@ -636,20 +636,20 @@ Por último, retornaremos el contenido de la variable “ name “.
 
 
 
-Proyecto 2, PONG 
+PONG:
 
 
-Seguro que has jugado millones de veces a este singular juego, bastante parecido al tenis o al ping pong donde tienes que golpear la bola con una pequeña barra. 
+Seguro que has jugado millones de veces este singular juego, bastante parecido al tennis o al ping pong donde tienes que golpear la bola con una pequeña barra. 
 
-¿Qué tal si creamos nuestro propio videojuego? Seguramente en algún momento hemos pensado esto, ¡llego el momento! Las siguientes líneas van dedicadas a la creación del videojuego pong, conoceremos como crear una interfaz gráfica, controlar por el mouse con un jugador y un sensor de distancia por ultrasonido para otro jugador, un movimiento de un personaje en un videojuego y mucho más. ¡Que gane el mejor!
+¿Qué tal si creamos nuestro propio videojuego? Seguramente en algún momento hemos pensado esto, ¡llego el momento! Las siguientes líneas van dedicadas a la creación del videojuego pong, conoceremos como crear una interfaz gráfica, controlar los jugadores por el mouse de tu K3OS y un sensor de distancia por ultrasonido para otro jugador, el movimiento de una figura en un videojuego y mucho más. 
 
 
 
 1-	Creación de la interfaz gráfica:
 
 Tu programa Edublocks cuenta con una herramienta llamada Processing, esta herramienta es la encargada de hacer la interfaz gráfica de los proyectos que realices, en este caso será el pong.
-Una interfaz gráfica es la encargada de mostrarnos una pantalla en la cual podemos interactuar, es similar a la de una aplicación del celular, cuando entramos a alguna cambiamos de interfaz para poder hacer uso de ella. 
-Processing cuenta con una estructura para su uso, en la barra de herramientas de Edublocks encontraras una pestaña llamada Processing, de ella traerás el bloque “import processing” de tono fucsia, ya lo sabes esto para poder traer todas sus librerías, enseguida el bloque “def” en el espacio en blanco ira la función “setup” este realizara las tareas, ellas son las que irán dentro de este bloque, 1 sola vez. Enseguida ira otro bloque “def” y en su espacio en blanco anotaremos la función “draw” este a diferencia de “setup”, realizará las tareas que lleve en su interior más de 1 vez. Si ya has interactuado con pronto arduino conoces la estructura, vendría siendo “void setup” a lo que en Processing en “def setup”, “void loop” a lo que es “def draw”, adicional a ello en la pestaña de Processing, hay un bloque llamado RUN, este es muy importante ya que debe ir al finalizar el código para que se pueda ver la interfaz, su trabajo es llamar las funciones setup, y draw.
+Una interfaz gráfica es la encargada de mostrarnos una pantalla en la cual podemos interactuar, es similar a la de una aplicación del celular, cuando entramos a una aplicación  cambiamos de interfaz para poder hacer uso de ella. 
+Processing cuenta con una estructura para su uso, en la barra de herramientas de Edublocks encontraras una pestaña llamada Processing, de ella traerás el bloque “import processing” de tono fucsia, ya lo sabes esto para poder traer todas sus librerías, enseguida el bloque “def” en el espacio en blanco va la función “setup” este realizara las tareas, ellas son las que van dentro de este bloque, 1 sola vez. Enseguida encajamos otro bloque “def” y en su espacio en blanco anotaremos la función “draw” este a diferencia de “setup”, realizará las tareas que lleve en su interior más de 1 vez. Si ya has interactuado con arduino, conoces su estructura, vendría siendo “void setup” a lo que en Processing en “def setup”, “void loop” a lo que es “def draw”, adicional a ello en la pestaña de Processing, hay un bloque llamado RUN, este es muy importante ya que debe ir al finalizar el código para que se pueda ver la interfaz, su trabajo es llamar las funciones setup, y draw.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto1.png)
 
@@ -659,8 +659,7 @@ Processing cuenta con una estructura para su uso, en la barra de herramientas de
 Las coordenadas se utilizan para facilitar la localización de los elementos de un plano o de un mapa, en el vídeo juego pong se utilizan para dar las ubicaciones de los objetos que vamos a recrear. Veamos una imagen de como son las coordenadas que vamos a usar.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%202.png)
-
-1.2	 
+	 
 
 La interfaz como bien nos damos cuenta cuando abrimos una aplicación, tiene un tamaño este con el fin de no salirse de las dimensiones de la pantalla, lo que haremos en seguida es crear un tamaño para la interfaz y que nuestro pong luzca muy bien, este será de 600(horizontal)*400(vertical), este valor lo puedes modificar si deseas que tu interfaz sea más grande o más pequeña.
 
@@ -684,7 +683,7 @@ Crear un videojuego es divertido, y también le puedes dar un toque de tu person
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%206.png)
 
-Bien continuemos con el bloque “def draw” dentro de este bloque ira el fondo de la ventana de la interfaz que será 0 ya que deseamos que este fondo sea negro para una mejor visualización, este bloque se llama “background” y hace parte de la pestaña “processing”.
+Bien continuemos con el bloque “def draw” dentro de este bloque estara el fondo de la ventana de la interfaz que será 0 ya que deseamos que este fondo sea negro para una mejor visualización, este bloque se llama “background” y hace parte de la pestaña “processing”.
 Ahora grafiquemos nuestra pelota, con el bloque “elipse” no te preocupes tu pelota será redonda solo que con este bloque podemos crear círculos y elipses, tiene 3 argumentos, el primero será la “posición” que también es un bloque de la pestaña “processing” en este bloque van las coordenadas “posicionPelotaX” y “posicionPelotaY” estas coordenadas serán el centro de la elipse. y los otros 2 argumentos “20.20” son el tamaño de la elipse son iguales para que su resultado sea un circulo.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%207.png)
@@ -699,7 +698,7 @@ Y si ejecutas tu programa encontraras tu interfaz de tono negro y la pelota de t
  
 Muy bien, ya aprendiste a crear interfaz gráfica, figuras, colores, tamaños y posiciones, puedes jugar con esto. – cambia el tamaño de la interfaz – cambia el color de la interfaz y de la pelota – crea tu pelota de forma elíptica, cambiando sus valores- cambia la posición de la pelota, modificando los valores en sus coordenadas. 
 
-2.1 movimiento de pelota
+- Movimiento de pelota
 
 Es probable que haciendo lo anterior, notaste que para que tu pelota tenga movimiento es necesario cambiar los valores de las variables de posición de pelota.
 
@@ -737,7 +736,8 @@ Si ejecutas tu programa el resultado será que la pelota se mueve en la direcci�
 
 Bien ahora si deseas ver lo que está pasando puedes quitar el bloque de tu fondo “background” y todo cobrara más sentido, también puedes cambiar la velocidad modificando sus mínimos y máximos.
 
-2.2 Rebote con paredes 
+- Rebote con paredes
+
 Bueno, ahora que ya le hemos dado movimiento a la pelota el siguiente paso en el desarrollo de nuestro videojuego es lograr que la pelota rebote cuando llegue a las paredes horizontales (la pared de arriba y la de debajo de la pantalla que creamos al principio), ya que como te podrás haber dado cuenta antes, la bola en este punto no tiene restricciones de movimiento. Para ello vamos a crear una función que modifique la velocidad de la bola en la coordenada Y (vertical).
 
 Lo primero para crear la función, es arrastrar un nuevo bloque “def” que estará ubicado después de la declaración de variables (bloques azules) y antes del “setup”, esto lo hacemos así para asegurarnos que las restricciones estén creadas antes de empezar a jugar, es como saber las reglas de un juego antes de jugar. Y en el cual vamos a colocar en el primer espacio en blanco “evaluarGolpe” y en el segundo espacio en blanco de este bloque el que tiene los paréntesis lo vamos a dejar en blanco. 
@@ -758,7 +758,7 @@ Con estos bloques vamos a decir que “si” la posición de la pelota en “Y�
  
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2019.png)
 
- Posteriormente arrastramos la variable “posiciónPelotaY” y la ubicamos en el primer espacio, cambiamos el signo a “mayor que” “>”  y arrastramos la variable “alto” a la siguiente posición, y después del “or”  vamos a ubicar otra vez la variable “posicionPelotaY” y cambiamos el operador “menor que” “<” y finalmente dejamos en el ultimo espacio el “0” como esta, este bloque debe quedar de la siguiente manera.
+Arrastramos la variable “posiciónPelotaY” y la ubicamos en el primer espacio, cambiamos el signo a “mayor que” “>”  y arrastramos la variable “alto” a la siguiente posición, y después del “or”  vamos a ubicar otra vez la variable “posicionPelotaY” y cambiamos el operador “menor que” “<” y finalmente dejamos en el ultimo espacio el “0” como esta, este bloque debe quedar de la siguiente manera.
  
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2020.png)
 
@@ -766,7 +766,7 @@ Y finalmente a este bloque “if” le tenemos que dar la orden a la pelota que 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2021.png)
  
-Posteriormente llamamos la función “evaluarGolpe” en la función “draw” que desarrollamos anteriormente.
+Llamamos la función “evaluarGolpe” en la función “draw” que desarrollamos anteriormente.
  
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2022.png)
 
@@ -780,7 +780,7 @@ Luego de tener el código como se ve en la imagen puedes ejecutarlo y veras que 
 
  ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2025.png)
 
-2.3 Puntaje y reinicio de juego
+- Puntaje y reinicio de juego
 
 Cuando juegas fútbol en el colegio o con tus amigos, y siempre que alguien marca un ¡gooooool! se anota un punto mas en el marcador y en este punto después de la celebración el balón vuelve al centro del campo y el juego se reinicia, y es exactamente esto lo que vamos a hacer en esta sección cada ves que la pelota cruce uno de las paredes laterales (izquierda y derecha) se hace un conteo de puntos y la pelota reinicia la velocidad y posición, para empezar un nuevo round.
 
@@ -802,7 +802,7 @@ Ya con nuestra función “reiniciarPosiciondePelota” la cual reinicia la ubic
 
  ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2030.png)
 
-Posteriormente esta función va a llevar dos bloques condicionales “if” que en este caso vamos a usar para determinar el conteo de puntos del jugador 2 y “elif” que se utilizara para determinar el conteo de puntos del jugador 1. Para esto vamos a traer nuestro bloque “if”, y para la condición vamos arrastrar el bloque ovalado de comparación y lo colocaremos en el espacio en blanco que dice “True” en la primera posición colocamos la variable “posicionPelotaX” el operador “menor que” “<” y el valor de -10, aquí le estamos diciendo a la máquina que “si” la posición de la pelota en “X” es de  -10 (quiere decir afuera del rectángulo a la izquierda) realice la tarea del “if” que será sumar un punto al jugador 2 ósea sumar 1 a la variable “puntosJugador2” aquí llamamos la función que acabamos de construir “reiniciarPosicionPelota” para que la posición de la bola reinicie.
+Esta función va a llevar dos bloques condicionales “if” que en este caso vamos a usar para determinar el conteo de puntos del jugador 2 y “elif” que se utilizara para determinar el conteo de puntos del jugador 1. Para esto vamos a traer nuestro bloque “if”, y para la condición vamos arrastrar el bloque ovalado de comparación y lo colocaremos en el espacio en blanco que dice “True” en la primera posición colocamos la variable “posicionPelotaX” el operador “menor que” “<” y el valor de -10, aquí le estamos diciendo a la máquina que “si” la posición de la pelota en “X” es de  -10 (quiere decir afuera del rectángulo a la izquierda) realice la tarea del “if” que será sumar un punto al jugador 2 ósea sumar 1 a la variable “puntosJugador2” aquí llamamos la función que acabamos de construir “reiniciarPosicionPelota” para que la posición de la bola reinicie.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2031.png)
  
@@ -825,7 +825,7 @@ El resultado de nuestro código en este punto será el siguiente
 Al ejecutar el programa, se debe observar que la pelota se mueve y rebota en las paredes de arriba y abajo, y cada vez que la pelota sobrepasa las paredes laterales, la pelota reaparecerá en el medio y volverá a moverse.
 
 
-	Primer jugador
+-Primer jugador
 
 Ya está la cancha lista, el balón preparado, que venga el primer jugador, este jugador también debemos prepararlo y asignarle movimientos este será un rectángulo donde la pelota rebotara, como cuando el arquero logra tapar el balón y evitar un gol.
 Dado que la pelota siempre se mueve a la derecha cuando el juego comienza, se desarrolla el rectángulo móvil del jugador 2 al cual le corresponde la derecha.
@@ -833,7 +833,7 @@ Creemos una variable para el tamaño de los jugadores es decir un rectángulo ve
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2038.png)
 
-Ahora creamos una función “dibujar jugadores” con el bloque “def” dentro de asignaremos el bloque “rect” que se usa para dibujar un rectángulo dentro del ira el bloque de argumento “posición” con las coordenadas del centro del rectángulo, mitad del tamaño horizontal y mitad del vertical. 5 fue el tamaño escogido, es decir un ancho de 10 y un alto de 2 veces el valor de la variable de tamaño del rectángulo, y el rectángulo se ubica en la coordenada ancho-5, posicionJugador2. De esta manera el bloque se ubica en el extremo derecho de la ventana 
+Ahora creamos una función “dibujar jugadores” con el bloque “def” dentro de asignaremos el bloque “rect” que se usa para dibujar un rectángulo dentro del llevara el bloque de argumento “posición” con las coordenadas del centro del rectángulo, mitad del tamaño horizontal y mitad del vertical. 5 fue el tamaño escogido, es decir un ancho de 10 y un alto de 2 veces el valor de la variable de tamaño del rectángulo, y el rectángulo se ubica en la coordenada ancho-5, posicionJugador2. De esta manera el bloque se ubica en el extremo derecho de la ventana 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2039.png)
 
@@ -871,7 +871,7 @@ Al ejecutar el programa, el resultado debería ser como el que se muestra en la 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/50.png)
 
--	Movimiento por mouse
+-Movimiento por mouse
 
 Esto es muy divertido pues uno de los jugadores de pong que estas creando se moverá con el movimiento del mouse de tu k3os, claro también lo puedes hacer con un sensor.
 
@@ -890,7 +890,7 @@ Este jugador es similar al que creamos anteriormente, tal vez te preguntes, ¿c�
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/Esquematico%20sensor.jpeg)
 
-Es hora de llamar a la librería “import gpiozero” para activar las salidas y entradas de tu k3os, traemos la variable “posicionjugador1”, también el bloque correspondiente al objeto “sensor de distancia por ultrasonido” (HC-SR04) los argumentos vienen siendo los números de los pines al que ira conectado.
+Es hora de llamar a la librería “import gpiozero” para activar las salidas y entradas de tu k3os, traemos la variable “posicionjugador1”, también el bloque correspondiente al objeto “sensor de distancia por ultrasonido” (HC-SR04) los argumentos vienen siendo los números de los pines al que estará conectado.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/54.png)
 
@@ -935,8 +935,9 @@ Qué tal si colocamos marcadores del juego.
 ¡Y mejor aún!!  SONIDO.
 
 
-1.2.	Texto puntaje
-Para añadir texto para mostrar el puntaje de cada jugador, solo es necesario añadir 3 bloques. El primero, es el bloque “textico”, este bloque hace parte de la pestaña” processing”, ya que el texto ira en esta interfaz, su tamaño será de 20, esto lo puedes ajustar a tu gusto. Este bloque va dentro de la función “setup” ya que no es necesario modificarlo.
+- Texto puntaje
+
+Para añadir texto para mostrar el puntaje de cada jugador, solo es necesario añadir 3 bloques. El primero, es el bloque “textico”, este bloque hace parte de la pestaña” processing”, ya que el texto se va a ver en esta interfaz, su tamaño será de 20, esto lo puedes ajustar a tu gusto. Este bloque va dentro de la función “setup” ya que no es necesario modificarlo.
 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/65.png)
@@ -953,7 +954,7 @@ Veamos los textos clic en ejecutar: El resultado algo similar a la imagen.
 
 Puedes cambiar el texto, modificar sus colores y su tamaño y dejarlos en la ubicación que te guste más, el color del texto lo modificas con el bloque “fill” el que usamos para darle color a las figuras.
 
-1.3.	Audio
+-Audio
 
 Nos encanta ese sonido envolvente digno de los videojuegos, Recuerdas que en la barra de herramientas hay una pestaña llamada “SonicPi” veamos que debemos saber para su uso.
 
@@ -1022,7 +1023,7 @@ El resultado con el programa completo es el siguiente:
 Cambia el sonido seleccionado, explora los nombres de las pistas e instrumentos que SonicPi trae para ti.
 
 
-REINICIO DEL JUEGO Y TEXTO GANADOR 
+-Reinicio del juego y texto final
 
 Bueno y como en todos los videojuegos siempre sale un texto de ganador pues este no será la excepción, también un tiempo corto que será de 3 segundos y luego el juego inicie de nuevo, traeremos la librería “import time” y creamos una variable “reiniciarJuego”, con valor inicial 0.
 
@@ -1057,7 +1058,7 @@ Al ejecutar el programa, el resultado debería ser algo similar a la siguiente i
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/90.png)
 
-Felicidades, has logrado crear un juego pong, con sonido, y visualización.
+Felicidades, has logrado crear un juego pong, con sonido, y visualización.¡Que gane el mejor!
 
 
 
