@@ -1008,12 +1008,17 @@ El último paso es encapsular la ejecución de “Processing” en una multitare
 Con las funciones ya declaradas, se crean los hilos, colocando los nombres de las respectivas funciones, y a continuación se inician los dos hilos.
 
 
-Foto 72
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/74.png)
 
 El resultado con el programa completo es el siguiente:
 
 
-Foto 73,74,75,76,77,78
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/75.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/76.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/77.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/78.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/79.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/80.png)
 
 Cambia el sonido seleccionado, explora los nombres de las pistas e instrumentos que SonicPi trae para ti.
 
@@ -1022,13 +1027,13 @@ REINICIO DEL JUEGO Y TEXTO GANADOR
 
 Bueno y como en todos los videojuegos siempre sale un texto de ganador pues este no será la excepción, también un tiempo corto que será de 3 segundos y luego el juego inicie de nuevo, traeremos la librería “import time” y creamos una variable “reiniciarJuego”, con valor inicial 0.
 
-Foto 79
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/81.png)
 
 Dentro de la función “def” “evaluarPuntos” se hace global la variable “reiniciaJuego”, e imprimir un texto de quien gana el juego con los bloques “text” en un punto relativamente central en la ventana, en caso de que alguno de los jugadores, alcance un puntaje mayor a 4 puntos.
 
-…………
 
-Foto 80
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/82.png)
 
 en la función “draw”, se añaden un par de bloques “if”,” else”. Su objetivo es evaluar si la variable “reiniciarJuego” tiene como valor 1, si es el caso el programa espera durante 3 segundos, con el fin de dar tiempo al texto de jugador ganador, y se reinician tanto los puntos, como la variable de reiniciar, en caso de que no se cumpla la condición, se dibuja la pelota en la ventana.
 
@@ -1037,16 +1042,21 @@ se hace global la variable “reiniciarJuego”, y se reordenan las funciones, d
 Si las funciones quedan en otro orden, no se mostrará el jugador ganador en la ventana pues el programa primero esperaría 3 segundos y luego imprimiría el mensaje, para que en menos de un segundo desaparezca.
 
 
-Foto 81
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/83.png)
 
 El programa terminado, se ve de esta manera:
 
-Foto 82-87
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/84.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/85.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/86.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/87.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/88.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/89.png)
+
 
 Al ejecutar el programa, el resultado debería ser algo similar a la siguiente imagen:
 
-
-Foto 88
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/90.png)
 
 Felicidades, has logrado crear un juego pong, con sonido, y visualización.
 
