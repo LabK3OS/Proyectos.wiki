@@ -198,9 +198,11 @@ Sé que tienes curiosidad de su funcionamiento, pues bien, veamos algo de las co
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm.png)
 
 ### Uso de matriz de led
-## 5. Bloques condicionales: 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_matriz.png)
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm2.png)
+
+## 5. Bloques condicionales: 
+
 
 
 
