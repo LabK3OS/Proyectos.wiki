@@ -831,46 +831,60 @@ Al ejecutar el programa, se debe observar que la pelota se mueve y rebota en las
 Ya está la cancha lista, el balón preparado, que venga el primer jugador, este jugador también debemos prepararlo y asignarle movimientos este será un rectángulo donde la pelota rebotara, como cuando el arquero logra tapar el balón y evitar un gol.
 Dado que la pelota siempre se mueve a la derecha cuando el juego comienza, se desarrolla el rectángulo móvil del jugador 2 al cual le corresponde la derecha.
 Creemos una variable para el tamaño de los jugadores es decir un rectángulo vertical, y asignemos un valor de inicio (75), este valor lo puedes cambiar, y es la mitad de la altura del rectángulo. También creamos una variable de posición para el jugador 2, es para la coordenada en “y” del rectángulo.
-Foto 37
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2038.png)
+
 Ahora creamos una función “dibujar jugadores” con el bloque “def” dentro de asignaremos el bloque “rect” que se usa para dibujar un rectángulo dentro del ira el bloque de argumento “posición” con las coordenadas del centro del rectángulo, mitad del tamaño horizontal y mitad del vertical. 5 fue el tamaño escogido, es decir un ancho de 10 y un alto de 2 veces el valor de la variable de tamaño del rectángulo, y el rectángulo se ubica en la coordenada ancho-5, posicionJugador2. De esta manera el bloque se ubica en el extremo derecho de la ventana 
-Foto 38
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2039.png)
 
 Recuerdas la función “evaluarGolpe” bueno ahora dentro de esta ira un nuevo bloque “if”. Si la pelota se encuentra en el rango adecuado de coordenadas, se modificará su velocidad multiplicándola por -1. Para esto usamos el bloque if dentro de otro para poder evaluar 3condiciones.
-Foto 39
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2040.png)
 
 El bloque “if” que notas como más grande, se ejecuta si la coordenada “x” (horizontal) de la pelota es mayor al ancho de la pantalla menos 15, este número”15 “hace referencia la numero de pixeles, que a la izquierda del límite derecho de la pantalla. 
 
 Dentro del bloque se evalúan otras dos condiciones, por un lado, se evalúa que la coordenada en “y” de la pelota, sea menor a la coordenada en “y” del borde superior del rectángulo del jugador 2, y cuando la coordenada es mayor a la coordenada del borde inferior del rectángulo
 
 
-Foto 40
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2041.png)
+
 Si las 3 condiciones se cumplen quiere decir que la pelota está enfrente al jugador 2, es necesario que rebote su velocidad en “x” se multiplicara -1, para que la pelota cambie su dirección. Como cuando saltamos en un trampolín, tan pronto llegamos al caucho nuestro cuerpo se devuelve, el caucho actúa como la multiplicación -1.
 En el bloque “setup” añadimos un nuevo bloque “rectmode” que hace parte de la pestaña “processing” y tendrá como característica o argumento “RADIUS” y debe fijar las coordenadas del rectángulo justo en el centro.
-Foto 41
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/foto%2042.png)
 
 En el bloque “draw” se añaden los llamados de las funciones para evaluar los puntos, y los golpes de la pelota con el jugador 2.
 
-Foto 42
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/43.png)
 
 Demos un vistazo que tanto has construido
 
 Foto43,44,45,46,4748
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/44.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/45.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/46.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/47.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/48.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/49.png)
 
 
 Al ejecutar el programa, el resultado debería ser como el que se muestra en la imagen, y la pelota debe rebotar en el rectángulo del jugador 2. 
-Foto 49
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/50.png)
+
 -	Movimiento por mouse
 
 Esto es muy divertido pues uno de los jugadores de pong que estas creando se moverá con el movimiento del mouse de tu k3os, claro también lo puedes hacer con un sensor.
 
 Para esto debemos modificar la variable “posiciónjugador2” dentro de la función “def” “draw” recuerda que en esta lleva dentro todos los bloques que se repiten de tu código, la variable la volvemos global, enseguida traemos la variable en bloque rectangular y como contenido traemos de los bloques ovalados de la pestaña “processing” al bloque “mouse_y” que devuelve la coordenada en Y.  coordenada en “y” es la opción vertical, es por eso que en tu juego cuando muevas el mouse verticalmente, dará como respuesta el movimiento del jugador 2.
 
-Foto 50
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/51.png)
 
 
 Muy bien ya tenemos un jugador, puedes probar e ir mirando y hasta jugando pues el objetivo es que la pelota no pase, ¡tú eres el arquero! Recuerda que, para mover el jugador, lo haces con el mouse.
 
-Foto 51
+https://github.com/LabK3OS/Proyectos/blob/master/imagenes/53.png
 
 Creemos un segundo jugador
 Este jugador es similar al que creamos anteriormente, tal vez te preguntes, ¿cómo lo puedes hacer mover?, bueno pues el movimiento de este jugador será por el sensor de distancia por ultrasonido, así que alista tus componentes electrónicos (sensor, portoboard)
@@ -879,16 +893,16 @@ Foto del sensor (esquemático)
 
 Es hora de llamar a la librería “import gpiozero” para activar las salidas y entradas de tu k3os, traemos la variable “posicionjugador1”, también el bloque correspondiente al objeto “sensor de distancia por ultrasonido” (HC-SR04) los argumentos vienen siendo los números de los pines al que ira conectado.
 
-Foto 52
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/54.png)
 
 Recuerdas la función “evaluarGolpe” bueno completemos, es necesario revisar ahora donde va a golpear la pelota pues hay un nuevo jugador, ahora se evaluarán las condiciones de las coordenadas en “y”, y en x la coordenada de la pelota debe ser menor a 15, que es la mitad de la pantalla que le corresponde al jugador 1.
 
 
-Foto 53
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/55.png)
 
 También se completa la función para dibujar los jugadores, añadiendo un bloque “rect” para dibujar al jugador 1.
 
-Foto 54
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/56.png)
 
 
 Le asignamos una variable de “posicionJugador1” que es el valor actual del sensor, este sensor actúa de acuerdo a la distancia, es decir puedes acercar o alejar tu mano para mover la posición de este jugador, el valor actual del sensor es la distancia del objeto más cerca, su valor máximo será 1 y el mínimo 0. Por ende, se multiplica por el alto de la ventana para que esta sea la coordenada máxima. 
@@ -896,15 +910,21 @@ Le asignamos una variable de “posicionJugador1” que es el valor actual del s
 Esto va dentro de la función “draw”.
 
 
-Foto 55
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/57.png)
 
 El código completo del resultado es el siguiente:
 
-Foto 56,57,58,59,60,61
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/58.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/59.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/60.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/61.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/62.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/63.png)
+
 Si ejecutas tu código, veras todo lo que has avanzado:
 
 
-Foto 62
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/64.png)
 
 
 Lo lograste tienes un juego PONG creado por ti, le puedes hacer las modificaciones que desees, te dejare un par de ideas, que tal un obstáculo en el centro, o si cambiamos el sensor de distancia por una foto resistencia (LDR), o no está de más la puntación en un par de leds, o que tal una matriz de led, bueno esto es un par de ideas, seguro tienes muchas más.
