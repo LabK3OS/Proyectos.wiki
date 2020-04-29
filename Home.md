@@ -826,12 +826,211 @@ El resultado de nuestro código en este punto será el siguiente
 Al ejecutar el programa, se debe observar que la pelota se mueve y rebota en las paredes de arriba y abajo, y cada vez que la pelota sobrepasa las paredes laterales, la pelota reaparecerá en el medio y volverá a moverse.
 
 
+	Primer jugador
 
-2.2 rebote con las paredes 
+Ya está la cancha lista, el balón preparado, que venga el primer jugador, este jugador también debemos prepararlo y asignarle movimientos este será un rectángulo donde la pelota rebotara, como cuando el arquero logra tapar el balón y evitar un gol.
+Dado que la pelota siempre se mueve a la derecha cuando el juego comienza, se desarrolla el rectángulo móvil del jugador 2 al cual le corresponde la derecha.
+Creemos una variable para el tamaño de los jugadores es decir un rectángulo vertical, y asignemos un valor de inicio (75), este valor lo puedes cambiar, y es la mitad de la altura del rectángulo. También creamos una variable de posición para el jugador 2, es para la coordenada en “y” del rectángulo.
+Foto 37
+Ahora creamos una función “dibujar jugadores” con el bloque “def” dentro de asignaremos el bloque “rect” que se usa para dibujar un rectángulo dentro del ira el bloque de argumento “posición” con las coordenadas del centro del rectángulo, mitad del tamaño horizontal y mitad del vertical. 5 fue el tamaño escogido, es decir un ancho de 10 y un alto de 2 veces el valor de la variable de tamaño del rectángulo, y el rectángulo se ubica en la coordenada ancho-5, posicionJugador2. De esta manera el bloque se ubica en el extremo derecho de la ventana 
+Foto 38
 
-3-	Creación de primer ji
+Recuerdas la función “evaluarGolpe” bueno ahora dentro de esta ira un nuevo bloque “if”. Si la pelota se encuentra en el rango adecuado de coordenadas, se modificará su velocidad multiplicándola por -1. Para esto usamos el bloque if dentro de otro para poder evaluar 3condiciones.
+Foto 39
 
-4-	Creación de la segunda barra
+El bloque “if” que notas como más grande, se ejecuta si la coordenada “x” (horizontal) de la pelota es mayor al ancho de la pantalla menos 15, este número”15 “hace referencia la numero de pixeles, que a la izquierda del límite derecho de la pantalla. 
+
+Dentro del bloque se evalúan otras dos condiciones, por un lado, se evalúa que la coordenada en “y” de la pelota, sea menor a la coordenada en “y” del borde superior del rectángulo del jugador 2, y cuando la coordenada es mayor a la coordenada del borde inferior del rectángulo
+
+
+Foto 40
+Si las 3 condiciones se cumplen quiere decir que la pelota está enfrente al jugador 2, es necesario que rebote su velocidad en “x” se multiplicara -1, para que la pelota cambie su dirección. Como cuando saltamos en un trampolín, tan pronto llegamos al caucho nuestro cuerpo se devuelve, el caucho actúa como la multiplicación -1.
+En el bloque “setup” añadimos un nuevo bloque “rectmode” que hace parte de la pestaña “processing” y tendrá como característica o argumento “RADIUS” y debe fijar las coordenadas del rectángulo justo en el centro.
+Foto 41
+
+En el bloque “draw” se añaden los llamados de las funciones para evaluar los puntos, y los golpes de la pelota con el jugador 2.
+
+Foto 42
+
+Demos un vistazo que tanto has construido
+
+Foto43,44,45,46,4748
+
+
+Al ejecutar el programa, el resultado debería ser como el que se muestra en la imagen, y la pelota debe rebotar en el rectángulo del jugador 2. 
+Foto 49
+-	Movimiento por mouse
+
+Esto es muy divertido pues uno de los jugadores de pong que estas creando se moverá con el movimiento del mouse de tu k3os, claro también lo puedes hacer con un sensor.
+
+Para esto debemos modificar la variable “posiciónjugador2” dentro de la función “def” “draw” recuerda que en esta lleva dentro todos los bloques que se repiten de tu código, la variable la volvemos global, enseguida traemos la variable en bloque rectangular y como contenido traemos de los bloques ovalados de la pestaña “processing” al bloque “mouse_y” que devuelve la coordenada en Y.  coordenada en “y” es la opción vertical, es por eso que en tu juego cuando muevas el mouse verticalmente, dará como respuesta el movimiento del jugador 2.
+
+Foto 50
+
+
+Muy bien ya tenemos un jugador, puedes probar e ir mirando y hasta jugando pues el objetivo es que la pelota no pase, ¡tú eres el arquero! Recuerda que, para mover el jugador, lo haces con el mouse.
+
+Foto 51
+
+Creemos un segundo jugador
+Este jugador es similar al que creamos anteriormente, tal vez te preguntes, ¿cómo lo puedes hacer mover?, bueno pues el movimiento de este jugador será por el sensor de distancia por ultrasonido, así que alista tus componentes electrónicos (sensor, portoboard)
+
+Foto del sensor (esquemático)
+
+Es hora de llamar a la librería “import gpiozero” para activar las salidas y entradas de tu k3os, traemos la variable “posicionjugador1”, también el bloque correspondiente al objeto “sensor de distancia por ultrasonido” (HC-SR04) los argumentos vienen siendo los números de los pines al que ira conectado.
+
+Foto 52
+
+Recuerdas la función “evaluarGolpe” bueno completemos, es necesario revisar ahora donde va a golpear la pelota pues hay un nuevo jugador, ahora se evaluarán las condiciones de las coordenadas en “y”, y en x la coordenada de la pelota debe ser menor a 15, que es la mitad de la pantalla que le corresponde al jugador 1.
+
+
+Foto 53
+
+También se completa la función para dibujar los jugadores, añadiendo un bloque “rect” para dibujar al jugador 1.
+
+Foto 54
+
+
+Le asignamos una variable de “posicionJugador1” que es el valor actual del sensor, este sensor actúa de acuerdo a la distancia, es decir puedes acercar o alejar tu mano para mover la posición de este jugador, el valor actual del sensor es la distancia del objeto más cerca, su valor máximo será 1 y el mínimo 0. Por ende, se multiplica por el alto de la ventana para que esta sea la coordenada máxima. 
+
+Esto va dentro de la función “draw”.
+
+
+Foto 55
+
+El código completo del resultado es el siguiente:
+
+Foto 56,57,58,59,60,61
+Si ejecutas tu código, veras todo lo que has avanzado:
+
+
+Foto 62
+
+
+Lo lograste tienes un juego PONG creado por ti, le puedes hacer las modificaciones que desees, te dejare un par de ideas, que tal un obstáculo en el centro, o si cambiamos el sensor de distancia por una foto resistencia (LDR), o no está de más la puntación en un par de leds, o que tal una matriz de led, bueno esto es un par de ideas, seguro tienes muchas más.
+
+Aún tenemos más para ti, lo siguiente es opcional, pero esos detalles que nunca faltan y que nos encantan.
+
+Qué tal si colocamos marcadores del juego.
+
+¡Y mejor aún!!  SONIDO.
+
+
+1.2.	Texto puntaje
+Para añadir texto para mostrar el puntaje de cada jugador, solo es necesario añadir 3 bloques. El primero, es el bloque “textico”, este bloque hace parte de la pestaña” processing”, ya que el texto ira en esta interfaz, su tamaño será de 20, esto lo puedes ajustar a tu gusto. Este bloque va dentro de la función “setup” ya que no es necesario modificarlo.
+
+
+Foto 63
+
+El siguiente bloque será “text” esta ira dentro de la función “dibujarJugadores” uno para cada indicador de cada jugador. Y como argumentos irán el texto que se imprime, también las coordenadas esto usando el bloque “posición”, porque no queremos que se vea desordenado.
+Los textos serán “P1:” o “P2:”) seguido del puntaje del jugador. Este puntaje se debe convertir a texto mediante el bloque “str”, y luego ser sumado al texto anterior, el resultado de la suma corresponde al primer argumento del bloque.
+
+
+Foto 64
+
+Veamos los textos clic en ejecutar: El resultado algo similar a la imagen.
+
+Foto 65
+
+
+Puedes cambiar el texto, modificar sus colores y su tamaño y dejarlos en la ubicación que te guste más, el color del texto lo modificas con el bloque “fill” el que usamos para darle color a las figuras.
+
+1.3.	Audio
+
+Nos encanta ese sonido envolvente digno de los videojuegos, Recuerdas que en la barra de herramientas hay una pestaña llamada “SonicPi” veamos que debemos saber para su uso.
+
+Hilos: esto de “hilos” son los bloques de tono purpura, ellos son los encargados de que se puedan realizar multitareas, como que tu código cree interfaz al mismo tiempo, EL primer bloque El primer bloque, sirve para crear un hilo, su argumento es el nombre de la función a la que le corresponde el hilo, además se debe seleccionar un numero distintivo de 1 a 4 para ese hilo o tarea en particular.
+
+El segundo bloque tiene como funcionalidad, iniciar la ejecución del hilo seleccionado.
+
+
+
+FOTO 66
+
+
+esto al igual que muchas multitareas consumen rapidez de nuestro juego, de pronto en ocasiones nos detenemos de instalar videojuegos en nuestro celular ya que lo vuelve lento, bueno pues también pasa en el programa Edublocks, generando que la pelota se quede estática mientras se da el sonido. 
+
+A continuación, se presenta un ejemplo genérico de cómo se puede utilizar esta herramienta, para ejecutar dos funciones al mismo tiempo, una función llamada Tarea1 y otra llamada Tarea2.
+
+Primero se llama la libraría de Hilos, luego se declaran las dos funciones, a continuación, se crean dos hilos, el hilo 1 se asigna a la función “Tarea1”, y el hilo 2 se asigna a la función “Tarea2”, por último, se inician ambos hilos. De esta manera ambas funciones se ejecutarán al mismo tiempo.
+
+
+Foto 67
+Bien ya entendemos porque debemos usar “hilos” con “SonicPi”, al igual que processing sonicpi lo encuentras como programas externos a “edublocks”. Sin embargo, edublocks los combina para darte lo mejor en un solo programa, en edublocks, los encuentras como barra de herramientas con sus nombres correspondientes. Pará el funcionamiento correcto de “SonicPi” se debe iniciarlo y te recomendamos reiniciar K3OS e iniciar los dos programas en el orden adecuado.
+
+SonicPi puede ser controlado mediante los siguientes 4 bloques en su pestaña correspondiente. 
+
+Foto 68
+
+
+El bloque “sleep” sirve para esperar un tiempo en medio de la reproducción de sonido, es igual al bloque “time.sleep”, sin embargo, no requiere importar la librería time, solo requiere de la librería de “SonicPi”
+
+El bloque “use_synth” es utilizado para seleccionar el instrumento con el que se reproduce una nota usando el bloque “play”, hay una lista en la documentación de tu K3OS que contiene los diferentes instrumentos que se puedes seleccionar en “SonicPi”.
+
+
+El bloque “play" te sirve para reproducir una nota musical, la puedes ajustar colocando un numero en el primer argumento del bloque. Los demás argumentos son opcionales, y sirven para añadir efectos de sonido a la nota, si no quieres usar ningún efecto, puedes quitar el texto de los efectos y solo dejar el número de la nota como argumento
+
+El bloque “sample”, te sirve para reproducir una pista de sonido almacenada en SonicPi. A esta pista. se le pueden añadir distintos efectos, al igual que con el bloque “play”, en todo caso si no quieres ningún efecto, se puede dejar como único argumento el nombre del sonido.
+
+Veamos cómo podemos usar Sonic pi, tu puedes cambiar el instrumento o la pista de sonido y escoger el que te parezca adecuado.
+
+Foto 69
+
+SonicPi en tu videojuego, bien es hora de traer estos bloques a tu construcción de bloques, si volvemos al inicio a adicionar la librería “import SonicPi”, también “import hilos”, creamos una variable “reproducirGolpe” que será el indicador para reproducir el sonido, iniciando en 0.
+Foto 70
+
+Es hora de modificar la función “evaluarGolpe”, para que siempre que haya un rebote, se le asigne el valor de 1 a la variable “reproducirGolpe”, para esto es necesario convertirla en global y añadir el bloque de asignación al interior los dos últimos bloques “if”, como se muestra en la imagen. 
+
+
+
+Foto 71
+
+El último paso es encapsular la ejecución de “Processing” en una multitarea “hilo” e igual la de “SonicPi”. La imagen muestra que el bloque run, el cual es el que inicia la ejecución de “Processing”, se coloca dentro de la función “imagen”. Por otro lado, se crea la función “audio” y allí dentro, se hace global la variable de “reproducirGolpe”, luego la función entra en un bucle while infinito, donde se pregunta de forma constante si la variable tiene como valor 1, si es el caso, se reproduce un sonido y se le otorga el valor de 0 a la variable, para evitar que el sonido se repita. 
+Con las funciones ya declaradas, se crean los hilos, colocando los nombres de las respectivas funciones, y a continuación se inician los dos hilos.
+
+
+Foto 72
+
+El resultado con el programa completo es el siguiente:
+
+
+Foto 73,74,75,76,77,78
+
+Cambia el sonido seleccionado, explora los nombres de las pistas e instrumentos que SonicPi trae para ti.
+
+
+REINICIO DEL JUEGO Y TEXTO GANADOR 
+
+Bueno y como en todos los videojuegos siempre sale un texto de ganador pues este no será la excepción, también un tiempo corto que será de 3 segundos y luego el juego inicie de nuevo, traeremos la librería “import time” y creamos una variable “reiniciarJuego”, con valor inicial 0.
+
+Foto 79
+
+Dentro de la función “def” “evaluarPuntos” se hace global la variable “reiniciaJuego”, e imprimir un texto de quien gana el juego con los bloques “text” en un punto relativamente central en la ventana, en caso de que alguno de los jugadores, alcance un puntaje mayor a 4 puntos.
+
+…………
+
+Foto 80
+
+en la función “draw”, se añaden un par de bloques “if”,” else”. Su objetivo es evaluar si la variable “reiniciarJuego” tiene como valor 1, si es el caso el programa espera durante 3 segundos, con el fin de dar tiempo al texto de jugador ganador, y se reinician tanto los puntos, como la variable de reiniciar, en caso de que no se cumpla la condición, se dibuja la pelota en la ventana.
+
+se hace global la variable “reiniciarJuego”, y se reordenan las funciones, de tal manera que primero se reinicie el juego en caso de que la variable correspondiente lo indique, y luego se evalué la cantidad de puntos para revisar si se debe reiniciar, y mostrar el letrero del jugador ganador. Esto último es necesario, dado que los gráficos creados en “Processing”, se dan en la visualización, si la función “draw” termina de ejecutarse.
+
+Si las funciones quedan en otro orden, no se mostrará el jugador ganador en la ventana pues el programa primero esperaría 3 segundos y luego imprimiría el mensaje, para que en menos de un segundo desaparezca.
+
+
+Foto 81
+
+El programa terminado, se ve de esta manera:
+
+Foto 82-87
+
+Al ejecutar el programa, el resultado debería ser algo similar a la siguiente imagen:
+
+
+Foto 88
+
+Felicidades, has logrado crear un juego pong, con sonido, y visualización.
+
 
 
 
