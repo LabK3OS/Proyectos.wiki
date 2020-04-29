@@ -172,19 +172,19 @@ Edublocks en la pestaña gpiozero encontraras estas divisiones:
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_2.png)
 
-Entradas: 
+### Entradas: 
 
 En esta pestaña encontraras bloques como "botón" para encender o apagar alguna función que le has creado a tu código, (TCTRT5000) sensor infrarrojo, (D-SUN PIR) sensor de movimiento para saber cuándo algo o alguien o algo se acerca, (LDR) o foto-resistencia que varía su valor de acuerdo a la luz que incide en ella, (HC-SRO4) sensor ultrasonido son detectores de proximidad que detectan objetos en una distancia próxima a ellos, estos bloques cuentan al igual que la mayoría con un circulo blanco, donde tu escribes el pin al cual estará conectado, veamos que más contiene esta pestaña.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_3.png)
 
-Salidas:
+### Salidas:
 
 Estas serán las respuestas a las indicaciones que diste en las entradas como el sonido de la chicharra cuando timbran, o el encender un (led), porque presionaste un botón, (LED PWM) te servirá para controlar brillo de led por ciclos, (Buzzer) este es a lo que conocemos como chicharra, (Motor) y (Servomotor), al igual que los bloques de las entradas cuentan con el circulo blanco donde anotaras el pin, al que este está conectado.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_4.png)
  
-Extras:
+### Extras:
 
 Estos son adicionales que hemos querido agregar para que puedas crear más proyectos, encontraras temperatura CPU, bueno estos bloques son para leer la temperatura del procesador de la RaspberryPi, Tu K3os funciona gracias a esta tarjeta o también conocida como ordenador de dimensiones pequeñas, bloques (ADC SPI) con estos bloques puedes hacer cambios de análogo a digital, te has preguntado si el reloj de tu casa es análogo o digital, bueno pues si para leer la hora te guías por los minuteros y segunderos en forma de agujas largas este es análogo, o si tu lees la hora ejemplo 3:30pm este es digital, también como extra encuentras los bloques para controlar (Matriz de led SPI).
 
@@ -195,9 +195,12 @@ Estos son adicionales que hemos querido agregar para que puedas crear más proye
 Sé que tienes curiosidad de su funcionamiento, pues bien, veamos algo de las condiciones y Hagamos un ejemplo con entradas y salidas de tu k3OS.
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_led.png)
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_Bot.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm.png)
 
-### Ejemplo 2
+### Uso de matriz de led
 ## 5. Bloques condicionales: 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_matriz.png)
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm2.png)
 
 
 
