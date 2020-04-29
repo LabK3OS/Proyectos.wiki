@@ -940,18 +940,17 @@ Qué tal si colocamos marcadores del juego.
 Para añadir texto para mostrar el puntaje de cada jugador, solo es necesario añadir 3 bloques. El primero, es el bloque “textico”, este bloque hace parte de la pestaña” processing”, ya que el texto ira en esta interfaz, su tamaño será de 20, esto lo puedes ajustar a tu gusto. Este bloque va dentro de la función “setup” ya que no es necesario modificarlo.
 
 
-Foto 63
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/65.png)
 
 El siguiente bloque será “text” esta ira dentro de la función “dibujarJugadores” uno para cada indicador de cada jugador. Y como argumentos irán el texto que se imprime, también las coordenadas esto usando el bloque “posición”, porque no queremos que se vea desordenado.
 Los textos serán “P1:” o “P2:”) seguido del puntaje del jugador. Este puntaje se debe convertir a texto mediante el bloque “str”, y luego ser sumado al texto anterior, el resultado de la suma corresponde al primer argumento del bloque.
 
 
-Foto 64
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/66.png)
 
 Veamos los textos clic en ejecutar: El resultado algo similar a la imagen.
 
-Foto 65
-
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/67.png)
 
 Puedes cambiar el texto, modificar sus colores y su tamaño y dejarlos en la ubicación que te guste más, el color del texto lo modificas con el bloque “fill” el que usamos para darle color a las figuras.
 
@@ -965,7 +964,7 @@ El segundo bloque tiene como funcionalidad, iniciar la ejecución del hilo selec
 
 
 
-FOTO 66
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/68.png)
 
 
 esto al igual que muchas multitareas consumen rapidez de nuestro juego, de pronto en ocasiones nos detenemos de instalar videojuegos en nuestro celular ya que lo vuelve lento, bueno pues también pasa en el programa Edublocks, generando que la pelota se quede estática mientras se da el sonido. 
@@ -975,12 +974,13 @@ A continuación, se presenta un ejemplo genérico de cómo se puede utilizar est
 Primero se llama la libraría de Hilos, luego se declaran las dos funciones, a continuación, se crean dos hilos, el hilo 1 se asigna a la función “Tarea1”, y el hilo 2 se asigna a la función “Tarea2”, por último, se inician ambos hilos. De esta manera ambas funciones se ejecutarán al mismo tiempo.
 
 
-Foto 67
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/69.png)
+
 Bien ya entendemos porque debemos usar “hilos” con “SonicPi”, al igual que processing sonicpi lo encuentras como programas externos a “edublocks”. Sin embargo, edublocks los combina para darte lo mejor en un solo programa, en edublocks, los encuentras como barra de herramientas con sus nombres correspondientes. Pará el funcionamiento correcto de “SonicPi” se debe iniciarlo y te recomendamos reiniciar K3OS e iniciar los dos programas en el orden adecuado.
 
 SonicPi puede ser controlado mediante los siguientes 4 bloques en su pestaña correspondiente. 
 
-Foto 68
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/70.png)
 
 
 El bloque “sleep” sirve para esperar un tiempo en medio de la reproducción de sonido, es igual al bloque “time.sleep”, sin embargo, no requiere importar la librería time, solo requiere de la librería de “SonicPi”
@@ -994,16 +994,15 @@ El bloque “sample”, te sirve para reproducir una pista de sonido almacenada 
 
 Veamos cómo podemos usar Sonic pi, tu puedes cambiar el instrumento o la pista de sonido y escoger el que te parezca adecuado.
 
-Foto 69
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/71.png)
 
 SonicPi en tu videojuego, bien es hora de traer estos bloques a tu construcción de bloques, si volvemos al inicio a adicionar la librería “import SonicPi”, también “import hilos”, creamos una variable “reproducirGolpe” que será el indicador para reproducir el sonido, iniciando en 0.
-Foto 70
+
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/72.png)
 
 Es hora de modificar la función “evaluarGolpe”, para que siempre que haya un rebote, se le asigne el valor de 1 a la variable “reproducirGolpe”, para esto es necesario convertirla en global y añadir el bloque de asignación al interior los dos últimos bloques “if”, como se muestra en la imagen. 
 
-
-
-Foto 71
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/73.png)
 
 El último paso es encapsular la ejecución de “Processing” en una multitarea “hilo” e igual la de “SonicPi”. La imagen muestra que el bloque run, el cual es el que inicia la ejecución de “Processing”, se coloca dentro de la función “imagen”. Por otro lado, se crea la función “audio” y allí dentro, se hace global la variable de “reproducirGolpe”, luego la función entra en un bucle while infinito, donde se pregunta de forma constante si la variable tiene como valor 1, si es el caso, se reproduce un sonido y se le otorga el valor de 0 a la variable, para evitar que el sonido se repita. 
 Con las funciones ya declaradas, se crean los hilos, colocando los nombres de las respectivas funciones, y a continuación se inician los dos hilos.
