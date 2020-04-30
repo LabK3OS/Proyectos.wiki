@@ -410,8 +410,17 @@ A continuación hay un ejemplo que aclarar las posibles dudas que tengas.
 
 ![FUN_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/FUN_2.png)
 
+Al principio se crea una función llamada "Funcion1", esta tiene dos entradas que se almacenan en dos variables llamadas "a" y "b", luego la función retorna la suma de los dos números, es decir que la "Funcion1" es básicamente un calculadora de sumas, que tiene dos entradas, y una salida.
+
+Luego se crea una función llamada "Funcion2", que no tiene entradas, y tampoco tiene salidas, esta función solo ejecuta un procedimiento fijo, que es imprimir en consola la palabra "Hola".
+
+A continuación se ejecutan las funciones, es importante que estas hallan sido creadas antes de llamarlas. Se crea un bloque "while", que ejecuta el código en su interior de forma indefinida, a continuación se ejecuta la función "Funcion1", guardando su valor de retorno en la variable "x", con los argumentos 1 y 2, es decir que se le asigna a la variable "a" el 1, y a la variable "b", el 2. A continuación se imprime en consola el valor de la variable "x", y por ultimo, se ejecuta la función "Funcion2", que no ejecuta nada.
+
+Al ejecutar el código, se tendrá lo siguiente:
+
 ![FUN_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/FUN_4.png)
 
+Por ultimo es importante tener en cuenta que si quieres modificar una variable que fue creada previamente, dentro de una función, debes hacer la variable global usando el bloque global, y colocando en su interior las variables que quieras modificar.
 
 # Proyecto 1: Luces, CÁMARAS y acción.
 
