@@ -215,6 +215,8 @@ A continuación hay un ejemplo para que te hagas una idea de como utilizar este 
 
 ### Uso de matriz de led
 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm2CNX.png)
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_matriz.png)
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm2.png)
 
