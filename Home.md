@@ -382,8 +382,6 @@ Seguro notaste que en el bloque de condicionales de forma ovalada había más si
 
 Si observas el bloque, te darás cuenta de que puedes comparar dos valores que pueden ser variables, números o palabras con una serie de símbolos que tú puedes seleccionar. La siguiente tabla te muestra que valor te da el bloque de acuerdo con el símbolo que coloques:
 
-
-
 | Signo | Nombre | Condición |
 | :---: | :---: |------------- |
 | `==` | Igual	           | Verdadero si los dos valores a comparar son iguales, Falso si son diferentes  |
@@ -392,6 +390,15 @@ Si observas el bloque, te darás cuenta de que puedes comparar dos valores que p
 | `<=` | Menor o igual que | Verdadero si el primer valor es menor o igual al segundo, falso en otro caso  |
 | `> ` | Mayor que	   | Verdadero si el primer valor es mayor al segundo, falso en otro caso          |
 | `>=` | Mayor o igual que |  Verdadero si el primer valor es mayor o igual al segundo, falso en otro caso |
+
+# Funciones
+
+![FUN_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/FUN_0.png)
+
+![FUN_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/FUN_2.png)
+
+![FUN_4](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/FUN_4.png)
+
 
 # Proyecto 1: Luces, CÁMARAS y acción.
 
