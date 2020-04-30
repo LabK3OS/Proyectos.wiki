@@ -202,11 +202,14 @@ El led por ejemplo, tiene los siguientes bloques:
 
 Con el primer bloque se crea una variable llamada led, y se asigna el pin al que se conecta el led, y con el segundo bloque se puede encender o apagar el led.
 
-![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_Bot.png)
-
 En el caso de un dispositivo de entrada, como un botón por ejemplo, el primer bloque crea la variable y asigna el pin de conexión, el segundo bloque es circular, por lo tanto retorna un valor y debe ser almacenado en una variable, en general el segundo bloque de los dispositivos de entrada siempre es circular, pues es un valor que debe ser almacenado o utilizado de alguna manera. Con este bloque puedes obtener el estado del botón, 1 si esta oprimido, 0 si no lo esta.
 
-Afortunadamente Edublocks esta adaptado perfectamente para K3OS, por lo que si colocas el cursor encima de cualquiera de los bloques de gpiozero, podrás ver un mensaje que explica como funciona ese bloque en particular. 
+![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_Bot.png)
+
+
+En este punto es posible que estés imaginando que ahora debes recordar que hace cada bloque, y como utilizarlos, no te preocupes, Edublocks esta adaptado perfectamente para ser muy intuitivo, por lo que si colocas el cursor encima de cualquiera de los bloques de gpiozero, podrás ver un mensaje que explica que hace ese bloque en particular. 
+
+A continuación hay un ejemplo para que te hagas una idea de como utilizar este tipo de bloques. En general siempre debes importar la librería de gpiozero, con el bloque "import gpiozero", a continuación utilizar los bloques para crear los distintos dispositivos de entrada o salida que estés usando, seleccionando el pin de conexión correspondiente. A partir de allí, puedes leer el estado actual del sensor, en cualquier momento, y asignar un estado a un actuador, es decir leer la distancia en un sensor de distancia, o ajustar la velocidad de un motor por ejemplo. En este caso solo se guarda el estado del boton en una variable, y se enciende el led.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm.png)
 
