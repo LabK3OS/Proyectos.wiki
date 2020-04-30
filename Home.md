@@ -190,14 +190,28 @@ Estos son adicionales que hemos querido agregar para que puedas crear más proye
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/gi_5.png)
 
+Sé que tienes curiosidad sobre el funcionamiento de estos bloques, pues bien a continuación hay un par ejemplos para que puedas entenderlo fácilmente.
+
 ### Ejemplo 1
 
-Sé que tienes curiosidad de su funcionamiento, pues bien, veamos algo de las condiciones y Hagamos un ejemplo con entradas y salidas de tu k3OS.
+En este ejemplo, el propósito es leer el estado de un botón, y encender un led. Si exploras las diferentes pestañas de gpiozero, te darás cuenta que a cada dispositivo que puedes conectar, le corresponden 2 bloques, el primer bloque sirve configurar el dispositivo, asignando el pin o pines a los que se conecto el dispositivo, y el segundo bloque sirve para leer un dato en caso de que el dispositivo sea una entrada, o escribir un valor en caso que sea de salida.
+
+El led por ejemplo, tiene los siguientes bloques:
+ 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_led.png)
+
+Con el primer bloque se crea una variable llamada led, y se asigna el pin al que se conecta el led, y con el segundo bloque se puede encender o apagar el led.
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_Bot.png)
+
+En el caso de un dispositivo de entrada, como un botón por ejemplo, el primer bloque crea la variable y asigna el pin de conexión, el segundo bloque es circular, por lo tanto retorna un valor y debe ser almacenado en una variable, en general el segundo bloque de los dispositivos de entrada siempre es circular, pues es un valor que debe ser almacenado o utilizado de alguna manera. Con este bloque puedes obtener el estado del botón, 1 si esta oprimido, 0 si no lo esta.
+
+Afortunadamente Edublocks esta adaptado perfectamente para K3OS, por lo que si colocas el cursor encima de cualquiera de los bloques de gpiozero, podrás ver un mensaje que explica como funciona ese bloque en particular. 
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm.png)
 
 ### Uso de matriz de led
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_matriz.png)
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm2.png)
 
