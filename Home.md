@@ -192,7 +192,7 @@ Estos son adicionales que hemos querido agregar para que puedas crear más proye
 
 Sé que tienes curiosidad sobre el funcionamiento de estos bloques, pues bien a continuación hay un par ejemplos para que puedas entenderlo fácilmente.
 
-### Ejemplo 1
+### Ejemplo
 
 En este ejemplo, el propósito es leer el estado de un botón, y encender un led. Si exploras las diferentes pestañas de gpiozero, te darás cuenta que a cada dispositivo que puedes conectar, le corresponden 2 bloques, el primer bloque sirve configurar el dispositivo, asignando el pin o pines a los que se conecto el dispositivo, y el segundo bloque sirve para leer un dato en caso de que el dispositivo sea una entrada, o escribir un valor en caso que sea de salida.
 
@@ -213,11 +213,22 @@ A continuación hay un ejemplo para que te hagas una idea de como utilizar este 
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm.png)
 
+Por ultimo, recuerda que si quieres usar varios dispositivos al mismo tipo, debes asignar un nombre diferente a cada dispositivo, para ello crea una variable para cada dispositivo, y selecciona la variable correspondiente, en el menu desplegable de cada bloque.
+
 ### Uso de matriz de led
+
+A continuación, tienes un ejemplo de como utilizar uno de los dispositivos de la categoría extras, la matriz de leds. A diferencia de los dispositivos anteriores, que solo requieren uno o dos pines de conexión, y se pueden conectar a cualquier pin, la matriz de leds se comunica a través de un protocolo de comunicación llamado SPI, lo que significa que debes conectarlo obligatoriamente a los pines SPI, a continuación hay una imagen de referencia que te puede ayudar en el proceso de conexión.
 
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm2CNX.png)
 
+En las conexiones de tu K3OS, te daras cuenta, que hay una seccion que dice SPI, allí encontraras  dos pines llamados MOSI, dos llamados MISO, dos llamados SCLK, y un par con nombres diferentes llamados CS0 y CS1. Para conectar la matriz de leds, simplemente debes conectar el pin DIN de la matriz, a cualquiera de los pines MOSI, el pin CLK a SCLK, y el pin CS a CS0, y las conexiones de alimentación de 5v y GND, como en cualquier otro dispositivo.  
+
+Con la matriz conectada, encontraras en su pestaña respectiva, al igual que con los otros dispositivos, un bloque para crear una variable y configurar el dispositivo, que en este caso no tiene ningún parámetro de configuración, y un bloque para escribir el mensaje que se mostrara en la matriz.
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_matriz.png)
+
+Este dispositivo, tiene una particularidad, siempre que quieras utilizarlo, deberás utilizar una librería en particular, en vez de la libraría gpiozero, por lo que debes usar el bloque "import max7219". En la siguiente puedes observar un sencillo ejemplo con el que puedes probar la matriz de leds.
+
 ![](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/IO_ejm2.png)
 
 ## 5. Bloques condicionales: 
