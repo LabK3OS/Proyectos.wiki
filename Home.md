@@ -393,7 +393,20 @@ Si observas el bloque, te darás cuenta de que puedes comparar dos valores que p
 
 # Funciones
 
+Imagina que tienes un fragmento de código, que quieres que se ejecute en ciertos momentos determinados, pero quieres evitar tener que volver a escribir el código cada vez, perfecto, las funciones pueden ayudarte en ello. Una función es fragmento de código, que tiene asociado un nombre, un numero determinado de entradas, y un valor de retorno.
+
+Hay un conjunto de bloques fundamentales para utilizar funciones, los encontraras en la ventana de definiciones y en la de declaraciones, a continuacion hay una imagen con los bloques mas importantes, y una explicación de cada uno
+
 ![FUN_0](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/FUN_0.png)
+
+* Los dos primeros bloques, sirven para ejecutar una función que fue previamente definida. Específicamente el primer bloque se utiliza cuando la función que se esta llamando no retorna nada, es decir su ejecución no tiene como resultado un valor en particular. Por otra parte, el bloque circular es preciso cuando una función si retorna un valor, y quieres almacenar ese valor en una variable, o ejecutar una tarea con el, colocando el bloque dentro de otro. Ambos bloques, cuentan con un paréntesis. En su interior se  colocan las entradas también llamadas argumentos, de la función.
+
+* El siguiente bloque, es adecuado para separar los argumentos de una función, es decir que cuando una función tiene mas de una entrada, con este bloque podrás colocare el numero de entradas que quieras. Debes recordar que el numero de entradas que le coloques a la función, cuando quieras ejecutarla, debe coincidir con el numero de entradas que tiene definidas la función.
+
+* Los últimos dos bloques, sirven para declarar o crear funciones, el primero permite crear una función, dándole un nombre y una serie de entradas o argumentos, que pueden ser definidos usando variables, separadas por comas. Por otra parte el ultimo bloque sirve para definir el valor que retorna una función, si no se coloca este bloque, la función no retornara ningún valor.
+
+## Ejemplo
+A continuación hay un ejemplo que aclarar las posibles dudas que tengas.
 
 ![FUN_2](https://github.com/LabK3OS/Proyectos/blob/master/imagenes/FUN_2.png)
 
